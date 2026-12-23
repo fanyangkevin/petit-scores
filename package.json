@@ -5,12 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "validate:songs": "node scripts/validate-songs.mjs",
+    "gen:pinyin": "node scripts/gen-pinyin.mjs",
+    "build": "npm run validate:songs && vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "deploy": "npm run build && gh-pages -d dist",
     "release:preview": "npm run build && vite preview --host 127.0.0.1 --port 4173 --strictPort",
     "deploy:cf": "npm run build:cf && npx --yes wrangler@4 pages deploy dist-cf --project-name petit-scores --branch main",
-    "build:cf": "vue-tsc --noEmit && vite build --base=/ --outDir dist-cf"
+    "build:cf": "npm run validate:songs && vue-tsc --noEmit && vite build --base=/ --outDir dist-cf",
+    "test": "vitest run"
   },
   "dependencies": {
     "@fontsource/baloo-2": "^5.3.1",
@@ -21,8 +24,10 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.1.2",
     "gh-pages": "^6.3.0",
+    "pinyin-pro": "^3.29.5",
     "typescript": "^6.0.3",
     "vite": "^8.4.5",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.4.4"
   }
 }

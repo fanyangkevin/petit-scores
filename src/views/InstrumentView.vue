@@ -71,13 +71,14 @@ const groups = computed(() => folderGroups(inst.value))
 <style scoped>
 .instrument-page {
   min-height: 100vh;
+  min-height: 100dvh;
   background: #fff8ea;
   color: #4b4037;
 }
 .hero {
   position: relative;
   overflow: hidden;
-  padding: 26px 22px 40px;
+  padding: calc(26px + var(--safe-top)) calc(22px + var(--safe-right)) 40px calc(22px + var(--safe-left));
   background: linear-gradient(180deg, var(--grad-b) 0%, #fff8ea 100%);
 }
 .hero-deco {
@@ -229,7 +230,7 @@ h1 {
 main {
   max-width: 1120px;
   margin: 4px auto 0;
-  padding: 0 22px 70px;
+  padding: 0 calc(22px + var(--safe-right)) calc(70px + var(--safe-bottom)) calc(22px + var(--safe-left));
   position: relative;
   z-index: 3;
 }
@@ -265,7 +266,7 @@ main {
 }
 .section-head span {
   font-size: 12.5px;
-  color: #9b8e7c;
+  color: #7a6c59;
   background: #fffdf7;
   border: 1.5px solid #f1e3cd;
   border-radius: 999px;
@@ -318,7 +319,7 @@ main {
 }
 .tile .preview {
   font-size: 12.5px;
-  color: #9b8e7c;
+  color: #7a6c59;
   line-height: 1.9;
   overflow: hidden;
   display: -webkit-box;
@@ -347,7 +348,7 @@ main {
 }
 @media (max-width: 640px) {
   .hero {
-    padding: 20px 16px 30px;
+    padding: calc(20px + var(--safe-top)) calc(16px + var(--safe-right)) 30px calc(16px + var(--safe-left));
   }
   .iconwrap {
     width: 80px;
@@ -358,7 +359,7 @@ main {
     height: 62px;
   }
   main {
-    padding: 0 14px 46px;
+    padding: 0 calc(14px + var(--safe-right)) calc(46px + var(--safe-bottom)) calc(14px + var(--safe-left));
   }
   .tile {
     padding: 16px 18px 15px;

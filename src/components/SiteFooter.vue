@@ -17,24 +17,24 @@ defineProps<{ dark?: boolean }>()
 <style scoped>
 .site-footer {
   text-align: center;
-  color: #9b8e7c;
+  color: #7a6c59;
   font-size: 12.5px;
   padding: 30px 10px 16px;
   line-height: 1.8;
 }
 .site-footer.dark {
-  color: #9b8e7c;
+  color: #7a6c59;
   margin-top: 34px;
 }
 .copyright {
   margin-top: 6px;
-  color: #8b7c69;
+  color: #6f6252;
   font-weight: 700;
   letter-spacing: 0.3px;
 }
 .site-footer.dark .copyright {
   margin-top: 8px;
-  color: #8b7c69;
+  color: #6f6252;
   letter-spacing: 0.4px;
 }
 .site-footer a {

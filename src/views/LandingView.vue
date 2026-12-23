@@ -72,6 +72,42 @@
         </RouterLink>
       </div>
 
+      <section class="my-board" aria-label="我的练习">
+        <div class="board-card today">
+          <div class="board-kicker">TODAY</div>
+          <div class="board-title">今日练习</div>
+          <p v-if="today.count > 0" class="board-text">
+            已练 {{ today.count }} 次 · {{ today.songCount }} 首<template v-if="today.bestAccuracy !== null"> · 最佳准确率 {{ today.bestAccuracy }}%</template>
+          </p>
+          <p v-else class="board-text muted">今天还没练习，挑首喜欢的曲子热热身吧。</p>
+          <div class="board-foot">收藏 {{ favoriteCount }} 首 · 已学会 {{ learnedCount }} 首</div>
+        </div>
+        <div class="board-card continue">
+          <div class="board-kicker">CONTINUE</div>
+          <div class="board-title">继续练习</div>
+          <template v-if="lastPractice">
+            <div class="continue-song">
+              {{ lastPractice.song.title }}
+              <span v-if="lastPractice.song.credit" class="continue-credit">{{ lastPractice.song.credit }}</span>
+            </div>
+            <p class="board-text muted">
+              上次 {{ formatRecordTime(lastPractice.record.at) }} · {{ lastPracticeText }}
+            </p>
+            <RouterLink
+              class="continue-btn"
+              :to="{ name: 'all', params: { inst: lastPractice.song.instrument }, query: { practice: lastPractice.record.songId } }"
+            >
+              继续练习 →
+            </RouterLink>
+          </template>
+          <template v-else>
+            <p class="board-text muted">还没有练习记录，去挑一首开始吧。</p>
+            <RouterLink class="continue-btn ghost" :to="{ name: 'instrument', params: { inst: 'recorder' } }">去竖笛馆 →</RouterLink>
+          </template>
+        </div>
+        <RouterLink class="board-link" :to="{ name: 'me' }">♡ 打开我的谱本 · 收藏 / 已学会 / 历史成绩 →</RouterLink>
+      </section>
+
       <SiteFooter />
     </div>
   </div>
@@ -81,7 +117,9 @@
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import { INSTRUMENT_META } from '../lib/constants'
-import { countByInstrument } from '../composables/useLibrary'
+import { countByInstrument, songById } from '../composables/useLibrary'
+import { profile } from '../composables/useProfile'
+import { formatRecordTime, summarizeToday, type PracticeRecord } from '../lib/practice'
 import SiteFooter from '../components/SiteFooter.vue'
 
 const recorder = INSTRUMENT_META.recorder
@@ -89,11 +127,36 @@ const guitar = INSTRUMENT_META.guitar
 const recorderCount = computed(() => countByInstrument('recorder'))
 const guitarCount = computed(() => countByInstrument('guitar'))
 const total = computed(() => recorderCount.value + guitarCount.value)
+
+const favoriteCount = computed(() => profile.value.favorites.length)
+const learnedCount = computed(() => profile.value.learned.length)
+const today = computed(() => summarizeToday(profile.value.records))
+
+const lastPractice = computed(() => {
+  for (const record of profile.value.records) {
+    const song = songById(record.songId)
+    if (song) return { song, record }
+  }
+  return null
+})
+
+function practiceSummary(record: PracticeRecord): string {
+  const parts: string[] = []
+  if (record.accuracy !== null) parts.push(`得分 ${record.score}`, `准确率 ${record.accuracy}%`)
+  else parts.push(`按对 ${record.perfect + record.good} 个音`)
+  if (record.loop) parts.push('AB 循环')
+  return parts.join(' · ')
+}
+
+const lastPracticeText = computed(() =>
+  lastPractice.value ? practiceSummary(lastPractice.value.record) : '',
+)
 </script>
 
 <style scoped>
 .landing-page {
   min-height: 100vh;
+  min-height: 100dvh;
   position: relative;
   overflow: hidden;
   color: #4b4037;
@@ -208,7 +271,8 @@ const total = computed(() => recorderCount.value + guitarCount.value)
   width: 100%;
   max-width: 1060px;
   margin: 0 auto;
-  padding: 54px 24px 40px;
+  padding: calc(54px + var(--safe-top)) calc(24px + var(--safe-right)) calc(40px + var(--safe-bottom))
+    calc(24px + var(--safe-left));
   position: relative;
   z-index: 2;
   flex: 1;
@@ -262,7 +326,7 @@ h1 small {
 .sub {
   margin: 0;
   font-size: 14.5px;
-  color: #978672;
+  color: #7a6c59;
   letter-spacing: 0.5px;
 }
 .portals {
@@ -407,13 +471,141 @@ h1 small {
 .portal-cta:active {
   transform: translateY(2px);
 }
+
+.my-board {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 14px;
+  animation: rise 0.8s 0.2s ease both;
+}
+.board-card {
+  background: #fffdf7;
+  border: 2px solid #f1e3cd;
+  border-radius: 22px;
+  padding: 15px 18px 14px;
+  box-shadow: 0 5px 0 rgba(206, 176, 132, 0.2), 0 12px 22px rgba(120, 96, 60, 0.06);
+}
+.board-kicker {
+  font-family: 'Baloo 2', var(--font-body);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #3d8468;
+  opacity: 0.72;
+}
+.board-title {
+  margin-top: 2px;
+  font-family: var(--font-cute);
+  font-size: 21px;
+  letter-spacing: 1px;
+  line-height: 1.3;
+  color: #4b4037;
+}
+.board-text {
+  margin: 5px 0 8px;
+  font-size: 13px;
+  color: #5f5345;
+  line-height: 1.7;
+}
+.board-text.muted {
+  color: #7a6c59;
+}
+.board-foot {
+  font-size: 12px;
+  font-weight: 600;
+  color: #7a6c59;
+}
+.continue-song {
+  margin-top: 4px;
+  font-family: var(--font-cute);
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  line-height: 1.35;
+  color: #4b4037;
+}
+.continue-credit {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px 2px;
+  border-radius: 999px;
+  background: #f7efe2;
+  color: #6f6252;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.continue-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #2f8f72;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 3px 0 #216b55;
+  transition: transform 0.15s, filter 0.15s;
+}
+.continue-btn.ghost {
+  background: #fffdf7;
+  color: #2f8f72;
+  border: 2px solid #b2e2ca;
+  box-shadow: 0 3px 0 rgba(151, 207, 178, 0.35);
+}
+.continue-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+}
+.board-link {
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin-top: 2px;
+  padding: 7px 18px;
+  border-radius: 999px;
+  background: #fffdf7;
+  border: 2px solid #c9ebd9;
+  color: #2f6f59;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 3px 0 rgba(151, 207, 178, 0.35);
+  transition: transform 0.15s, border-color 0.15s;
+}
+.board-link:hover {
+  transform: translateY(-2px);
+  border-color: #2f8f72;
+}
 @media (max-width: 760px) {
+  .my-board {
+    grid-template-columns: 1fr;
+    gap: 11px;
+    margin-top: 16px;
+  }
+  .board-card {
+    padding: 12px 15px 12px;
+    border-radius: 19px;
+  }
+  .board-title {
+    font-size: 19px;
+  }
+  .board-link {
+    font-size: 12px;
+    padding: 6px 14px;
+    text-align: center;
+  }
   .portals {
     grid-template-columns: 1fr;
     gap: 18px;
   }
   .wrap {
-    padding: 34px 16px 26px;
+    padding: calc(34px + var(--safe-top)) calc(16px + var(--safe-right)) calc(26px + var(--safe-bottom))
+      calc(16px + var(--safe-left));
     justify-content: flex-start;
   }
   .portal {

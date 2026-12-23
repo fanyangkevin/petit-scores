@@ -9,5 +9,15 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     target: 'es2022',
+    rollupOptions: {
+      output: {
+        // 曲库数据与索引单独成块，便于缓存复用
+        manualChunks(id) {
+          if (id.includes('/src/data/songs.json') || id.includes('/src/composables/useLibrary')) {
+            return 'library'
+          }
+        },
+      },
+    },
   },
 })

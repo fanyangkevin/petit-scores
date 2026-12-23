@@ -73,6 +73,20 @@ export function buildBarLayout(rows: string[]): BarLayout[] {
   })
 }
 
+/** 每个小节的起始拍与拍数（AB 循环框选小节、定位谱面用） */
+const barRangeCache = new WeakMap<string[], { start: number; beats: number }[]>()
+
+export function getBarRanges(rows: string[]): { start: number; beats: number }[] {
+  const cached = barRangeCache.get(rows)
+  if (cached) return cached
+  const ranges = buildBarLayout(rows).map((bar) => ({
+    start: bar.beats[0]?.start ?? 0,
+    beats: bar.beats.length,
+  }))
+  barRangeCache.set(rows, ranges)
+  return ranges
+}
+
 /** 把一个拍拆成若干等分单元（用于渲染和播放高亮） */
 export function beatUnits(beat: BeatLayout): { sym: string; start: number; dur: number }[] {
   const n = beat.syms.length
@@ -101,6 +115,8 @@ export interface UnitRender {
 export interface BeatRender {
   no: number
   beatClass: string
+  /** 超过 4 等分的括号拍，渲染时独占一行并网格化展示，避免挤在一格内重叠 */
+  long: boolean
   units: UnitRender[]
 }
 
@@ -123,9 +139,11 @@ function noteIndex(ch: string): number {
 
 function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode: boolean): BeatRender {
   const syms = beat.syms
+  const long = syms.length > 4
   const beatClasses: string[] = []
   if (syms.length > 1) {
     beatClasses.push('bracket', `n${syms.length}`)
+    if (long) beatClasses.push('long')
     if (guitar) beatClasses.push('g-beat')
   } else {
     const sym = syms[0]
@@ -191,7 +209,7 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode
     }
   })
 
-  return { no: beatNo, beatClass: beatClasses.join(' '), units }
+  return { no: beatNo, beatClass: beatClasses.join(' '), long, units }
 }
 
 /** 预计算小节渲染模型（按曲目 rows 缓存，重复展开或切换键位时无需重新解析） */

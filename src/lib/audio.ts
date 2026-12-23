@@ -1,5 +1,5 @@
 let ctx: AudioContext | null = null
-let nodes: AudioScheduledSourceNode[] = []
+const nodes = new Set<AudioScheduledSourceNode>()
 let stopHook: (() => void) | null = null
 
 let fluteWave: PeriodicWave | null = null
@@ -19,10 +19,38 @@ const FLUTE_SAMPLES: { file: string; root: number }[] = [
 let fluteSamples: SampleBuffer[] = []
 let samplePromise: Promise<void> | null = null
 
+/** 创建 / 获取 AudioContext，但不主动 resume（可在无用户手势时用于解码采样） */
+function getContext(): AudioContext {
+  if (!ctx) {
+    const AC =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
+    ctx = new AC()
+  }
+  return ctx
+}
+
+/** 确保 AudioContext 存在并尝试恢复运行；在用户手势中调用效果最好 */
+export function ensureAudio(): AudioContext {
+  const audio = getContext()
+  if (audio.state === 'suspended') void audio.resume()
+  return audio
+}
+
+/** 首次用户手势时解锁音频（移动端浏览器要求在用户手势内 resume） */
+export function unlockAudio(): void {
+  ensureAudio()
+}
+
+/** 当前音频时钟（秒），用于绝对时间调度与音画同步 */
+export function audioTime(): number {
+  return ensureAudio().currentTime
+}
+
 /** 预加载真实笛子采样（VSCO-2 CE，CC0）；失败时退回合成音色 */
 export function preloadAudioSamples(): Promise<void> {
   if (samplePromise) return samplePromise
-  const audio = ensureAudio()
+  const audio = getContext()
   const base = import.meta.env.BASE_URL || '/'
   samplePromise = Promise.all(
     FLUTE_SAMPLES.map(async (item) => {
@@ -43,17 +71,6 @@ export function preloadAudioSamples(): Promise<void> {
 }
 
 export type Timbre = 'flute' | 'guitar'
-
-export function ensureAudio(): AudioContext {
-  if (!ctx) {
-    const AC =
-      window.AudioContext ||
-      (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext
-    ctx = new AC()
-  }
-  if (ctx.state === 'suspended') void ctx.resume()
-  return ctx
-}
 
 function getFluteWave(audio: AudioContext): PeriodicWave {
   if (!fluteWave) {
@@ -87,38 +104,51 @@ function getNoiseBuffer(audio: AudioContext): AudioBuffer {
   return noiseBuffer
 }
 
+/** 记录发声节点，结束后自动移出集合，避免长时间试音累积已结束的节点 */
+function track<T extends AudioScheduledSourceNode>(node: T): T {
+  nodes.add(node)
+  node.addEventListener('ended', () => nodes.delete(node), { once: true })
+  return node
+}
+
 export function registerStopHook(fn: () => void): void {
   stopHook = fn
 }
 
 export function stopAll(): void {
-  nodes.forEach((node) => {
+  for (const node of nodes) {
     try {
       node.stop()
     } catch {
       /* 已经停止的节点忽略 */
     }
-  })
-  nodes = []
+  }
+  nodes.clear()
   if (stopHook) {
-    stopHook()
+    const hook = stopHook
     stopHook = null
+    hook()
   }
 }
 
-function playFluteSample(freq: number, durMs: number, when: number, gainPeak: number): boolean {
+function scheduleFluteSample(
+  audio: AudioContext,
+  freq: number,
+  durMs: number,
+  t0: number,
+  gainPeak: number,
+): boolean {
   if (!fluteSamples.length) return false
   let best = fluteSamples[0]
   let bestDist = Math.abs(Math.log(freq / best.root))
-  for (const sample of fluteSamples.slice(1)) {
+  for (let i = 1; i < fluteSamples.length; i += 1) {
+    const sample = fluteSamples[i]
     const dist = Math.abs(Math.log(freq / sample.root))
     if (dist < bestDist) {
       best = sample
       bestDist = dist
     }
   }
-  const audio = ensureAudio()
-  const t0 = audio.currentTime + when
   const dur = Math.max(durMs / 1000, 0.06)
   const rate = freq / best.root
   const src = audio.createBufferSource()
@@ -134,20 +164,18 @@ function playFluteSample(freq: number, durMs: number, when: number, gainPeak: nu
   src.connect(gain).connect(audio.destination)
   src.start(t0)
   src.stop(Math.min(end + 0.2, t0 + best.buffer.duration / rate))
-  nodes.push(src)
+  track(src)
   return true
 }
 
-export function playTone(
+function scheduleSynthTone(
+  audio: AudioContext,
   freq: number,
   durMs: number,
-  when = 0,
-  gainPeak = 0.18,
-  timbre: Timbre = 'flute',
+  t0: number,
+  gainPeak: number,
+  timbre: Timbre,
 ): void {
-  if (timbre === 'flute' && playFluteSample(freq, durMs, when, gainPeak)) return
-  const audio = ensureAudio()
-  const t0 = audio.currentTime + when
   const dur = Math.max(durMs / 1000, 0.06)
 
   const osc = audio.createOscillator()
@@ -176,7 +204,7 @@ export function playTone(
   osc.connect(filter).connect(gain).connect(audio.destination)
   osc.start(t0)
   osc.stop(t0 + dur + (timbre === 'guitar' ? 0.2 : 0.24))
-  nodes.push(osc)
+  track(osc)
 
   if (timbre === 'flute') {
     // 气息噪声：让起音有竖笛的吹气感，不改变音高
@@ -194,7 +222,7 @@ export function playTone(
     noise.connect(band).connect(noiseGain).connect(audio.destination)
     noise.start(t0)
     noise.stop(t0 + noiseDur + 0.02)
-    nodes.push(noise)
+    track(noise)
 
     // 长音加轻微颤音，接近游戏里竖笛的柔和延音
     if (dur >= 0.3) {
@@ -205,19 +233,54 @@ export function playTone(
       lfo.connect(lfoGain).connect(osc.detune)
       lfo.start(t0 + 0.1)
       lfo.stop(t0 + dur + 0.2)
-      nodes.push(lfo)
+      track(lfo)
     }
   }
 }
 
-export function playChord(freqs: number[], durMs: number, when = 0, gainPeak = 0.16): void {
-  const each = gainPeak / Math.max(1, freqs.length * 0.72)
-  freqs.forEach((freq, index) => playTone(freq, durMs, when + index * 0.004, each, 'guitar'))
+/** 在音频时钟的绝对时间 whenAbs 发声 */
+export function playToneAt(
+  freq: number,
+  durMs: number,
+  whenAbs: number,
+  gainPeak = 0.18,
+  timbre: Timbre = 'flute',
+): void {
+  const audio = ensureAudio()
+  const t0 = Math.max(whenAbs, audio.currentTime)
+  if (timbre === 'flute' && scheduleFluteSample(audio, freq, durMs, t0, gainPeak)) return
+  scheduleSynthTone(audio, freq, durMs, t0, gainPeak, timbre)
 }
 
-export function playTick(when = 0, gainPeak = 0.014): void {
+export function playTone(
+  freq: number,
+  durMs: number,
+  when = 0,
+  gainPeak = 0.18,
+  timbre: Timbre = 'flute',
+): void {
   const audio = ensureAudio()
-  const t0 = audio.currentTime + when
+  playToneAt(freq, durMs, audio.currentTime + when, gainPeak, timbre)
+}
+
+export function playChordAt(
+  freqs: number[],
+  durMs: number,
+  whenAbs: number,
+  gainPeak = 0.16,
+): void {
+  const each = gainPeak / Math.max(1, freqs.length * 0.72)
+  freqs.forEach((freq, index) => playToneAt(freq, durMs, whenAbs + index * 0.004, each, 'guitar'))
+}
+
+export function playChord(freqs: number[], durMs: number, when = 0, gainPeak = 0.16): void {
+  const audio = ensureAudio()
+  playChordAt(freqs, durMs, audio.currentTime + when, gainPeak)
+}
+
+export function playTickAt(whenAbs: number, gainPeak = 0.014): void {
+  const audio = ensureAudio()
+  const t0 = Math.max(whenAbs, audio.currentTime)
   const osc = audio.createOscillator()
   const gain = audio.createGain()
   osc.type = 'sine'
@@ -228,5 +291,9 @@ export function playTick(when = 0, gainPeak = 0.014): void {
   osc.connect(gain).connect(audio.destination)
   osc.start(t0)
   osc.stop(t0 + 0.06)
-  nodes.push(osc)
+  track(osc)
+}
+
+export function playTick(when = 0, gainPeak = 0.014): void {
+  playTickAt(ensureAudio().currentTime + when, gainPeak)
 }

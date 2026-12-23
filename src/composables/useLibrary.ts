@@ -13,12 +13,30 @@ export interface FolderGroup {
   songs: Song[]
 }
 
+// 模块加载时一次性按乐器 / 分类建索引，避免各视图重复全量 filter
+const byInstrument: Record<Instrument, Song[]> = { recorder: [], guitar: [] }
+const byInstrumentFolder = new Map<string, Song[]>()
+const byId = new Map<string, Song>()
+
+for (const song of SONGS) {
+  ;(byInstrument[song.instrument] ??= []).push(song)
+  const key = `${song.instrument}:${song.folder}`
+  const list = byInstrumentFolder.get(key)
+  if (list) list.push(song)
+  else byInstrumentFolder.set(key, [song])
+  byId.set(song.id, song)
+}
+
+export function songById(id: string): Song | undefined {
+  return byId.get(id)
+}
+
 export function songsByInstrument(inst: Instrument): Song[] {
-  return SONGS.filter((song) => song.instrument === inst)
+  return byInstrument[inst] ?? []
 }
 
 export function countByInstrument(inst: Instrument): number {
-  return songsByInstrument(inst).length
+  return byInstrument[inst]?.length ?? 0
 }
 
 export function folderOf(song: Song): string {
@@ -26,7 +44,7 @@ export function folderOf(song: Song): string {
 }
 
 export function songsInFolder(inst: Instrument, folder: string): Song[] {
-  return SONGS.filter((song) => song.instrument === inst && song.folder === folder)
+  return byInstrumentFolder.get(`${inst}:${folder}`) ?? []
 }
 
 /** 按「歌手 / 民谣与传统_按国籍 / 分类」分组，组内按子目录名称排序 */

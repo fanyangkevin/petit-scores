@@ -92,7 +92,7 @@ const held = new Set<string>()
 function onKeyDown(event: KeyboardEvent): void {
   if (practiceOpen.value) return
   const target = event.target as HTMLElement | null
-  if (target && target.tagName === 'INPUT') return
+  if (target && target.closest('input, select, textarea, [contenteditable="true"]')) return
   const key = KEY_MAP[event.code]
   if (!key || held.has(event.code) || event.metaKey || event.ctrlKey || event.altKey) return
   held.add(event.code)

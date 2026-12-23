@@ -18,29 +18,73 @@
 
     <main>
       <div class="toolbar">
-        <input v-model="search" type="search" placeholder="搜索曲名、创作者、出处、标签…" autocomplete="off" />
-        <button class="fbtn" :class="{ active: diff === 0 }" type="button" @click="diff = 0">全部难度</button>
-        <button class="fbtn" :class="{ active: diff === 1 }" type="button" @click="diff = 1">入门</button>
-        <button class="fbtn" :class="{ active: diff === 2 }" type="button" @click="diff = 2">进阶</button>
-        <button class="fbtn" :class="{ active: diff === 3 }" type="button" @click="diff = 3">挑战</button>
-        <span class="sort-group" role="group" aria-label="排序方式">
-          <span class="sort-label">排序</span>
-          <button class="fbtn" :class="{ active: sort === 'diff-asc' }" type="button" title="难度从低到高" @click="sort = 'diff-asc'">难度 ↑</button>
-          <button class="fbtn" :class="{ active: sort === 'diff-desc' }" type="button" title="难度从高到低" @click="sort = 'diff-desc'">难度 ↓</button>
-        </span>
-        <select v-if="creatorOptions.length" v-model="creator" class="creator-select" aria-label="按歌手、作曲、制作人筛选">
-          <option value="">全部创作者</option>
-          <option v-for="name in creatorOptions" :key="name" :value="name">{{ name }}</option>
-        </select>
-        <button class="fbtn" :class="{ active: metroOn }" type="button" title="播放时每拍发出滴答声" @click="toggleMetronome">
-          节拍器：{{ metroOn ? '开' : '关' }}
-        </button>
-        <span class="count">共 {{ filtered.length }} 首</span>
+        <div class="search-wrap">
+          <input
+            ref="searchInput"
+            v-model="search"
+            type="search"
+            placeholder="搜索曲名、拼音/首字母、创作者、标签…（按 / 聚焦）"
+            autocomplete="off"
+            aria-label="搜索曲谱"
+          />
+          <button v-if="search" class="search-clear" type="button" aria-label="清除搜索" @click="search = ''">✕</button>
+        </div>
+        <div class="filters" role="group" aria-label="筛选与排序">
+          <button class="fbtn" :class="{ active: diff === 0 }" type="button" @click="diff = 0">全部难度</button>
+          <button class="fbtn" :class="{ active: diff === 1 }" type="button" @click="diff = 1">入门</button>
+          <button class="fbtn" :class="{ active: diff === 2 }" type="button" @click="diff = 2">进阶</button>
+          <button class="fbtn" :class="{ active: diff === 3 }" type="button" @click="diff = 3">挑战</button>
+          <select v-model="sort" class="creator-select sort-select" aria-label="排序方式">
+            <option v-for="option in SORT_OPTIONS" :key="option.value" :value="option.value">{{ option.label }}</option>
+          </select>
+          <select v-if="creatorOptions.length" v-model="creator" class="creator-select" aria-label="按歌手、作曲、制作人筛选">
+            <option value="">全部创作者</option>
+            <option v-for="name in creatorOptions" :key="name" :value="name">{{ name }}</option>
+          </select>
+          <button class="fbtn" :class="{ active: metroOn }" type="button" title="播放时每拍发出滴答声" @click="toggleMetronome">
+            节拍器：{{ metroOn ? '开' : '关' }}
+          </button>
+          <button
+            v-if="hasActiveFilters"
+            class="fbtn copy-btn"
+            :class="{ active: copyState === 'ok', failed: copyState === 'fail' }"
+            type="button"
+            title="把当前搜索与筛选条件复制成可分享的链接"
+            @click="copyLink"
+          >
+            {{ copyState === 'ok' ? '已复制链接 ✓' : copyState === 'fail' ? '复制失败' : '复制筛选链接' }}
+          </button>
+        </div>
+        <span class="count">{{ countText }}</span>
       </div>
 
-      <ScoreCard v-for="song in filtered" :key="song.id + song.title" :song="song" @practice="openTrainer" />
+      <div v-if="tagOptions.length" class="tag-row" role="group" aria-label="按标签快速筛选">
+        <span class="tag-label">标签</span>
+        <button
+          v-for="[tagName, tagCount] in tagOptions"
+          :key="tagName"
+          class="tag-chip"
+          :class="{ active: tag === tagName }"
+          type="button"
+          :aria-pressed="tag === tagName"
+          @click="tag = tag === tagName ? '' : tagName"
+        >
+          {{ tagName }}<em>{{ tagCount }}</em>
+        </button>
+      </div>
 
-      <div v-if="!filtered.length" class="empty">没有找到匹配的曲谱，换个关键词试试。</div>
+      <ScoreCard
+        v-for="song in filtered"
+        :key="song.id + song.title"
+        :song="song"
+        :search-tokens="tokens"
+        @practice="openTrainer"
+      />
+
+      <div v-if="!filtered.length" class="empty">
+        <p>没有找到匹配的曲谱，换个关键词试试。</p>
+        <button class="fbtn" type="button" @click="clearFilters">清除搜索与筛选</button>
+      </div>
 
       <SiteFooter />
     </main>
@@ -60,12 +104,14 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref, watch, watchEffect } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch, watchEffect } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import type { Instrument, Song } from '../types/song'
 import { FOLDER_LABEL, INSTRUMENT_META } from '../lib/constants'
 import { folderKicker, folderTitle, songsByInstrument, songsInFolder } from '../composables/useLibrary'
 import { metroOn, toggleMetronome } from '../composables/useMetronome'
+import { matchesSong, tokenize } from '../lib/search'
+import { stopAll } from '../lib/audio'
 import PitchLegend from '../components/PitchLegend.vue'
 import ScoreCard from '../components/ScoreCard.vue'
 import SiteFooter from '../components/SiteFooter.vue'
@@ -109,8 +155,23 @@ const subline = computed(() => {
 const search = ref('')
 const diff = ref(0)
 const creator = ref('')
-type SortMode = 'diff-asc' | 'diff-desc'
+const tag = ref('')
+const SORT_OPTIONS = [
+  { value: 'default', label: '排序：默认推荐' },
+  { value: 'diff-asc', label: '排序：难度 低 → 高' },
+  { value: 'diff-desc', label: '排序：难度 高 → 低' },
+  { value: 'bpm-asc', label: '排序：BPM 慢 → 快' },
+  { value: 'bpm-desc', label: '排序：BPM 快 → 慢' },
+  { value: 'bars-asc', label: '排序：小节 少 → 多' },
+  { value: 'bars-desc', label: '排序：小节 多 → 少' },
+] as const
+type SortMode = (typeof SORT_OPTIONS)[number]['value']
 const sort = ref<SortMode>('diff-asc')
+const searchInput = ref<HTMLInputElement | null>(null)
+const copyState = ref<'' | 'ok' | 'fail'>('')
+let copyTimer = 0
+
+const tokens = computed(() => tokenize(search.value))
 
 const creatorOptions = computed(() => {
   const counts = new Map<string, number>()
@@ -123,43 +184,244 @@ const creatorOptions = computed(() => {
     .map(([name]) => name)
 })
 
+const tagOptions = computed(() => {
+  const counts = new Map<string, number>()
+  for (const song of songs.value) {
+    for (const item of song.tags) counts.set(item, (counts.get(item) ?? 0) + 1)
+  }
+  const list = Array.from(counts.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hans-CN'))
+    .slice(0, 10)
+  if (tag.value && !list.some(([name]) => name === tag.value)) {
+    const count = counts.get(tag.value)
+    if (count) list.unshift([tag.value, count])
+  }
+  return list
+})
+
+function parseDiff(value: unknown): number {
+  const raw = Array.isArray(value) ? value[0] : value
+  const n = Number(raw)
+  return n === 1 || n === 2 || n === 3 ? n : 0
+}
+
+function parseSort(value: unknown): SortMode {
+  const raw = Array.isArray(value) ? value[0] : value
+  return SORT_OPTIONS.some((option) => option.value === raw) ? (raw as SortMode) : 'diff-asc'
+}
+
+function queryValue(value: unknown): string {
+  return typeof value === 'string' ? value : ''
+}
+
+/** 从 URL query 恢复筛选状态，保证刷新与分享链接可还原 */
+function readQuery(): void {
+  const q = route.query
+  search.value = queryValue(q.q)
+  diff.value = parseDiff(q.diff)
+  creator.value = queryValue(q.creator)
+  tag.value = queryValue(q.tag)
+  sort.value = parseSort(q.sort)
+  if (creator.value && !creatorOptions.value.includes(creator.value)) creator.value = ''
+}
+
+readQuery()
+
+let queryTimer = 0
+
+function buildQuery(): Record<string, string> {
+  const query: Record<string, string> = {}
+  const q = search.value.trim()
+  if (q) query.q = q
+  if (diff.value) query.diff = String(diff.value)
+  if (creator.value) query.creator = creator.value
+  if (tag.value) query.tag = tag.value
+  if (sort.value !== 'diff-asc') query.sort = sort.value
+  return query
+}
+
+/** 把当前筛选状态写回 URL（使用 replace 不污染历史记录） */
+async function syncQuery(): Promise<void> {
+  if (queryTimer) {
+    window.clearTimeout(queryTimer)
+    queryTimer = 0
+  }
+  const query = buildQuery()
+  const cur = route.query
+  const same =
+    (cur.q ?? '') === (query.q ?? '') &&
+    (cur.diff ?? '') === (query.diff ?? '') &&
+    (cur.creator ?? '') === (query.creator ?? '') &&
+    (cur.tag ?? '') === (query.tag ?? '') &&
+    (cur.sort ?? '') === (query.sort ?? '')
+  if (same) return
+  await router.replace({ path: route.path, query })
+}
+
+function buildShareUrl(): string {
+  const resolved = router.resolve({ path: route.path, query: buildQuery() })
+  const hashIndex = resolved.href.indexOf('#')
+  const hash = hashIndex >= 0 ? resolved.href.slice(hashIndex) : resolved.href
+  return window.location.href.split('#')[0] + hash
+}
+
+function markCopyState(state: 'ok' | 'fail'): void {
+  copyState.value = state
+  if (copyTimer) window.clearTimeout(copyTimer)
+  copyTimer = window.setTimeout(() => {
+    copyState.value = ''
+  }, 1800)
+}
+
+watch([diff, creator, tag, sort], () => {
+  void syncQuery()
+})
+watch(search, () => {
+  if (queryTimer) window.clearTimeout(queryTimer)
+  queryTimer = window.setTimeout(() => {
+    void syncQuery()
+  }, 220)
+})
+
+const hasActiveFilters = computed(
+  () =>
+    !!search.value.trim() ||
+    diff.value !== 0 ||
+    !!creator.value ||
+    !!tag.value ||
+    sort.value !== 'diff-asc',
+)
+
+function copyLink(): void {
+  const url = buildShareUrl()
+  void syncQuery()
+  const fallback = (): void => {
+    let ok = false
+    try {
+      const input = document.createElement('textarea')
+      input.value = url
+      input.setAttribute('readonly', '')
+      input.style.position = 'fixed'
+      input.style.opacity = '0'
+      document.body.appendChild(input)
+      input.select()
+      ok = document.execCommand('copy')
+      document.body.removeChild(input)
+    } catch {
+      ok = false
+    }
+    markCopyState(ok ? 'ok' : 'fail')
+  }
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+    // 在点击手势内同步发起写入，避免 await 之后丢失浏览器的用户激活状态
+    navigator.clipboard.writeText(url).then(
+      () => markCopyState('ok'),
+      () => fallback(),
+    )
+  } else {
+    fallback()
+  }
+}
+
+function clearFilters(): void {
+  search.value = ''
+  diff.value = 0
+  creator.value = ''
+  tag.value = ''
+  sort.value = 'diff-asc'
+  if (queryTimer) {
+    window.clearTimeout(queryTimer)
+    queryTimer = 0
+  }
+  const hasQuery = route.query.q || route.query.diff || route.query.creator || route.query.tag || route.query.sort
+  if (hasQuery) {
+    void router.replace({ path: route.path, query: {} })
+  }
+}
+
 const trainerOpen = ref(false)
 const trainerSong = ref<Song | null>(null)
 
 function openTrainer(song?: Song): void {
   const list = filtered.value.length ? filtered.value : songs.value
   trainerSong.value = song ?? list[0] ?? null
-  if (trainerSong.value) trainerOpen.value = true
+  if (trainerSong.value) {
+    // 打开节奏练习前先停掉背景中正在播放的曲谱
+    stopAll()
+    trainerOpen.value = true
+  }
 }
 
 function closeTrainer(): void {
   trainerOpen.value = false
 }
 
+const countText = computed(() =>
+  filtered.value.length === songs.value.length
+    ? `共 ${songs.value.length} 首`
+    : `筛出 ${filtered.value.length} / ${songs.value.length} 首`,
+)
+
 const filtered = computed(() => {
-  const q = search.value.trim().toLowerCase()
+  const words = tokens.value
   const list = songs.value.filter((song) => {
     if (diff.value !== 0 && song.difficulty !== diff.value) return false
     if (creator.value && song.credit !== creator.value) return false
-    if (!q) return true
-    const hay = `${song.title} ${song.subtitle} ${song.credit ?? ''} ${song.tags.join(' ')} ${song.notes}`.toLowerCase()
-    return q.split(/\s+/).every((word) => hay.includes(word))
+    if (tag.value && !song.tags.includes(tag.value)) return false
+    if (words.length && !matchesSong(song, words)) return false
+    return true
   })
   const sorted = [...list]
   if (sort.value === 'diff-desc') sorted.sort((a, b) => b.difficulty - a.difficulty)
-  else sorted.sort((a, b) => a.difficulty - b.difficulty)
+  else if (sort.value === 'diff-asc') sorted.sort((a, b) => a.difficulty - b.difficulty)
+  else if (sort.value === 'bpm-asc') sorted.sort((a, b) => a.bpm - b.bpm)
+  else if (sort.value === 'bpm-desc') sorted.sort((a, b) => b.bpm - a.bpm)
+  else if (sort.value === 'bars-asc') sorted.sort((a, b) => a.bars - b.bars)
+  else if (sort.value === 'bars-desc') sorted.sort((a, b) => b.bars - a.bars)
   return sorted
 })
 
+function onGlobalKeydown(event: KeyboardEvent): void {
+  if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return
+  const target = event.target as HTMLElement | null
+  if (
+    target &&
+    (target.tagName === 'INPUT' ||
+      target.tagName === 'TEXTAREA' ||
+      target.tagName === 'SELECT' ||
+      target.isContentEditable)
+  ) {
+    return
+  }
+  event.preventDefault()
+  searchInput.value?.focus()
+}
+
+const practiceRequest = queryValue(route.query.practice)
+
+// 只在路径参数变化时（切换分类 / 全部曲谱）重新读取 query；query 自身变化不重置
 watch(
-  () => route.fullPath,
+  () => route.path,
   () => {
-    search.value = ''
-    diff.value = 0
-    creator.value = ''
-    sort.value = 'diff-asc'
+    readQuery()
   },
 )
+
+onMounted(() => {
+  window.addEventListener('keydown', onGlobalKeydown)
+  if (practiceRequest) {
+    const target = songsByInstrument(inst.value).find((song) => song.id === practiceRequest)
+    if (target) openTrainer(target)
+    const query = { ...route.query }
+    delete query.practice
+    void router.replace({ path: route.path, query })
+  }
+})
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', onGlobalKeydown)
+  if (queryTimer) window.clearTimeout(queryTimer)
+  if (copyTimer) window.clearTimeout(copyTimer)
+})
 </script>
 
 <style scoped>
@@ -167,7 +429,7 @@ watch(
   --bg: #fff8ea;
   --paper: #fffdf7;
   --ink: #4b4037;
-  --muted: #9b8e7c;
+  --muted: #7a6c59;
   --line: #f1e3cd;
   --accent: #2f8f72;
   --accent-dark: #246e58;
@@ -177,6 +439,7 @@ watch(
   --hero-b: #c9eedd;
   --hero-c: #fff1cf;
   min-height: 100vh;
+  min-height: 100dvh;
   background: var(--bg);
   color: var(--ink);
 }
@@ -194,7 +457,7 @@ watch(
   overflow: hidden;
   color: var(--ink);
   background: linear-gradient(180deg, var(--hero-b) 0%, var(--bg) 100%);
-  padding: 26px 20px 44px;
+  padding: calc(26px + var(--safe-top)) calc(20px + var(--safe-right)) 44px calc(20px + var(--safe-left));
 }
 .hero-blob {
   position: absolute;
@@ -273,14 +536,14 @@ watch(
 .legendbar {
   max-width: 1120px;
   margin: -24px auto 0;
-  padding: 0 20px;
+  padding: 0 calc(20px + var(--safe-right)) 0 calc(20px + var(--safe-left));
   position: relative;
   z-index: 2;
 }
 main {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 22px 20px 70px;
+  padding: 22px calc(20px + var(--safe-right)) calc(70px + var(--safe-bottom)) calc(20px + var(--safe-left));
 }
 .toolbar {
   display: flex;
@@ -289,10 +552,43 @@ main {
   align-items: center;
   margin-bottom: 18px;
 }
+.search-wrap {
+  position: relative;
+  flex: 1 1 240px;
+  min-width: 0;
+  display: flex;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.search-clear {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: #f1e3cd;
+  color: #6f6252;
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-clear:hover {
+  background: #e6d3b5;
+}
 .toolbar input {
-  flex: 1 1 220px;
+  width: 100%;
   min-width: 170px;
-  padding: 9px 16px;
+  padding: 9px 40px 9px 16px;
   border: 2px solid var(--line);
   border-radius: 999px;
   font-size: 14px;
@@ -302,7 +598,7 @@ main {
   box-shadow: 0 3px 0 rgba(196, 164, 118, 0.16);
 }
 .toolbar input::placeholder {
-  color: #b6a892;
+  color: #9c8e7a;
 }
 .toolbar input:focus,
 .creator-select:focus {
@@ -368,10 +664,13 @@ main {
   font-family: var(--font-cute);
   font-size: 18px;
 }
+.empty p {
+  margin: 0 0 14px;
+}
 .fab {
   position: fixed;
-  right: 24px;
-  bottom: 24px;
+  right: calc(24px + var(--safe-right));
+  bottom: calc(24px + var(--safe-bottom));
   z-index: 60;
   display: inline-flex;
   align-items: center;
@@ -407,22 +706,115 @@ main {
   font-size: 17px;
   font-weight: 700;
 }
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: -6px 0 18px;
+}
+.tag-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 2px;
+}
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 11px 4px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+}
+.tag-chip em {
+  font-style: normal;
+  font-size: 10.5px;
+  color: var(--muted);
+  font-family: 'Baloo 2', var(--font-body);
+  font-weight: 700;
+}
+.tag-chip:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+.tag-chip.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.tag-chip.active em {
+  color: rgba(255, 255, 255, 0.85);
+}
+.copy-btn.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #fff;
+}
+.copy-btn.failed {
+  background: #ffe9e4;
+  border-color: #f3b3a6;
+  color: #c4573f;
+}
 @media (max-width: 720px) {
   .hero {
-    padding: 20px 14px 36px;
+    padding: calc(20px + var(--safe-top)) calc(14px + var(--safe-right)) 36px calc(14px + var(--safe-left));
   }
   .legendbar {
-    padding: 0 12px;
+    padding: 0 calc(12px + var(--safe-right)) 0 calc(12px + var(--safe-left));
     margin-top: -18px;
   }
   main {
-    padding: 16px 12px 46px;
+    padding: 16px calc(12px + var(--safe-right)) calc(46px + var(--safe-bottom)) calc(12px + var(--safe-left));
   }
   .fab {
-    right: 14px;
-    bottom: 16px;
+    right: calc(14px + var(--safe-right));
+    bottom: calc(16px + var(--safe-bottom));
     padding: 9px 15px 9px 10px;
     font-size: 13px;
   }
+  .search-wrap {
+    flex-basis: 100%;
+  }
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    width: 100%;
+    padding: 2px 2px 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filters::-webkit-scrollbar {
+    display: none;
+  }
+  .filters > * {
+    flex: none;
+  }
+  .count {
+    margin-left: 0;
+  }
 }
+
+  .tag-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tag-row::-webkit-scrollbar {
+    display: none;
+  }
+  .tag-row > * {
+    flex: none;
+  }
 </style>
