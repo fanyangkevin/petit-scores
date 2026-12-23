@@ -23,7 +23,8 @@
       "L L [JK] [LJ] | J - - 0 |"
     ],
     "bars": 16,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Alstroemeria Records"
   },
   {
     "id": "bu-mian-zhi-ye",
@@ -52,7 +53,8 @@
       "[0D] [JF] [D] - | 0 0 |"
     ],
     "bars": 35,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "张杰"
   },
   {
     "id": "butterfly",
@@ -76,7 +78,8 @@
       "A D J J | A - - - |"
     ],
     "bars": 16,
-    "folder": "folk/germany"
+    "folder": "folk/germany",
+    "credit": "德国民谣"
   },
   {
     "id": "clear-sky-over-liyue",
@@ -96,7 +99,8 @@
       "S D [SA] | A - - |"
     ],
     "bars": 14,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "陈致逸"
   },
   {
     "id": "cruel-angel-thesis",
@@ -118,7 +122,8 @@
       "J K - - |"
     ],
     "bars": 9,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "高桥洋子"
   },
   {
     "id": "da-dong-bei",
@@ -139,7 +144,8 @@
       "[K--K] [KJ] [K-KA] [KJ] | [D-DJ] [A-JD] S - | [J--D] [JD] [JD] J | [JJ] [DA] K - |"
     ],
     "bars": 16,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "何玉"
   },
   {
     "id": "dango-daikazoku",
@@ -172,7 +178,8 @@
       "S - D [FD] | [-F] - - - |"
     ],
     "bars": 32,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "麻枝准"
   },
   {
     "id": "dusk-path",
@@ -198,7 +205,8 @@
       "F D A [DF] | D - - - |"
     ],
     "bars": 16,
-    "folder": "misc/original"
+    "folder": "misc/original",
+    "credit": "佚名"
   },
   {
     "id": "fairy-tail-theme",
@@ -219,7 +227,8 @@
       "S [-D] F [DS] | A L K [JF] | J [-K] J [FD] | S [-D] S - |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "高梨康治"
   },
   {
     "id": "feng-kuang-guo-bao",
@@ -250,7 +259,8 @@
       "[SFKA] [LJ] [KF] [JD] [FS] [DA] [A] | [SFKA] [LJ] [KF] [JD] [FS] [DA] | [KJ] [DSA] |"
     ],
     "bars": 47,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "王巍"
   },
   {
     "id": "floral-life",
@@ -285,7 +295,8 @@
       "[S-SS] [SD--] [A-S] [DSA-] |"
     ],
     "bars": 18,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "StudioEIM"
   },
   {
     "id": "frog-song",
@@ -306,7 +317,8 @@
       "[AA] [SS] [DD] [FF] | D S A - |"
     ],
     "bars": 8,
-    "folder": "folk/germany"
+    "folder": "folk/germany",
+    "credit": "德国民谣"
   },
   {
     "id": "genshin-main-theme",
@@ -328,13 +340,13 @@
       "J S - | F - [FJ] | D S [SA] | S - - |"
     ],
     "bars": 16,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "陈致逸"
   },
   {
     "id": "gou-zhi-qi-shi",
     "title": "勾指起誓",
     "subtitle": "ilem 原创曲 勾指起誓",
-    "artist": "洛天依",
     "bpm": 168,
     "difficulty": 3,
     "instrument": "recorder",
@@ -354,7 +366,8 @@
       "A J J A A [AJ] S A A 0 | S A A S A 0 |"
     ],
     "bars": 18,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ilem"
   },
   {
     "id": "guren-no-yumiya",
@@ -376,7 +389,8 @@
       "[SS] [FD] [-A] [-S] | [-S] [FD] [-A] [-A] | S [FD] [-S] [AS] | K [FJ] [-D] S |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Linked Horizon"
   },
   {
     "id": "happy-birthday",
@@ -396,7 +410,8 @@
       "F - 0 |"
     ],
     "bars": 9,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "Mildred J. Hill"
   },
   {
     "id": "haruhikage",
@@ -415,13 +430,13 @@
       "[D-] [SA] [-0] [SD] [FD] S [-0] | [D-] [SA] [-0] [SD] [FD] S [-0] | [D-] [SA] [-0] [SD] [FD] S [-0] | [D-] [SA] [-0] [SD] [FD] S [-0] | [AA] [DD] [SF] [DS] [SS] [ASFD] [SS] [-0] [ASD] - - | [DJ] [LK] [-0] [LK] [-0] L [KJF] - [JS] [FF] [DD] D - | [FD] [SD] [-0] [JA] [-0] | [AA] [SA] - [AJ] [AF] [-0] [DS] [-00] [AA] - |"
     ],
     "bars": 8,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "MyGO!!!!!"
   },
   {
     "id": "hua-hai",
     "title": "花海",
     "subtitle": "《花海》· 周杰伦",
-    "artist": "周杰伦",
     "bpm": 100,
     "difficulty": 2,
     "instrument": "recorder",
@@ -441,7 +456,8 @@
       "A S D [JA] - - | [A-] [L---] [K-] [L---] [A---] - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "interstellar-journey",
@@ -463,7 +479,8 @@
       "S [--SD] [F--J] [-D] | [AK] K K [JF] | [F-SS] - 0 D | [D-SS] - - - |"
     ],
     "bars": 16,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "茶理理"
   },
   {
     "id": "jingle-bells",
@@ -484,7 +501,8 @@
       "F F F [-F] | F D D [DD] | J J F S | A - - - |"
     ],
     "bars": 16,
-    "folder": "folk/usa"
+    "folder": "folk/usa",
+    "credit": "James Lord Pierpont"
   },
   {
     "id": "jue-bie-shu",
@@ -530,7 +548,8 @@
       "- [-A] - 0 |"
     ],
     "bars": 109,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "邓垚"
   },
   {
     "id": "kangding-love-song",
@@ -550,7 +569,8 @@
       "K - J - | K J F - | [JF] [SA] [SA] F | A - - - |"
     ],
     "bars": 12,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "四川民歌"
   },
   {
     "id": "kawaikute-gomen",
@@ -569,7 +589,8 @@
       "A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AA] A S A | [AA] [DD] [DS] [SJ] [0A] | [AA] [AA] [AD] [0J] | [KK] [KJ] [JK] [0A] | [DS] [SA] A S | [DD] [DS] [SJ] [0J] | [KA] [AA] [AD] [0J] | [KK] [KJ] [JA] [0A] | [FD] [SA] A [0J] | [AA] [AA] [LA] [LK] | J 0 0 [0J] | [KK] [KK] [JK] [JF] | J 0 0 [0J] | [AA] [AA] [LA] [LK] | J S A L | A - 0 [KA] | [SA] [KA] 0 [KA] [DS] [AS] 0 [KA] | [DS] [AS] 0 [KA] | D D S A | S - - 0 | A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [AA] [SS] [AA] | A S A 0 | A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AA] | A S A [JD] | A [0A] [SS] [AA] | A S A 0 | A [AA] [SS] [AS] | D L A [JD] | A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AA] A S A | [AA] [DD] [DS] [SJ] [0A] | [AA] [AA] [AD] [0J] | [KK] [KJ] [JA] [0A] | [DS] [SA] A S | [DD] [DS] [SJ] [0J] | [KA] [AA] [AD] [0J] | [KK] [KJ] [JA] [0A] | [FD] [SA] A [0J] | [AA] [AA] [LA] [LK] | J 0 0 [0J] | [KK] [KK] [JK] [JF] | J 0 0 [0J] | [AA] [AA] [LA] [LK] | J S A L | A - 0 [KA] | [SA] [KA] 0 [KA] [DS] [AS] 0 [KA] | [DS] [AS] 0 [KA] | D D S A | S - - 0 | A [AA] [SS] [AS] | D L A [JD] | A [0A] [SS] [AA] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AS] | A S A 0 | A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [AA] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AA] | A S A [JD] | A [0A] [SS] [AA] | A S A [0A] | [AA] [AS] D [0A] | [AA] [AS] D [AA] | S D S A | A 0 0 [0A] | [AA] [AS] D [0A] [AA] [AS] D [AA] | S D S A | A 0 0 [AA] | [JJ] [DD] | [SA] [AA] | [AA] [SA] A [0A] | [AA] [AA] [DS] [SA] | [AA] [SA] A [0A] | [JJ] [JJ] [DD] [SA] | [JJ] [KJ] [J-] [0A] | A - S - | D - F - | J - - - - | 0 0 | J [AA] [0] K J [DF] J | [0A] [SS] [AS] | D L K [JD] | A D J A A 0 0 0 | A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K - - - 0 0 0 [JD] | A [0A] [SS] [AA] | A S A 0 | A [0A] [SS] [AS] | D L A [JD] | A [0A] [SS] [DF] | K J J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AS] A S A 0 | A [0A] [SS] [AS] | D L K [JD] A [0A] [SS] [AS] | D F J 0 | A [0A] [SS] [AS] | D L K [JD] | A [0A] [SS] [AA] | A S A 0 |"
     ],
     "bars": 132,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "HoneyWorks"
   },
   {
     "id": "lost-woods",
@@ -590,7 +611,8 @@
       "K - - - |"
     ],
     "bars": 9,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "近藤浩治"
   },
   {
     "id": "mary-lamb",
@@ -611,7 +633,8 @@
       "S S D S | A - - - |"
     ],
     "bars": 8,
-    "folder": "folk/usa"
+    "folder": "folk/usa",
+    "credit": "美国童谣"
   },
   {
     "id": "mixue-theme",
@@ -630,7 +653,8 @@
       "F F [FK---] | J [JD] S 0 | [DJ] [J-K] [JD] [A-AS] | [DD] [SS] A 0 |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Stephen Foster"
   },
   {
     "id": "natsukage",
@@ -658,7 +682,8 @@
       "S - - [-A] | S - - - |"
     ],
     "bars": 20,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "麻枝准"
   },
   {
     "id": "ode-to-joy",
@@ -677,7 +702,8 @@
       "D D F J | J F D S | A A S D | S [-A] A - |"
     ],
     "bars": 8,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "贝多芬"
   },
   {
     "id": "oh-susanna",
@@ -699,7 +725,8 @@
       "A - - - |"
     ],
     "bars": 17,
-    "folder": "folk/usa"
+    "folder": "folk/usa",
+    "credit": "Stephen Foster"
   },
   {
     "id": "only-my-railgun",
@@ -724,7 +751,8 @@
       "S 0 [SD] [FJ] | D A K A |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "fripSide"
   },
   {
     "id": "outer-wilds-theme",
@@ -746,7 +774,8 @@
       "J J K J | F D S D | J K L J | F - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Andrew Prahlow"
   },
   {
     "id": "peng-you-de-jiu",
@@ -764,13 +793,13 @@
       "D - L - D J D S L - - - | L K J S - K - S D D S [SD] - - - | [SJ] K D - L - [SD] J D S L - - - | L K J S - K - S D D S [SD] - - - | [SS] [DJ] [KJ] [JL] | [AA] [AA] A [SD] [SS] [SA] S - | [SS] [SA] S D | [KK] [KJ] K - | [AA] [AA] A [SD] [SS] [SA] S | [DJ] [KK] [KK] K [DK] J - - - | D K [KA] [KJ] | [DD] [DS] [DJ] [SA] | S [SA] S [SA] [SD] [DS] D - | D K [KL] [KJ] | [DD] [DS] [DJ] [SA] | S [SA] S [SD] [SA] [KJ] K - | D K [KA] [KJ] | [DD] [DS] [DJ] [SA] | S [SA] S [SA] [SD] [DJ] D - | D K [KL] [KJ] [DD] [DS] [DJ] [SA] | S [SA] S [SD] [SA] [KJ] K - - |"
     ],
     "bars": 21,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "李晓杰"
   },
   {
     "id": "senbonzakura-full",
     "title": "千本樱（完整版）",
     "subtitle": "千本桜 · 初音未来 · 作曲 黒うさP",
-    "artist": "初音未来",
     "bpm": 278,
     "difficulty": 3,
     "instrument": "recorder",
@@ -802,7 +831,8 @@
       "S A S F S F J F J K S - S - A - S - |"
     ],
     "bars": 27,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "senbonzakura",
@@ -824,7 +854,8 @@
       "[S--S] [-D] D [-D] | [JK] [SA] D [KA] | F D S A | [SA] [DJ] K - |"
     ],
     "bars": 16,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "shionari",
@@ -851,7 +882,8 @@
       "[FJ] [KL] D - | - - - 0 |"
     ],
     "bars": 17,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "折戸伸治"
   },
   {
     "id": "sparkle",
@@ -871,7 +903,8 @@
       "[-S] - - - | A [SD] [-F] - | [DF] [-J] - [FD] | [-S] S [DS] [-A] |"
     ],
     "bars": 12,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "RADWIMPS"
   },
   {
     "id": "summer-festival",
@@ -896,7 +929,8 @@
       "S D J S | A - - - |"
     ],
     "bars": 16,
-    "folder": "misc/original"
+    "folder": "misc/original",
+    "credit": "佚名"
   },
   {
     "id": "summer-kikujiro",
@@ -919,7 +953,8 @@
       "A - |"
     ],
     "bars": 17,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "久石让"
   },
   {
     "id": "sway-to-my-beat",
@@ -942,7 +977,8 @@
       "[-S--] [D0] [J--F] [-D] | A 0 0 0 |"
     ],
     "bars": 10,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "王可鑫"
   },
   {
     "id": "tian-tian",
@@ -962,7 +998,8 @@
       "J F [0] | A S [0] | L K 0 [0] | [J0] [AS] [KL] [KF] [J0] | 0 0 0 | 0 0 |"
     ],
     "bars": 26,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Mili"
   },
   {
     "id": "toki-wo-kizamu-uta",
@@ -997,7 +1034,8 @@
       "D [-F] - F | - - - - |"
     ],
     "bars": 34,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Lia"
   },
   {
     "id": "tori-no-uta",
@@ -1025,7 +1063,8 @@
       "J - - - |"
     ],
     "bars": 19,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Lia"
   },
   {
     "id": "travelers-encore",
@@ -1045,7 +1084,8 @@
       "A J L - | [JA] [LK] [JK] [LJ] | S J L - | [JA] [LK] [JK] [LS] L |"
     ],
     "bars": 8,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Andrew Prahlow"
   },
   {
     "id": "twinkle-star",
@@ -1068,7 +1108,8 @@
       "F F D D | S S A - |"
     ],
     "bars": 12,
-    "folder": "folk/france"
+    "folder": "folk/france",
+    "credit": "法国民谣"
   },
   {
     "id": "two-tigers",
@@ -1087,7 +1128,8 @@
       "[JK] [JF] D A | [JK] [JF] D A | S J A - | S J A - |"
     ],
     "bars": 8,
-    "folder": "folk/france"
+    "folder": "folk/france",
+    "credit": "法国民谣"
   },
   {
     "id": "wo-bu-ceng-wang-ji",
@@ -1104,13 +1146,13 @@
       "A S D J J - | J K J J D D - | K J A - K J A - | F D F J [FF] - | A S D J J - | A F J D [FK] - | K J A - K J A - | F D F J [FF] - 0 | A S F - [FF] J K S A | A S F - [FF] J K L K | A S F - [FF] J K S A | [AA-] K J - | [AA-] K J - | A S F - [FF] J K S A | A S F - [FF] J K L K | A S F - [FF] J K S A | [AA-] K J - | [AA-] K J - | K - F - 0 |"
     ],
     "bars": 19,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "ChiliChill"
   },
   {
     "id": "xi-lian",
     "title": "昔涟",
     "subtitle": "张韶涵/HOYO-MiX",
-    "artist": "张韶涵",
     "bpm": 60,
     "difficulty": 3,
     "instrument": "recorder",
@@ -1135,7 +1177,8 @@
       "S - 0 0 |"
     ],
     "bars": 13,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "张韶涵"
   },
   {
     "id": "xiang-yang-lu",
@@ -1153,7 +1196,8 @@
       "D - - 0 | A S D | D - - 0 | A S D | D - - 0 | K J D | A - - - 0 | J - - 0 | J K A | J - - 0 | J K A | J - - 0 | J K D | S - - - 0 | D - - 0 | A S D | D - - 0 | A S D | D - - 0 | K J D | A - - - 0 | J - - 0 | J K A | J - - 0 | J K A | J - - 0 | J K D | A - - - 0 |"
     ],
     "bars": 28,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "水谷广实"
   },
   {
     "id": "xiang-yun-duan",
@@ -1175,7 +1219,8 @@
       "D - - [0D] | S 0 [00SA] [SDSA] | S - - 0 |"
     ],
     "bars": 25,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "小霞"
   },
   {
     "id": "yun-yuan-shen",
@@ -1202,13 +1247,13 @@
       "- - - - | 0 0 0 0 |"
     ],
     "bars": 34,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "11o8ubzb",
     "title": "年轮（舒缓版）",
     "subtitle": "张碧晨 · 花千骨 · 主歌与副歌",
-    "artist": "张碧晨",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -1224,7 +1269,8 @@
       "[J--F] F - 0 |"
     ],
     "bars": 25,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "张碧晨"
   },
   {
     "id": "31ofgj4v",
@@ -1243,13 +1289,13 @@
       "[0L] [LK] [KJ] D | [0L] [LS] [KJ] K | [0L] [KL] [SS] S | [0L] [KL] [SS] [DL] | [-L] [LK] [KJ] D | [0L] [LS] [LJ] K | [0J] [KJ] [KL] [-D] | - - - - |"
     ],
     "bars": 44,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "海伦"
   },
   {
     "id": "ubqidv07",
     "title": "天龙八部之宿敌（舒缓版）",
     "subtitle": "许嵩 · 主歌与副歌",
-    "artist": "许嵩",
     "bpm": 96,
     "difficulty": 3,
     "instrument": "recorder",
@@ -1266,7 +1312,8 @@
       "[0F] [FD] [FJ] K | [--JF] J - - | K K [AF] [-J] | J F - - |"
     ],
     "bars": 32,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "14mzqn1g",
@@ -1281,7 +1328,8 @@
       "[KL] [DF0S] [F-D-S--0] [S--0D---] | [F-FD] [SDFK] [LJKF] [JSDS] | [FK] [LJKF] [JSDF] [FDSD] | [F-SD] [JKDF] [DSD-] [SD] | [KL] [DF0S] [F-D-S--0] [S--0D---] | [F-FD] [SDFK] [LJKF] [JSDS] | [FK] [LJKF] [JSDF] [FDSD] | [F-SD] [JKDF] [DSD-] [SS] | [S-AS] [F-AS] [FJKF] [LKLL] | [FF] [ASFS] [KKJF] [FAAA] | [F-AS] [F-AS] [FFJK] [FASA] | [F-FD] [FASF] [LKLL] [FD] | [F-AS] [F-AS] [FJKF] [LKLL] | [FF] [ASFS] [KKJF] [FAAA] | [F-AS] [F-AS] [FFJK] [FASA] | [F-FD] [FASF] [LKLL] [FF] | [KL] [DF0S] [F-D-S--0] [S--0D---] | [F-FD] [SDFK] [LJKF] [JSDS] | [FK] [LJKF] [JSDF] [FDSD] | [F-SD] [JKDF] [DSD-] [SD] | [KL] [DF0S] [F-D-S--0] [S--0D---] | [F-FD] [SDFK] [LJKF] [JSDS] | [FK] [LJKF] [JSDF] [FDSD] | [F-SD] [JKDF] [DSD-] [SS] | [S-AS] [F-AS] [FJKF] [LKLL] | [FF] [ASFS] [KKJF] [FAAA] | [F-AS] [F-AS] [FFJK] [FASA] | [F-FD] [FASF] [LKLL] [FD] | [F-AS] [F-AS] [FJKF] [LKLL] | [FF] [ASFS] [KKJF] [FAAA] | [F-AS] [F-AS] [FFJK] [FASA] | [F-FD] [FASF] [LKLL] [FF] | [-0] 0 0 0 |"
     ],
     "bars": 33,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "daniwellP"
   },
   {
     "id": "8ji9qv5f",
@@ -1304,13 +1352,13 @@
       "[LJLJ] [KJKJ] | [KFKF] [JDJD] | [AA-A] [SD] | [FL] A |"
     ],
     "bars": 36,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "LeaF"
   },
   {
     "id": "rnni31or",
     "title": "モニタリング",
     "subtitle": "《モニタリング》 DECO*27 - feat. 初音ミク",
-    "artist": "初音未来",
     "bpm": 132,
     "difficulty": 2,
     "instrument": "recorder",
@@ -1320,7 +1368,8 @@
       "[K-JF] [A-S0] [0K] [JJ0S] | [SSSS] [A0] [AK] [JJ-0] | [K-JF] [F-0A] [S-AS] [-FJJ] | [JK-A] [AAAA] [AAA-] [SS-0] | [K-JF] [A-S0] [0K] [JJ0S] | [SSSS] [AS-0] [0K] [-J-0] | [J-JF] [F-0A] [S-AS] [-JJJ] | [KK0A] [AAAA] [ASAA] [AS-0] | [FS] [-000] [FJK-] [0J] | [--0F-----000] A [S----------0000000000000] 0 | 0 0 [FJK-] [0J] | [--0F-----000] A [S----------0000000000000] 0 | [K-JF] [A-S0] [0K] [JJ0S] | [SSSS] [AASS] [AK] [JJ-0] | [K-JF] [F-0A] [S-AS] [-FJJ] | [JK-A] [AAAA] [AAA-] [SS-J] | [JJJJ] [FJJ-] [KJ-K] [-J-F] | [-FS-] [FJ] [KJ-K] [-J-F] | [FJS-] [F0K-] [-0F-] [FFJ-] | [KJ-F] [F0J-] [KJ-F] [F0] | K [-L] [SSS-] [SSD-] | [-F--] J [K0] [FFJ-] | [KJ-F] [FK] [0J] [0F] | [FS--] A [S0] [SSS-] | [SF-F] [J--0] [0J-J] [JK-0] | [0KKK] [KL--] [KK] [JF--] | [0F] [JK] [0K--] [KKJ-] | [FF--] [AS] [SS] [AS--] | K [-L] [SSS-] [SSD-] | [-F--] J [K0] [FFJ-] | [KJ-F] [FK] [0J] [0F] | [FS--] A [S0] [SSS-] | [SF-F] [J--0] [0J-J] [JK-0] | [0KKK] [KL--] [KK] [JF--] | [0F] [JK] [0K--] [KKJ-] | [FF--] [AS] [SS] [AS--] | - 0 0 0 |"
     ],
     "bars": 37,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "tfavc8sc",
@@ -1335,13 +1384,13 @@
       "[J----------0000000000000] [F----------0J----------0] [000000000000F----------0] [J----------0K----------0] | [L----------0J----------0] [K----------0F----------0] [J----------0000000000000] 0 | [J----------0F----------0] [S----------0F----------0] [A----------0000000000000] 0 | [S----------0A----------0] [A----------0A----------0] [D----------0000000000000] 0 | [S----------0000000000000] [A----------0S----------0] [000000000000A----------0] [S----------0F----------0] | [J----------0S----------0] [K----------0S----------0] [L----------0000000000000] 0 | [J----------0F----------0] [S----------0F----------0] [L-----------S----------0] [K----------0F----------0] | [J----------0000000000000] 0 0 0 | [J----------0000000000000] [F----------0J----------0] [000000000000F----------0] [J----------0K----------0] | [L----------0J----------0] [K----------0F----------0] [J----------0000000000000] 0 | [J----------0F----------0] [S----------0F----------0] [A----------0000000000000] 0 | [S----------0A----------0] [A----------0A----------0] [D----------0000000000000] 0 | [S----------0000000000000] [A----------0S----------0] [000000000000A----------0] [S----------0F----------0] | [J----------0S----------0] [K----------0S----------0] [L0] 0 | [J----------0F----------0] [S----------0F----------0] [L----------0S----------0] [K----------0F----------0] | [J----------0000000000000] 0 0 0 | [J----------0J-----J-----] [F----------0F----------0] [S-SS] [F----------0000000000000] | [J----------0J-----J-----] [L----------0K----------0] [S----------0000000000000] [S----------0F----------0] | [J----------0J-----J-----] [F----------0F----------0] [SSSS] [F----------0000000000000] | [J----------0F----------0] [S----------0J----------0] [F----------0S----------0] [J----------0000000000000] | [J----------0J-----J-----] [F----------0F----------0] [SSSS] [F----------0000000000000] | [J----------0J-----J-----] [L----------0K----------0] [S----------0000000000000] [S----------0F----------0] | [J----------0J-----J-----] [F----------0F-----F-----] [SSSS] [F----------0000000000000] | [J----------0F----------0] [S----------0J----------0] [F----------0S----------0] [J----------0000000000000] | [J----------0F----------0] [S----------0J----------0] [F----------0S----------0] [J----------0F----------0] | [J----------0F----------0] [S----------0J----------0] [F----------0S----------0] [J----------0F----------0] | [J----------0F----------0] [S----------0J----------0] [F----------0S----------0] [J----------0F----------0] | [J----------0L----------0] [K----------0F----------0] J [-------0] |"
     ],
     "bars": 28,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ZUN"
   },
   {
     "id": "86m0bn5p",
     "title": "我的悲伤是水做的",
     "subtitle": "《我的悲伤是水做的》 - 洛天依",
-    "artist": "洛天依",
     "bpm": 84,
     "difficulty": 2,
     "instrument": "recorder",
@@ -1351,7 +1400,8 @@
       "[K------0F------0] [S----000F------000000000K-------] [-----0S---00F----------0] [S------000000000] | [K------0F------0] [S----000F------000000000K-------] [-----0S---00F----------0] [K------000000000] | [J------0D------0] [A----000D------000000000J-------] [-----0A---00D----------0] [J------000000000] | [K------0F------0] [S------0F------000000000K-------] [------00S------0F-------------00] [K------000000000] | [K------0F------0] [S---00F----0000000K-----] [------00S------0F------0S----000] [S0] | [K------0F------0] [S----000F------000000000K-------] [-----0S---00F----------0] [K------000000000] | [J------0D------0] [A----000D------000000000J------0] [000000A---00D----------0] [J------000000000] | [K------0F------0] [S----0F-----------------] 0 0 | [S------0F------0] [JK-S] [---0F-------K---] [---0000000000000] | [S------0F------0] [JK-S] [---0F-------K---] [---0000000000000] | [K------0J---K---------00] [K------0J------0K-------------00] [L----------0K---------00] [K------0J------0K-------------00] | [F------0S----000S-------------00] [A------0A------0A---------0S---0] [F---------0000000S--------------] [-----0000000] | [S------0F------0] [JK-S] [---0F-------0000] [K------000000000] | [K----0K----0] [K------0J------0F-----------0000] [K----000J------0] 0 | [J---------0F---0J------------000] [J------0F------0J------------000] [J------0F------0K-------------00] [S------0A------0S-------------00] | [F------0J-----00] [K------0S-------] [----------00F----------0] [J0K-] | [-00F] [J------0K-------J---------------] [-000] [F---------00F----------0] | [J-----00K------0] S [0F] [J----0000000K-----------] | [--------00000000000000000F------] [-J------0K-------J--------------] [-000] [F---------00F----------0] | [J-----00K------0] [L--0K---] [----------00J----------0] [J------0K-------] | [-----0] F [-00] [S----0A-S---00A-] | [F----000F-------] [00000000000A---0S---------000000] [F----000F------0] [F----0J-K-------] | [-----0] F [-00] [S---------0A---0S-------------00] | [D-----00F------0] [K------0J-------] [----------00F----------0] [J------0K-------] | [-----0] F [-00] [S---------0A---0S-----------0000] | [D---------00D----------0] [00000000A---S------00000] [D----000D-------] [-------------0000000000000000000] | [F------000000000] [S---------0A---0S-------------00] [A------0S-----00] [D------0] | 0 0 0 0 | [K------0F------0] [S----000F------000000000K-------] [------00S------0F---------------] [S0] | [K------0F------0] [S----000F------000000000K-------] [------00S------0F------000000000] [K0] | [J------0D------0] [A----000D------000000000J------0] [000A-0D-----] [-----0000000] |"
     ],
     "bars": 31,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ChiliChill"
   },
   {
     "id": "1tg0kirc",
@@ -1366,13 +1416,13 @@
       "[S0] [D0F0] [D--0] [A0] | [K0] [L0] [J0] [F0] | S [-0] [D0] [A0] | [K0] [J0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [L0] [J0] [F0] | [S--0] [D0F0] [D--0] [A0] | [K0] [J0] [J0] F | [-000] [F0] [D0] [A0] | [K0] [K0] [J0] F | [-000] [F0] [D0] [A0] | [K0] [L0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [K0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [L0] [J0] F | - 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 | [S0] [DF] [D--0] [A0] | [K0] [L0] [J0] [F0] | [S0] [DF] [D0] [A0] | [K0] [J0] [J0] F | [-000] [F0] [D0] [A0] | [K0] [LJ] [-0F-] [---0] | [S0] [D0F0] [D--0] [A0] | [K0] [J0J-] [-0J0] F | [-000] [F0] [D0] [A0] | [K0] [K0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [L0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [K0] [J0] F | [-0] [F0] [D0] [A0] | [K0] [L0] [J0] [F0] | [S0] [S0] [SK] [-0J-] | - [-000] [K0J0] [F0D0] | [F0] [S0] [SK] [0J] | - [-0] [K0J0] [F0D0] | [F0] [K0] [JK] [0D] | - [---0] [K0J0] [F0D0] | [S0] [K0] [JK] [-0S-] | - [-0] [K0J0] [F0D0] | [S0] [S0] [SK] [0J] | - [-0] [K0J0] [F0D0] | [F0] [S0] [S0K-] [0J] | - [-0] [K0J0] [F0D0] | [F0] [K0] [J0K-] [0D] | - [-0] [K0J0] [F0D0] | [F0] [K0] [J0K0] [0S] | - [-0] [K0J0] [F0D0] | [F0S-] - [---0] 0 |"
     ],
     "bars": 53,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Glass Animals"
   },
   {
     "id": "gncd0gwc",
     "title": "神的随波逐流",
     "subtitle": "《神のまにまに》- 初音ミク、鏡音リン、GUMI",
-    "artist": "初音未来",
     "bpm": 135,
     "difficulty": 2,
     "instrument": "recorder",
@@ -1382,7 +1432,8 @@
       "A S F [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [L--KLK] | [JF] [K0] [K0] [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [J-KJ] | F - 0 0 | 0 [0J] [KL] [L--L] | [L--L] [KJ] [D-AA] [SA] | [SD] - [0A] [S--A] | [S--A] [DS] [AS] [DJ] | [KD] [-S] [DF] [J--D] | [J--D] [JK] [L-KK] [KL] | [KJ] [-S] [DJ] [-S] | [DJ] [-S] [DF] [JK] | [DJ] [-J] [KL] [L--L] | [L--L] [KJ] [D-AA] [SA] | [SD] [-A] [AA] [S--A] | [S--A] [DS] [AS] [DJ] | [KD] [-S] [DF] [J--D] | [J--D] [JK] [LK] [KL] | [KJ] [-S] [DJ] - | [0D] [L--J] [-K] J | - [0J] F F | [F--S] [FJ] [KL] [-K] | [-J] [-F] [--KJ] K | - [0A] [KJ] [-F] | - [0F] [FS] [F--F] | [F--S] [FJ] [KS] [F--S] | [F--S] [FJ] [KK] [L--K] | [-F] - [0S] A | [FF] [-F] [JF] J | - 0 0 0 | A S F [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [L-------K-L-K--0] | [JF] [K0] [K0] [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [J-KJ] | F [0A] [SF] [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [L-------K-L-K--0] | [JF] [K0] [K0] [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] K [J--J] | [F--F] [JK] [KK] [J-KJ] | F - - 0 |"
     ],
     "bars": 52,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "れるりり"
   },
   {
     "id": "gwdjwb80",
@@ -1397,7 +1448,8 @@
       "[D----0A----0D----0A----0] [F----0A----0F----0A----0] [J----0A----0J----0A----0] [F----0A----0F----0A----0] | [D----0A----0D----0A----0] [F----0A----0F----0A----0] [J----0A----0J----0A----0] [F----0A----0F----0A----0] | [J----------0D----------0] [A----------0J----------0] [J----0K----0J----0D----0] [J----------0J----0L----0] | [L----------0L----0K----0] [J----------0F----------0] [D----------0F----------0] [J----------------------0] | [J----------0D----------0] [A----------0J----------0] [J----0K----0J----0D----0] [J----------0J----0L----0] | [L----------0F----0D----0] [F------0L------0] [L------0K------0] [J--------------0] | [J----------0J----0J----0] [F----------0F----------0] [D----0D----0D----0D----0] [S----------0S----------0] | [A----------0A----0A----0] [S----------0S----------0] [D----------0F----------0] [J----------------------0] | [F----------0F----0F----0] [D----------0F----------0] [K----0K----0K----0L----0] [L----------0L----0K----0] | [J----------0J----0F----0] [D------0S------0] [A--------------0] [L--------------0] | [J------0D------0] [A------0J------0] [J----0K----0J----0F----0] [J----------0J----0L----0] | [L----------0L----0K----0] [J----------0F----------0] [D----------0F----------0] [J----------------------0] | [J----------0D----------0] [A----------0J----------0] [J----0K----0J----0F----0] [J----------0K----0L----0] | [L----------0F----0D----0] [F------0L------0] [L------0K------0] [J--------------0] | [L----0J----0L----0J----0] [K----0J----0K----0J----0] [K----0F----0K----0F----0] [J----0D----0J----0D----0] | [F----0A----0F----0A----0] [D----0A----0D----0A----0] [F----0A----0F----0A----0] [J----0A----0J----0A----0] | [L----0J----0L----0J----0] [K----0J----0K----0J----0] [K----0F----0K----0F----0] [J----0D----0J----0D----0] | [A----0A----------0A----0] [S------0D------0] [FL] [A0] |"
     ],
     "bars": 18,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "LeaF"
   },
   {
     "id": "jsrhdvas",
@@ -1420,7 +1472,8 @@
       "[S--S--] [AS--] |"
     ],
     "bars": 20,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "mxi9lbxr",
@@ -1443,7 +1496,8 @@
       "D [JD] S A | - - - [0--J] | D [JD] S A | - - - [0--J] | D [JD] S A | - - - [0--J] | D [JD] S A | - - - 0 |"
     ],
     "bars": 43,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "花粥"
   },
   {
     "id": "w23ogb0p",
@@ -1458,7 +1512,8 @@
       "L [L-LK] [-0] [KK] | [JF] [J-KA] [-0] [AS] | [FS] [FJ] [KK] [KJ-K] | [-0] 0 L [L-LK] | [-0] [KK] [JF] [J-KA] | [-0] [AS] [FS] [FJ] | [KK] [KJ-F] [-0] [000K] | [-J--K-J-] [-K-K] [-J-0] [00J--F--] | [JF-0] [0D-D] [-J-0] [00S-S-0S] | [-S-0S---] [SS0J] [JF] [S-S-0S-S] | [---A--S-] [-A--J-J-] [-F-K] [-J--K-J-] | [-K-K] [-J-0] [0SFJ] [-F--S-S-] | [0000J--S] [-SS0] [00J--F--] [SS-A] | [SJ-F] [-00000S-] [SAAJ] [-F-J] | [-S-0] [000S] [-K-K] [--0S] | [-K-K] [--0F] [-K-K] [--0L] | [-J-D] [--0S] [-K-K] [-KJF] | [0D-J] [-00S] [-K-K] [-KJF] | [0D-J] [-00S] [-K-K] [--0S] | [-K-K] [--0F] [-K-K] [--0L] | [-J-D] [--0S] [-K-K] [-KJF] | [0D-S] [-0] [000L] [---L] | [-LK-] [-00K] [-K-J] [-F-J] | [-KA-] [-00A] [-S-F] [-S-F] | [-J-K] [-K-K] [JK] [-000] | [000L] [---L] [-LK-] [-00K] | [-K-J] [-F-J] [-KA-] [-00A] | [-S-F] [-S-F] [-J-K] [-K-K] | [JF] [-000] [000L] [---L] | [-LK-] [-00K] [-K-J] [-F-J] | [-KA-] [-00A] [-S-F] [-S-F] | [-J-K] [-K-K] [JK] [-000] | [000L] [---L] [-LK-] [-00K] | [-K-J] [-F-J] [-KA-] [-00A] | [-S-F] [-S-F] [-J-K] [-K-K] | [JF] [-000] 0 0 |"
     ],
     "bars": 36,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "陈冠希"
   },
   {
     "id": "3jsbhq0p",
@@ -1475,13 +1530,13 @@
       "D J A - | S D K - | S J S D | A - - - |"
     ],
     "bars": 12,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "陈其钢"
   },
   {
     "id": "5mrabjr0",
     "title": "七里香（雨下整夜-你是我唯一想要的了解）",
     "subtitle": "周杰伦",
-    "artist": "周杰伦",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -1493,13 +1548,13 @@
       "F [0F] [FD] [SA] | [DF] [J--F] [FA] [F-FF] | - [-F] [FK] [JF] | [JK] [L-KK] [-A] [F-FF] | - [0F] [FD] [SA] | [JF] [J-LK] [-F--] [0F] | [FK] [JF] [FD] [J-FF] | F - - 0 |"
     ],
     "bars": 17,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "6bmr19hq",
     "title": "天龙八部之宿敌完整版笛子版",
     "subtitle": "许嵩的歌曲",
-    "artist": "许嵩",
     "bpm": 96,
     "difficulty": 3,
     "instrument": "recorder",
@@ -1533,7 +1588,8 @@
       "D D [JA] [-S] | S A - - | A - 0 0 | 0 0 0 0 |"
     ],
     "bars": 100,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "ry25fbmd",
@@ -1548,7 +1604,8 @@
       "0 0 [KK] [-K] | [AA] [-A] [LK] J | D - [KK] [-K] | [SA] [-A] [LA] L | K - [KK] [-K] | [AA] [-A] [LK] J | D - [KK] [-K] | [SA] [-A] [LA] L | K |"
     ],
     "bars": 9,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "高見沢俊彦"
   },
   {
     "id": "6uncvixm",
@@ -1579,7 +1636,8 @@
       "[DS] [KS] [DS] [0S] | K - - - |"
     ],
     "bars": 68,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "DJ Okawari"
   },
   {
     "id": "c8z9a7hj",
@@ -1626,7 +1684,8 @@
       "S [AA] A S A |"
     ],
     "bars": 34,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ilem"
   },
   {
     "id": "dafj7i4l",
@@ -1642,7 +1701,8 @@
       "[ASFS] K [KJ] - | [ASFS] L [DF] - | [ASFS] F [JD] [SA] | A [JF] - - |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Rick Astley"
   },
   {
     "id": "g8tis6d0",
@@ -1658,7 +1718,8 @@
       "D [DS] D J | [KA] [KJ] K [JD] | S [KD] [SJ] [DS] | A [AK] A - |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "冉昕霖"
   },
   {
     "id": "mnkp39pl",
@@ -1673,7 +1734,8 @@
       "K D D [DF] | D - [D-FJ] | K - [K] J J | D - - 0 | K S S [SD] | S - D - | [JD] J - [LA] | K - - 0 | K A D | [KJ] K - J | [KJ] K - [JJ] | D - - - | S K J | [DS] D - - | S K F | [DS] D J [LA] | K - - - |"
     ],
     "bars": 17,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "久石让"
   },
   {
     "id": "qvh8e6yj",
@@ -1694,13 +1756,13 @@
       "D - - - |"
     ],
     "bars": 25,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "usz8qwaa",
     "title": "暖暖",
     "subtitle": "",
-    "artist": "梁静茹",
     "bpm": 140,
     "difficulty": 1,
     "instrument": "recorder",
@@ -1725,13 +1787,13 @@
       "F J K F | J L L - | L K J A | D - S - | A - |"
     ],
     "bars": 20,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "梁静茹"
   },
   {
     "id": "5ry77kbi",
     "title": "多想听你说月色真美！",
     "subtitle": "月が綺麗ねと言われたい！ - 初音ミク【カササギ】",
-    "artist": "初音未来",
     "bpm": 160,
     "difficulty": 3,
     "instrument": "recorder",
@@ -1741,7 +1803,8 @@
       "[FJ] [KL] [KL] [KL] | K K [J0] S | [0J] [0J] [AJ] [AJ] | A [AD] [AA] [SA] | 0 [0L] [KL] [KL] | K K [J0] S | [0J] [-J] [AA] [AJ] | A [AD] [AA] [SA] | 0 0 [K0] [KK] | [0J] [FJ] [KJ] [AS] | [0S] [DF] [DS] [-F] | [DS] [AS] [DF] [DS] | [0A] [-0] [KK] [KK] | [KJ] [FJ] [FF] [-K] | [0A] [FJ] [KA] [AS] | A F [DS] [AS] | 0 [0L] [LK] [KF] | [0D] [SD] [SD] [SF] | [0D] [KL] 0 [SD] | 0 [KL] 0 [SD] | 0 [0L] [LK] [KF] | [0D] [SD] [D0D-] [SD] | [0F] [KL] 0 [FD] | 0 [FD] 0 [AS] | 0 [0A] [LK] [JD] | [SD] [SD] [SD] [J------0] | [FD] [SD] [SD] [JK] | [---0J---] [JD] [SD] [SJ] | 0 [0A] [LK] [FD] | [SD] [SD] [SD] [SF] | [0D] [DS] [-0] 0 | [FS] A [A0] [AA] | 0 [0A] [LK] [JD] | [SD] [SD] [SD] [J------0] | [FD] [SD] [SD] [JK] | [---0J---] [JD] [SD] [SJ] | 0 [0A] [LK] [FD] | [SD] [SD] [SD] [SF] | [0D] [DS] [-0] 0 | [FD] A [A0] [AA] | [-0] 0 0 0 |"
     ],
     "bars": 41,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "カササギ"
   },
   {
     "id": "8sw2ghqx",
@@ -1763,7 +1826,8 @@
       "A - - - |"
     ],
     "bars": 33,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "田中公平"
   },
   {
     "id": "sqlsuy0y",
@@ -1785,7 +1849,8 @@
       "S A [AA] S A 0 |"
     ],
     "bars": 9,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ilem"
   },
   {
     "id": "v8a57lcl",
@@ -1802,7 +1867,8 @@
       "[SS] F S L A D | A J [DJ] F S A | A - - - - - |"
     ],
     "bars": 11,
-    "folder": "folk/europe-other"
+    "folder": "folk/europe-other",
+    "credit": "弗朗茨·格鲁伯"
   },
   {
     "id": "aqswbhn1",
@@ -1817,7 +1883,8 @@
       "F F F [FFFF] | F F F [FF] | F F F [FFFF] | F F F [FF] | S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] | S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] | S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] | S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] | [SD] [FJ] [K0] [S-] | K S [KJ] [FD] | [SD] [FJ] [K0] [JF] | [DS] [DF] [DS] [AD] | [SD] [FJ] [K0] [S-] | K S [KJ] [FD] | [SD] [FJ] [K0] [JF] | D F J K | [SD] [FJ] [K0] [S-] | K S [KJ] [FD] | [SD] [FJ] [K0] [JF] | [DS] [DF] [DS] [AD] | [SD] [FJ] [K0] [S-] | K S [KJ] [FD] | [SD] [FJ] [K0] [JF] | D F J K | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [KL] | [LL] [KJ] [D-] [JK] | [JF] [DA] [S-] | [KL] S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] | S [0SAS] S [0SAS] | S [0SAS] [S-SJ] [K-JK] [DF] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [JK] | [JF] [DA] [S-] [AS] | [DF] [JK] [S-] [DJ] | [JK] [DS] [D-] [SD] | [JK] [DS] [D-] [KL] | [LL] [KJ] [D-] [JK] | [JF] [DA] [S-] | [KL] | [S-S] [0S-] [S-S] [0S-] | [S-S] [0S-] [S-S] [0S-] | [S-S] [0S-] [S-S] [0S-] | [S-S] [0S-] [S-S] [0S] [S0-] |"
     ],
     "bars": 69,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Alstroemeria Records"
   },
   {
     "id": "i9ugjaha",
@@ -1836,7 +1903,8 @@
       "[JJ] [LJ] [JL] [JJ] | [LJ] [JL] [JS] [DJ] | K - - - |"
     ],
     "bars": 15,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "ヨルシカ"
   },
   {
     "id": "xnatpld4",
@@ -1854,7 +1922,8 @@
       "- [--A-] [S-K-] [K--J] | - [--K-] - [--A-] | K - 0 0 | 0 0 0 0 |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "NEOPLE"
   },
   {
     "id": "zkhbw7xg",
@@ -1872,7 +1941,8 @@
       "D - - [AS] | D - [AF] [AS] | D [DL] [DJ] [FD] |"
     ],
     "bars": 15,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "NEOPLE"
   },
   {
     "id": "ae78cahv",
@@ -1921,7 +1991,8 @@
       "0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 |"
     ],
     "bars": 140,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "KOTOKO"
   },
   {
     "id": "zgennmq7",
@@ -1978,7 +2049,8 @@
       "0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 |"
     ],
     "bars": 172,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Ave Mujica"
   },
   {
     "id": "4ci8skmf",
@@ -1998,7 +2070,8 @@
       "[A--] K K J | A - - 0 |"
     ],
     "bars": 17,
-    "folder": "folk/uk"
+    "folder": "folk/uk",
+    "credit": "苏格兰民歌"
   },
   {
     "id": "83rdbnlw",
@@ -2014,7 +2087,8 @@
       "[SA] [SJ] S A | [SA] [SJ] S A | [LA] [SJ] S A | [LK] [LD] L K |"
     ],
     "bars": 8,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "坂本龙一"
   },
   {
     "id": "gridd9cb",
@@ -2033,7 +2107,8 @@
       "D - - - | F [-S] S [FJ] | K [-F] F [AK] | J [-A] A D | S - - - | S [-K] K [SD] | F [-S] S [DS] | A [-J] J [FJ] | K - A - | S [-K] K [SD] | F [-S] S [JF] | D [-A] A S | D - - - | K J F D | F - S - | F - - - | S - J - | K - - - | F - K - | S - - - | S - D - | K J F D | S - S - | J - K - | S - S - | J - F - | S - A - | J - K - | S - S - | S - - [SD] | F [-S] S [DF] | J [-D] D [FJ] | K - - [JF] | D - A D | F [-S] S [DF] | J [-D] D [FJ] | K [--KK] K [--KK] | K J F D | [SS] [-S] [S-] [SSSS] | S 0 0 0 |"
     ],
     "bars": 59,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "李旭昊"
   },
   {
     "id": "jt5r7qpg",
@@ -2062,13 +2137,13 @@
       "[0A] [-J] J [F-] [DA] [AF] [DF] [F] - [-0] |"
     ],
     "bars": 51,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "トゲナシトゲアリ"
   },
   {
     "id": "kfjwy3b3",
     "title": "大鱼（节选）",
     "subtitle": "周深  ·《大鱼海棠》印象曲",
-    "artist": "周深",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -2085,7 +2160,8 @@
       "[JK] S [JK] [SA] | S [-0] 0 |"
     ],
     "bars": 19,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周深"
   },
   {
     "id": "kpqtdtxf",
@@ -2131,7 +2207,8 @@
       "- - [-0] |"
     ],
     "bars": 56,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Toby Fox"
   },
   {
     "id": "obm3je42",
@@ -2180,7 +2257,8 @@
       "A [SA] [-S] | D [-FDS] - | D [SA] [-S] | D [-FDS] - | 0 0 0 |"
     ],
     "bars": 135,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "MyGO!!!!!"
   },
   {
     "id": "tasxlnfr",
@@ -2198,7 +2276,8 @@
       "[FF] [-J] - K | J [KJ] [-F] [DF] | - [-S] - [SF] | [KJ] [-J] [AD] [DF] | - [-F] [-D] [SA] | [-A] [JJ] F - | F - - - | D - - - | F - - - |"
     ],
     "bars": 18,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "和田光司"
   },
   {
     "id": "tiwvq4x4",
@@ -2219,7 +2298,8 @@
       "A L K L A - |"
     ],
     "bars": 12,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "洛克王国"
   },
   {
     "id": "xm0jn8km",
@@ -2239,7 +2319,8 @@
       "[A-] K K J | A - - 0 |"
     ],
     "bars": 17,
-    "folder": "folk/uk"
+    "folder": "folk/uk",
+    "credit": "苏格兰民歌"
   },
   {
     "id": "zmv5k8m5",
@@ -2257,7 +2338,8 @@
       "[-FJL-] [AA-A] [ADS] A |"
     ],
     "bars": 10,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "RADWIMPS"
   },
   {
     "id": "4pb3qkxr",
@@ -2286,7 +2368,8 @@
       "[-K--] 0 [DS] [J-0A] | [---L] 0 K [00AD] |"
     ],
     "bars": 58,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "spdvz6dg",
@@ -2318,13 +2401,13 @@
       "A D F S | - A A - | - |"
     ],
     "bars": 20,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Toby Fox"
   },
   {
     "id": "ws3qt6kl",
     "title": "葬花",
     "subtitle": "洛天依 · 东方Project《Bad Apple!!》民乐Remix",
-    "artist": "洛天依",
     "bpm": 120,
     "difficulty": 2,
     "instrument": "recorder",
@@ -2337,7 +2420,8 @@
       "[JK] L K J F D | F - - - |"
     ],
     "bars": 8,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ZUN"
   },
   {
     "id": "04isrxj1",
@@ -2355,13 +2439,13 @@
       "J - - - |"
     ],
     "bars": 13,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "久石让"
   },
   {
     "id": "66jyqaq3",
     "title": "宿敌",
     "subtitle": "天空八部之宿敌",
-    "artist": "许嵩",
     "bpm": 144,
     "difficulty": 1,
     "instrument": "recorder",
@@ -2382,7 +2466,8 @@
       "D - D - A - S S - A - 0 |"
     ],
     "bars": 12,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "dxvcfa7w",
@@ -2398,7 +2483,8 @@
       "0 [KK] [JK] L | [LL] [JJ] [-D] [LL] | K - [0D] [JF] | - [KJ] [SS] [-S] | [-D] D - [0D] | [KK] [LL] [0J] [KK] | - [-0] [0K] [JK] | - [FL] [-J] [-K] | - [KK] [JK] L | [LL] [JJ] [-D] [JF] | - [KL] [-J] [-L] | [-L] L - [0D] | [KK] [LL] [-J] [KL] | - 0 [0L] [LK] | - [KL] [-J] [-J] | [JL] [LK] K - |"
     ],
     "bars": 48,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "いとうかなこ"
   },
   {
     "id": "n65hk7rz",
@@ -2414,13 +2500,13 @@
       "[SA] [-A] - [KL] | [AL] [K-FD] [0D] [SA] | [SJ] [-D] [0D] [SA] | [SJ] [-D] [0D] [SA] |"
     ],
     "bars": 8,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Sound Horizon"
   },
   {
     "id": "n6u8gopg",
     "title": "天龙八部之宿敌",
     "subtitle": "许嵩",
-    "artist": "许嵩",
     "bpm": 96,
     "difficulty": 2,
     "instrument": "recorder",
@@ -2445,7 +2531,8 @@
       "S A - - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "w43fa4hi",
@@ -2471,7 +2558,8 @@
       "J S [DF] [-D] | - - - - |"
     ],
     "bars": 31,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "钟逊"
   },
   {
     "id": "5fpc9yfn",
@@ -2489,7 +2577,8 @@
       "[SS] D F J | D J A D | [JS] [-S] - 0 | 0 0 J A |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ミツキヨ"
   },
   {
     "id": "aca0qd8r",
@@ -2532,7 +2621,8 @@
       "0 0 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 |"
     ],
     "bars": 116,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ミツキヨ"
   },
   {
     "id": "qusnwiil",
@@ -2548,7 +2638,8 @@
       "S F K [-F] | [LK] [JF] [JK] F | A F K [-F] | [LK] [JF] [JK] [LK] |"
     ],
     "bars": 8,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Andrew Prahlow"
   },
   {
     "id": "tmq3grmz",
@@ -2568,7 +2659,8 @@
       "D K [KL] [KJ] | [DD] [DS] [DJ] [SA] | S [SA] S [SA] | [SD] [SA] A - | - - 0 0 |"
     ],
     "bars": 31,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "李晓杰"
   },
   {
     "id": "0f92su67",
@@ -2587,7 +2679,8 @@
       "K L [LJ] [-K] | - - - - | J [-F] [-D] [SD] | - - - - | - - [0F] [JK] | - - - - | 0 0 0 [00JJ] | [KS] [FS] [JS] [DS] |"
     ],
     "bars": 40,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "大野克夫"
   },
   {
     "id": "3hgbnrt0",
@@ -2605,7 +2698,8 @@
       "[AL] K [-L] [AS] | [DD] A - [DJ] | K [KJ] K [KJ] | [KJ] [KJ] [KJ] [KL] |"
     ],
     "bars": 16,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "杨千嬅"
   },
   {
     "id": "6w7bd51v",
@@ -2621,7 +2715,8 @@
       "[SS] [DD] [DJ] [DS] | [AA] [AA] [AD] S | [SS] [SA] [KK] K | K [SS] [SS] S |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "传统佛乐"
   },
   {
     "id": "c3qy1dp3",
@@ -2639,7 +2734,8 @@
       "[LK] J F K | [SD] [SD] S D | [LK] J F S | [SS] [KJ] F S |"
     ],
     "bars": 16,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "pjzu7kfw",
@@ -2674,7 +2770,8 @@
       "- - 0 0 | 0 0 0 0 | 0 0 0 0 | 0 0 0 0 |"
     ],
     "bars": 84,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "tkxl7rli",
@@ -2690,7 +2787,8 @@
       "[ASFS] [KK] J - | [ASFS] L [DF] [DS] | [ASFS] F [JD] [SA] | A J F - |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Rick Astley"
   },
   {
     "id": "taqwr9xb",
@@ -2705,7 +2803,8 @@
       "0 [DF] | [FFF-] [K-F] [0FF-] [KL] | [FFF-] [K-F] [0FF-] [FL-] | [FFF-] [K-F] [0FF-] [LK] | [FKLA] [LKFK] A [LLL-] | [FD0D] D A D | - A D A D | [FD] [DF] [-0] K | [AL] [KK] [-F] [-D] | [D0] [0A] [FJ] [0D] | [-A] [-D] [0F] [-D] | [K0] [FA] [-L] [-K] | [-F] [-D] [AD] 0 | [AF] F [0A] [DD] | [DA] [DA] [DA] [A0] | [0D] [-A] [DA] [DF] | F F [AL] [KF] | D 0 A A | A D A [0D] | [FF] [FD] [DD] [DA] | [A0] [DA] [DF] [KF] | F 0 [LL] [KL] | [DF] 0 [LLKJFDSA-0] | [KF] [FD] [-A] [0D] | F [FD] F [DA] | A 0 [LL] [KL] | D F [KL] K | K F A L | K F D A | [JJ] J J [JJ] | [0J] J K K | L - - [KK] | J [0J] J K | L K J J | L - J K | L - K K | J K K [0J] | [JJ] [JK] [KK] L | L - J J | L - - [JJ] | F [0J] [JF] [JK] | K J J F | L - F J | L - - J | F 0 0 [0F] | J - K - | L - K - | - [0D] [DA] [DF] | F 0 0 0 |"
     ],
     "bars": 49,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ryo"
   },
   {
     "id": "l8yutw58",
@@ -2722,7 +2821,8 @@
       "J F D | S K J | F D S | A S - |"
     ],
     "bars": 12,
-    "folder": "folk/uk"
+    "folder": "folk/uk",
+    "credit": "英国传统民谣"
   },
   {
     "id": "ocahzq08",
@@ -2739,13 +2839,13 @@
       "L A L K | K D D D | D S D F | J D K - |"
     ],
     "bars": 12,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "İsmail Hakkı Bey"
   },
   {
     "id": "gxxef2sk",
     "title": "晴天（可能有瑕疵）",
     "subtitle": "",
-    "artist": "周杰伦",
     "bpm": 80,
     "difficulty": 3,
     "instrument": "recorder",
@@ -2755,7 +2855,8 @@
       "[AA] [JA] | [ASA] [JA] | [AA] [JA] | [AJ] [LAJ] | [AA] [JA] | [ASA] [JA] | [AA] [JA] | [AJ] [LAJ] | 0 [JJ] A [SD] | [0J] [JA] [A-] [SDSA] | 0 [JJ] A [SD] | [DFD] [SFD] [SA-] | [JA] [AD] | [FD] [S-AS] | [DD] [DD] | [SDSA] [AA] | [ASSS] [AS-S] | [SSSS] [FF-F] | [FFFF] [FDDS] | 0 [AAAA] | [AS] [DJ] | [FD] [AA] | - [00] | [AAAA] [DA] | [AS] [DJ] | [JF] [AS] | - 0 | [DS] [FD] | [DA] [SF] | [JF] [SA] | [AA] [JJ] | [JJ] [FF] [FF] | [DS] [AD] | [FD] - | [DF] [JD] | [DF] [JK] | [LK] [LL-] | [0L] [LJ] | [JK] [JF] | [SD] [FJ] | [KA] [K-L] | - 0 | [DS] [FD] | [DA] [SF] | [JF] [SA] | [AA] [JJ] | [JJ] [FF] [FF] | [DS] [AD] | [FD] - | [DF] [JD] | [DF] [JK] | [LK] [LL-] | [0L] [LJ] | [JK] [JF] | [AS] [DF] | [JF] - | [DA] - 0 |"
     ],
     "bars": 57,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "1d7gxha7",
@@ -2771,7 +2872,8 @@
       "S [SJ] [DS] A | [SA] [SD] [AS] [AA] | J [-L] [KJ] K | [SA] [SD] [S0] |"
     ],
     "bars": 8,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "程坦"
   },
   {
     "id": "g9a1a0wz",
@@ -2789,7 +2891,8 @@
       "0 0 |"
     ],
     "bars": 13,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "SunSet Swish"
   },
   {
     "id": "4lbvijax",
@@ -2823,7 +2926,8 @@
       "[--00] |"
     ],
     "bars": 20,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Rick Astley"
   },
   {
     "id": "58lyv4vu",
@@ -2839,7 +2943,8 @@
       "[FK] [A-JF] [---0] 0 | [FF] [KA] F 0 | [FK] [A-JF] [---0] 0 | [FF] [KA] F - |"
     ],
     "bars": 8,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "npdt5453",
@@ -2875,7 +2980,8 @@
       "[SF] [J--0] [J--K] K | [KL] [LJ] F K | [SF] L K J | F [JF] [KA] S |"
     ],
     "bars": 88,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "i5dy2gpd",
@@ -2892,13 +2998,13 @@
       "D - - - |"
     ],
     "bars": 9,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "祖海"
   },
   {
     "id": "012vznbv",
     "title": "千本樱-完整版",
     "subtitle": "千本桜 · 黒うさP feat. 初音ミク",
-    "artist": "初音未来",
     "bpm": 154,
     "difficulty": 3,
     "instrument": "recorder",
@@ -2946,7 +3052,8 @@
       "[L--L] [-K] L 0 |"
     ],
     "bars": 153,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "1v32u00e",
@@ -2964,7 +3071,8 @@
       "K D D [JS] | [AL] [AS] [DL] A | [FD] A K F | [DA] K A S |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "三輪学"
   },
   {
     "id": "62r6r6dn",
@@ -2983,7 +3091,8 @@
       "0 [JF] [SS] [SS] | S [SA] D S | 0 [JF] S [SS] | S [SA] 0 - | - [JF] S [SS] | S [SA] D S | [0K] [JF] [JF] [SF] | [JK] [JF] [JF] [SS] | [SS] [SS] K J | K J K J | [JF] [FJ] K J | [FF-] [KK-] K A | [0F] [FJ] K [JJ] | [FJ] K J K | [0F] [FJ] K [FJ] | [SS] [SS] [FF] [KL] | [L] 0 - [-A] | [DD] [DD] [DA] [AA] | S 0 0 [0J] | [DD] [DD] [DA] [AA] | S 0 [FF] [FF] | K [JF] [FD] [SA] | S S [SF] [-D] | [-A] 0 [FD] [SA] | S S [SF] [-J] | [-D] [-A] [FD] [SA] | S 0 [FD] [SA] | [SD] [0A] A D | - S - - | 0 [-D] [FD] [SA] | S S [SF] [-D] | [-A] 0 [FD] [SA] | S S [SF] [-J] | [-D] [-A] [FD] [SA] | S 0 [FD] [SA] | [SD] [0A] A D | - S - - | D - F - | 0 0 0 0 | J - J - | K - - - | 0 0 K D | - S - - | J - J - | K - - - | 0 [-A] [FD] [SA] | S S [SF] [-J] | [-A] 0 [FD] [SA] | S S [SF] [-J] | [-D] [-A] [FJ] [KF] | S 0 [FJ] [KF] | J [0K] K D | - S - - | 0 [-A] [FD] [SA] | S - 0 0 | D - 0 0 | F - - [FJ] | K L J F | S 0 0 0 | D - J - | F - - - | F - - - |"
     ],
     "bars": 108,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Lil Nas X"
   },
   {
     "id": "19oc4khw",
@@ -3001,7 +3110,8 @@
       "[JJ] [-J] [JF] [DS] | [S-DA] - - [DF] | D [DS] S J | D [DS] S - |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "久石让"
   },
   {
     "id": "wykrzgv9",
@@ -3019,7 +3129,8 @@
       "F [AL] - A | S [DA] - - | [AL] K L J | K - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "久石让"
   },
   {
     "id": "cr4al9c4",
@@ -3042,7 +3153,8 @@
       "A [-0] 0 |"
     ],
     "bars": 33,
-    "folder": "misc/original"
+    "folder": "misc/original",
+    "credit": "花之祭P"
   },
   {
     "id": "fag3xmf6",
@@ -3059,7 +3171,8 @@
       "A [0D] L [0D] | K [JF] J [0A] | [SF] [KA] [LJ] [DS] | D - [JK] [LD] |"
     ],
     "bars": 12,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "久石让"
   },
   {
     "id": "qjye4gxa",
@@ -3077,7 +3190,8 @@
       "A - [KL] [AD] | K [-D] [KS] [DS] | L - [SA] [LA] | K - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "石进"
   },
   {
     "id": "ca0s3ctm",
@@ -3094,7 +3208,8 @@
       "K - - - | A [-D] L [-D] | K [JF] J [-A] | [SF] [KA] [LJ] [DS] |"
     ],
     "bars": 12,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "久石让"
   },
   {
     "id": "zknuxzbc",
@@ -3112,7 +3227,8 @@
       "J - [-A] [SA] | F [DS] [-A] - | F [DS] [-A] [-A] | S [KA] [-A] [SS] |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "辻亚弥乃"
   },
   {
     "id": "nxduv6dl",
@@ -3127,7 +3243,8 @@
       "K K K [JD] | J K K 0 | L K K [KJ] | [JD] S D 0 | S S S [-A] | A [SD] D [SD] | J - D - | [LK] J K 0 | L [-K] K 0 | [JD] [JK] K 0 | L [-K] K 0 | J [SF] D 0 | A A D D | [SA] [SD] J - S D J K | [LK] J K 0 |"
     ],
     "bars": 15,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "朱廉洁"
   },
   {
     "id": "31metzkz",
@@ -3144,7 +3261,8 @@
       "D - | [AA] [AA] | D - | [AA] [AA] | D - | [JA] [AS] | D - | K [-J] | D S | K - | - 0 | A A | K [-J] | [DD] [DJ] | [AA] [AS] | [D0] [D0] | D 0 | S [-A] | S A | D [-J] | S A | A [-S] | D J | J [-A] | S D | D [-D] | K K | K [-D] | J J | [D-D] D | [A-A] [A0] | [K-K] [K0] | [D-D] [D0] | [L0] [J0] | K 0 |"
     ],
     "bars": 43,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "沈亚威"
   },
   {
     "id": "e4b4ximc",
@@ -3172,13 +3290,13 @@
       "[-D] [-S] [-A] [-J] | - [-0] [FD] [F-DF] | [-D] |"
     ],
     "bars": 55,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "KITSCHKRIEG"
   },
   {
     "id": "efvc56i3",
     "title": "月亮之上",
     "subtitle": "广寒宫破阵曲，凤凰传奇 演唱、何沐阳 词曲",
-    "artist": "凤凰传奇",
     "bpm": 105,
     "difficulty": 2,
     "instrument": "recorder",
@@ -3188,7 +3306,8 @@
       "0 0 [0D] [KL] | K - [0D] [KL] | J - [0D] [KL] | [K--J] [-D] [S-KK] [-J] | [KJD-] - [0D] [KL] | K - [0K] [L--K] | [LKJ-] - [00DD] [KL] | [KJ] [DD] [S-KK] [-J] | [KJD-] - [0K] [DS] | [S-AS] - [0D] [JK] | [-A] 0 [AD-A] [D--S] | - - [S--A] [D--K] | - - - - |"
     ],
     "bars": 13,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "凤凰传奇"
   },
   {
     "id": "gxlcyx8e",
@@ -3210,7 +3329,8 @@
       "L D K D A D K D A D F J J F D F - | L D K D A D K D A D F J J F D F - |"
     ],
     "bars": 18,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Toby Fox"
   },
   {
     "id": "0csj9jyj",
@@ -3225,7 +3345,8 @@
       "0 0 [0J] [KL] | D [0D] [0J] [KJ] | [KD] [JK] 0 0 | K [KK] [0K] [KD] | [KL] [LK] [0J] [KL] | K [0K] [0J] [KJ] | [KL] [LK] [0L] L | K [KK] [0K] [KD] | [D-S] [0A] [AJ] [KL] | J [0L] [0K] [JF] | [K0] [LK] [0K] K | K [KL] [0L] K | [FJ] [KJ] [0J] [KL] | K [0K] [0J] [KJ] | [KL] [LK] [0K] K | K [KL] [0K] K | [L-K] [J] [F-J] [0K] |"
     ],
     "bars": 17,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "wowaka"
   },
   {
     "id": "o0zgci25",
@@ -3243,7 +3364,8 @@
       "J [DJ] [KJ] [KJ] | F D A - | [AS] D J D | [FF] D S A |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ConcernedApe"
   },
   {
     "id": "b4f1lovu",
@@ -3261,7 +3383,8 @@
       "[SD] [SK] S - | S [SD] [SD] [JD] | [SD] [SA] K - | K - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "坂本龙一"
   },
   {
     "id": "r0c7iqsi",
@@ -3292,7 +3415,8 @@
       "K - - - K |"
     ],
     "bars": 59,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "高梨康治"
   },
   {
     "id": "omyrb7nw",
@@ -3308,13 +3432,13 @@
       "[J-A] [A-D] | [K-D] J | [J-K] [J-D] | [F-D] S | [A-S] [S-F] | L [K-J] | [F-F] [D-S] | A S | A - | - - | K [K-J] | [FJK] J | [S-D] [F-S] | J - | K J | [S-D] [F-S] | J - | - 0 | [K0] [J0] | [F0] 0 | S [L-K] | [J-K] [J-F] | 0 [J-K] | D [-S] | A - | - - |"
     ],
     "bars": 35,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "菊池俊辅"
   },
   {
     "id": "blttd1mf",
     "title": "转生苹果",
     "subtitle": "転生林檎 · 初音ミク · 词曲 ピノキオピー",
-    "artist": "初音未来",
     "bpm": 120,
     "difficulty": 3,
     "instrument": "recorder",
@@ -3417,13 +3541,13 @@
       "K [-K] [KA] K 0 |"
     ],
     "bars": 94,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ピノキオピー"
   },
   {
     "id": "9xsv0hv6",
     "title": "妄想感伤代偿联盟",
     "subtitle": "妄想感傷代償連盟 · DECO*27 feat. 初音未来",
-    "artist": "初音未来",
     "bpm": 110,
     "difficulty": 3,
     "instrument": "recorder",
@@ -3450,13 +3574,13 @@
       "[DJDJ] D [DSDS] S | [0A] [A-J] A S | [DJDJ] D [DSDS] S | [SA] [SA] K 0 |"
     ],
     "bars": 72,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "9fdj4krg",
     "title": "妄想感伤代偿联盟",
     "subtitle": "妄想感傷代償連盟 · DECO*27 feat. 初音未来",
-    "artist": "初音未来",
     "bpm": 110,
     "difficulty": 3,
     "instrument": "recorder",
@@ -3469,7 +3593,8 @@
       "[DJDJ] D [DSDS] S | [0A] [A-J] A S | [DJDJ] D [DSDS] S | [SA] [SA] K 0 |"
     ],
     "bars": 13,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "rml7jxoz",
@@ -3491,7 +3616,8 @@
       "D S A | A - S | A - - | 0 0 0 |"
     ],
     "bars": 32,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ConcernedApe"
   },
   {
     "id": "dtcxyti9",
@@ -3511,7 +3637,8 @@
       "[0AAA] [AA] [LAL] [KAS] | [DK] [JJJS] [JJJ-] [LA] | [0KKA] [AA] [LAL] [KAS] | [DK] [JJJS] [JJJ-] [LA] |"
     ],
     "bars": 24,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "Neru & z'5"
   },
   {
     "id": "fz3vp18m",
@@ -3541,7 +3668,8 @@
       "K 0 [LA] |"
     ],
     "bars": 58,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "なきそ"
   },
   {
     "id": "hjabbpz5",
@@ -3560,13 +3688,13 @@
       "D [K-J] K [KJ] | K [S-A] S - | [A-A] [AS] [DD] [SA] | J L K - | - - - - |"
     ],
     "bars": 26,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "祖海"
   },
   {
     "id": "tvhy7rv3",
     "title": "告白气球",
     "subtitle": "周杰伦演唱 方文山作词 周杰伦作曲",
-    "artist": "周杰伦",
     "bpm": 94,
     "difficulty": 1,
     "instrument": "recorder",
@@ -3580,7 +3708,8 @@
       "[0A] [LK] | - [LK] [-J] - | F [JK] [-L] - | K [AS] [-D] [-S] | - - - - |"
     ],
     "bars": 26,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "21nk8iqe",
@@ -3598,7 +3727,8 @@
       "J [DJ] L [-L] | K L J - | J [SD] F [-A] | A - - 0 |"
     ],
     "bars": 16,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "李叔同"
   },
   {
     "id": "yynkiszc",
@@ -3617,7 +3747,8 @@
       "- - - - |"
     ],
     "bars": 17,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "鹿乃"
   },
   {
     "id": "1ymdifrl",
@@ -3632,13 +3763,13 @@
       "L [KK] [JK] [0K] | [-L] K [0F] [FF] | [LL] [KL] [KK] [JJ] | [-L] [LL] [LK] [-0] | L [KK] [JK] [0K] | [-L] K [0F] [FF] | [LL] [KL] [-K] [JJ] | 0 [AS] [-S] [-A] |"
     ],
     "bars": 8,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "wotaku"
   },
   {
     "id": "kurd9782",
     "title": "雨爱",
     "subtitle": "",
-    "artist": "杨丞琳",
     "bpm": 220,
     "difficulty": 3,
     "instrument": "recorder",
@@ -3665,7 +3796,8 @@
       "[SD] D - A A 0 A S D J F - D A - A |"
     ],
     "bars": 18,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "杨丞琳"
   },
   {
     "id": "q97ux3m5",
@@ -3695,13 +3827,13 @@
       "[SD] [SA] A - |"
     ],
     "bars": 16,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "要不要买菜"
   },
   {
     "id": "j822q6ny",
     "title": "送别",
     "subtitle": "朴树 《厨子·戏子·痞子》片尾曲",
-    "artist": "朴树",
     "bpm": 80,
     "difficulty": 1,
     "instrument": "recorder",
@@ -3714,7 +3846,8 @@
       "[AA] [SA] J 0 | K L J - | J [SD] [F0] S A - - | 0 |"
     ],
     "bars": 16,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "朴树"
   },
   {
     "id": "yf0fo1pq",
@@ -3732,7 +3865,8 @@
       "[LJ] [DL] [KD] [JD] | [-0] 0 [D-DA] F |"
     ],
     "bars": 21,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "佚名"
   },
   {
     "id": "mpgmr1iu",
@@ -3752,7 +3886,8 @@
       "0 0 [AD] [S-A0] |"
     ],
     "bars": 21,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ryo"
   },
   {
     "id": "jaoasy7u",
@@ -3770,13 +3905,13 @@
       "[SA] A D [FD] | [SA] [S-DS] [AS] A |"
     ],
     "bars": 9,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "シャノン"
   },
   {
     "id": "v7830tj6",
     "title": "泡沫",
     "subtitle": "泡沫 · 邓紫棋",
-    "artist": "邓紫棋",
     "bpm": 68,
     "difficulty": 2,
     "instrument": "recorder",
@@ -3806,7 +3941,8 @@
       "[SS] [AS] A - |"
     ],
     "bars": 21,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "邓紫棋"
   },
   {
     "id": "tzwiu7pj",
@@ -3828,7 +3964,8 @@
       "0 [SS] [SD] [FD] [SS] | [JJ] [-J] J [DK] | - - - - |"
     ],
     "bars": 22,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "肖白"
   },
   {
     "id": "bbf0cu8u",
@@ -3849,7 +3986,8 @@
       "J J K K J J J K | J J K K S S A S | D J A S S S A |"
     ],
     "bars": 27,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "川村ゆみ"
   },
   {
     "id": "41qvlipd",
@@ -3885,7 +4023,8 @@
       "S D S A A - - - - |"
     ],
     "bars": 43,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "坂本龙一"
   },
   {
     "id": "wybz0lzx",
@@ -3900,7 +4039,8 @@
       "A J F K | - F J K J F J | A J F A | - F J K J F J | A J F A | - F K A S - - | A - - | - F J J F A - 0 | K A S D S F K J J F J J K A - | F K A S - - | A - | S - | F J J F A - | - K A S F J A J F S F J J F F - | S F J J F F - |"
     ],
     "bars": 15,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Wiz Khalifa & Charlie Puth"
   },
   {
     "id": "pzpp8mht",
@@ -3924,7 +4064,8 @@
       "A 0 |"
     ],
     "bars": 37,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "聂耳"
   },
   {
     "id": "x2d4amb7",
@@ -3945,7 +4086,8 @@
       "S 0 K 0 | [DJ] [FD] S 0 | [SS] [DF] D A |"
     ],
     "bars": 27,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "林海"
   },
   {
     "id": "k580pw1d",
@@ -3975,7 +4117,8 @@
       "[A--A] [AS] [DD] [SA] | J [A--K] K - |"
     ],
     "bars": 62,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "祖海"
   },
   {
     "id": "4uxazjb6",
@@ -3990,7 +4133,8 @@
       "S S - 0 D 0 | D - 0 D D - | F J - 0 F - | - 0 | F F - 0 J - | J - 0 J - 0 | F J - 0 F - | - 0 | 0 S - 0 D 0 | D - - 0 D - | F J - 0 F - | 0 A - 0 S - | 0 K - 0 J - | 0 F - D - 0 | F S - - - - | 0 | S S - 0 D 0 | D - 0 D D - | F J - 0 F - | - 0 | F F - 0 J 0 | J - 0 J J - | F J - 0 F - | - 0 | S S - 0 D 0 | D - - 0 D - | F J - 0 F - | 0 A 0 A S - | 0 K - 0 J - | 0 F - D - 0 | F S - - - 0 | 0 S - K J - | 0 F - 0 S - | 0 S - K J - | 0 F - 0 S - | 0 A 0 A - 0 | S S - 0 A - | S S - 0 A 0 | A S 0 D F 0 | F D - A - 0 | 0 S - 0 D - | 0 F - J - 0 | 0 F - 0 J - | 0 F - J K - | - 0 0 J K - | - 0 0 J - 0 | K J - K K - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 D D | F J - 0 F - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 L 0 | L K 0 L K 0 | K J - F - 0 | S S - D F - | J - 0 J D - | F J - 0 F - | - - 0 0 S - | 0 D - 0 F - | 0 J 0 A - 0 | J - 0 F - - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 D D | F J - 0 F - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 L 0 | L K 0 L K 0 | K J - F - 0 | S S - D F - | J - - 0 D - | F J - 0 F - | - - 0 0 S - | D D - 0 F - | 0 J - 0 D - | F D - F S - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 D - | F J - 0 F - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 L - | L K 0 L K 0 | K J - F - 0 | S S 0 D F 0 | J - 0 D - 0 | F J - 0 F - | - - 0 0 S - | 0 D - 0 F - | 0 J - A - 0 | J - 0 J F - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 D - | F J - 0 F - | - - 0 0 S - | 0 K - 0 S - | 0 K - 0 L - | L K 0 L K 0 | K J - F - 0 | S S - D F - | J - 0 D - 0 | F J - 0 F - | - - 0 0 S - | 0 D - 0 F - | 0 J - A - 0 | J - 0 J F - |"
     ],
     "bars": 111,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "samfree"
   },
   {
     "id": "phnide32",
@@ -4037,7 +4181,8 @@
       "A L | K - |"
     ],
     "bars": 130,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "シャノン"
   },
   {
     "id": "sry9hrj7",
@@ -4055,7 +4200,8 @@
       "[KK] J S D | A |"
     ],
     "bars": 8,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "Mildred J. Hill"
   },
   {
     "id": "aupjzo29",
@@ -4072,7 +4218,8 @@
       "[SA] A - [LK] | K - 0 [AL] | A - 0 [AL] | [LA] A - - |"
     ],
     "bars": 12,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "泽野弘之"
   },
   {
     "id": "bf0c0xva",
@@ -4087,7 +4234,8 @@
       "J J J D J J D - - | J J J D J S A - - | J J D S D K S - | S S A S D J D - | 0 J J D J J J K | 0 J J D J K L A - | 0 J J D S D K S | 0 F D - S A - - |"
     ],
     "bars": 8,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "李荣浩"
   },
   {
     "id": "3d1aphmy",
@@ -4104,7 +4252,8 @@
       "[KJ] [DJ] [KA] [SD] | [LL] [JS] [DK] [DD] | [AS] [FJ] [JS] [DA] | D - - - |"
     ],
     "bars": 12,
-    "folder": "misc/other"
+    "folder": "misc/other",
+    "credit": "在虚无中永存"
   },
   {
     "id": "c9rowsnb",
@@ -4122,7 +4271,8 @@
       "D J A D | [FD] [FS] [0A] [LA] | A - - - | 0 - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "近藤浩治"
   },
   {
     "id": "7mrwrje3",
@@ -4163,7 +4313,8 @@
       "D - - S | S - - - | K - - - |"
     ],
     "bars": 107,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "就是南方凯"
   },
   {
     "id": "ntnj9iq1",
@@ -4179,7 +4330,8 @@
       "[JK] [AS] D - | [KJ] [DJ] D - | [JK] [AS] J D | [JJ] D S - |"
     ],
     "bars": 8,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "西门振"
   },
   {
     "id": "612rdmgj",
@@ -4194,13 +4346,13 @@
       "F S F K J | 0 0 | [FD] F | 0 0 | [JD] F D S D | F S F K J | 0 0 | [FD] D | 0 0 | [DS] D K J D | F S F L J | 0 0 | [FD] D | 0 0 | [FD] L | 0 | K J F | 0 | S K J | 0 0 | [FD] D | 0 0 | [FD] F K J D F - |"
     ],
     "bars": 23,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "Ken Arai"
   },
   {
     "id": "30mf0m4d",
     "title": "素颜（节选）",
     "subtitle": "素颜",
-    "artist": "许嵩",
     "bpm": 160,
     "difficulty": 1,
     "instrument": "recorder",
@@ -4210,7 +4362,8 @@
       "A S D D F D D - | F D S S S D D S - | S A A A A S D A A A L L L K J | 0 A L K K K D S 0 | A S K J D S D 0 | S D F 0 S D F 0 S D F F F D S | 0 A S D D F D D - | F D S S S D D S - | S A A A A S D A A A L L L K J | 0 A L K K K D S 0 | A S K J D S D 0 | S D F 0 S D F 0 S D F - D - F D K A - - - |"
     ],
     "bars": 12,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "nhgjxjne",
@@ -4239,7 +4392,8 @@
       "D [SA] [SJ] [SA] | [JA] [SD] D - | K J K [JA] | K - - 0 |"
     ],
     "bars": 60,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "泽国同学"
   },
   {
     "id": "oxzb2lia",
@@ -4285,7 +4439,8 @@
       "K J F D | S A S D | F J K L | A - - - |"
     ],
     "bars": 128,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "DJ Okawari"
   },
   {
     "id": "iawpjpky",
@@ -4310,7 +4465,8 @@
       "J J K D S A A - 0 |"
     ],
     "bars": 11,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "筷子兄弟"
   },
   {
     "id": "6xg6o3fa",
@@ -4332,7 +4488,8 @@
       "S D A - K K K - J K - |"
     ],
     "bars": 8,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "马健涛"
   },
   {
     "id": "6o34xx43",
@@ -4352,7 +4509,8 @@
       "J J K J | D J S - | S S S D | S D J D | S A J |"
     ],
     "bars": 10,
-    "folder": "misc/other"
+    "folder": "misc/other",
+    "credit": "杨羊烊"
   },
   {
     "id": "nd0provr",
@@ -4368,7 +4526,8 @@
       "0 [AS] [DF] | [J0] D [-S] | [DS] A [-A] | [AS] J - | 0 [KJ] [FD] | S D J | A - A | S - - | 0 [FJ] [KL] | [L0] K [-J] | [KJ] J [-F] | [KJ] F | 0 [FJ] [KL] | L K J | K - L | K - - |"
     ],
     "bars": 24,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "block souls"
   },
   {
     "id": "n3hs10dw",
@@ -4383,7 +4542,8 @@
       "D S | [SA] [A-AA] - [DS] | [SA] [S-JD] - [DF] | [J-AA] [-K] [JF] [DA] | [A-A] [-S] A - | 0 0 0 0 | [0DF] [J-DJ] [-D-J] [--KJ] [-JDJ] | [F-DS] [-A-D] - [0-AS] | [D-FD] [-A-S] [DDFD] [-D-D] | [D-SS] [-A-A] - [0-DF] | [J-DJ] [-D-J] [--KK] [-KKK] | [KKLL] [KJ-L] - [0-DF] | [J-DJ] [-D-J] [J-LL] [-L-L] | [KKJJ] [KL-L] - |"
     ],
     "bars": 14,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "halyosy"
   },
   {
     "id": "v4entlel",
@@ -4398,7 +4558,8 @@
       "K J K S | D J K J | K S D J | K J K S | D J L K | J S D J | K J K S | D J K J | K J K S | D J K J | K S D J | K J K S | D J L K | J S D J | K J K S | D J K J |"
     ],
     "bars": 16,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "河辺千恵子"
   },
   {
     "id": "7gimmvxx",
@@ -4420,7 +4581,8 @@
       "0 [JFA] 0 | [ASDA] [DF-] 0 | S [-A] | D - - - |"
     ],
     "bars": 22,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "lnhdnogi",
@@ -4435,13 +4597,13 @@
       "D J A S D - S A | D J A S D - S A | D J A S D - - S D - - | 0 D J A S D - S A | J D S A D - S A | D J A S D - S A - - | 0 A J K A S - - D D - - | J D S A S - D D - - | K K D S D J - - | J D S J A - | 0 K D S A K D S A A - - - |"
     ],
     "bars": 11,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "佚名"
   },
   {
     "id": "qt15vi9e",
     "title": "天外来物v0.1（节选）",
     "subtitle": "薛之谦 · 作曲 罗小黑",
-    "artist": "薛之谦",
     "bpm": 68,
     "difficulty": 3,
     "instrument": "recorder",
@@ -4452,13 +4614,13 @@
       "A - 0 [AAL-] | [LA] [L-JJ] [JD-S] [S-DF] | [FD--] - 0 [AA-K] | [KJJ-] [J-DD] [DA-K] [AD-A] |"
     ],
     "bars": 8,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "薛之谦"
   },
   {
     "id": "i57o6o8f",
     "title": "安河桥",
     "subtitle": "宋冬野《安河桥》第一段",
-    "artist": "宋冬野",
     "bpm": 60,
     "difficulty": 2,
     "instrument": "recorder",
@@ -4468,13 +4630,13 @@
       "[00DA] [DDAD] S [DS] | [AA--] - 0 [00JJ] | [K-JK] [-J] [0S] [SJ] | [-J] D - 0 | [00DD] [D-AD] [S--D] [D-SA] | [-K--] - 0 [00SS] | [D-SA] [SA] 0 [S-AA] | [SA--] - 0 [00JJ] | L [00LL] [LK] [00KK] | [LL] [LK] [KJ] K [KJ] | [K-JL] [---L] [LLL-] [LL-] | [JD-] - 0 [0JJ] | L [L-KK] [LL] [K-KK] | [LL] [L-KJ] [-K] [0-KJ] | [KJ] [L-KK] 0 [S-SA] A - - |"
     ],
     "bars": 15,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "宋冬野"
   },
   {
     "id": "zgpfa57x",
     "title": "天外来物v0.2（全曲）",
     "subtitle": "薛之谦 · 作词 薛之谦 / 作曲 罗小黑",
-    "artist": "薛之谦",
     "bpm": 68,
     "difficulty": 3,
     "instrument": "recorder",
@@ -4501,7 +4663,8 @@
       "[AD] [DD] [DL] [LL] | [LKJ] - - - |"
     ],
     "bars": 70,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "薛之谦"
   },
   {
     "id": "cg10p5iu",
@@ -4527,7 +4690,8 @@
       "[KK] [KDDF] | [J-0FD-S-] D |"
     ],
     "bars": 52,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "椎名もた"
   },
   {
     "id": "y481qp1z",
@@ -4545,7 +4709,8 @@
       "D - J - | L - K - - |"
     ],
     "bars": 14,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "牧野忠義"
   },
   {
     "id": "a8ee1j5o",
@@ -4576,7 +4741,8 @@
       "J [JK] | [LJ] [KL] | [A-0] | [AAA] A - - |"
     ],
     "bars": 74,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "王莘"
   },
   {
     "id": "d6pngbmv",
@@ -4595,7 +4761,8 @@
       "K [K--J] K D | L [L--L] [K--D] D | [S--S] [SS] [SS] [AS] | D L K - |"
     ],
     "bars": 22,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "王路明"
   },
   {
     "id": "o79nq8o3",
@@ -4613,7 +4780,8 @@
       "[JD] [JD] [JD] A | [SF] [DS] A |"
     ],
     "bars": 8,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "波兰民歌"
   },
   {
     "id": "4i8bq6s7",
@@ -4631,7 +4799,8 @@
       "D F J F | D K J - | D - - - | 0 0 0 0 |"
     ],
     "bars": 16,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "佚名"
   },
   {
     "id": "419k8dbo",
@@ -4646,13 +4815,13 @@
       "A 0 A - D 0 | A 0 A - D 0 | A 0 A 0 A S | D A J - - D | S - J - S - | A K D - - A | L - - - A L | K - L - A S | J - A - S D | F - F D S A | S - - - A S | D A J - - D | S - J - S - | A K K - L A | J - - - - J | K - L - A S | J - A - S D | F - F D S A | A - A - D - | A - A - D F | J - J - J - | J - J K J F | D - D - D - | D - D F D S | A - A - A L | K - L - L A | S - S D S D | S - - - D F | J - J - J - | J - J K J F | D - D - D - | D F D S A L | K - K L A S | J - A - S D | S - - - S A | A - - - - - |"
     ],
     "bars": 36,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "木村弓"
   },
   {
     "id": "1kchtk86",
     "title": "平凡之路",
     "subtitle": "朴树",
-    "artist": "朴树",
     "bpm": 340,
     "difficulty": 3,
     "instrument": "recorder",
@@ -4662,13 +4831,13 @@
       "0 0 A - D - A - | 0 0 A - F - A - | 0 0 A - D - A - | L - A - S - J - | 0 0 A - D - A - | 0 0 A - F - A - | 0 0 A - D - A - | L - A - S - J - | 0 0 D - D - K K | - 0 A - S - D D | - - - - 0 0 0 0 | S - - - 0 0 0 0 | 0 0 D - D - K K | - - 0 J J - 0 F | D - - - 0 0 0 0 | S - - - J - - - | 0 0 D - D - K - | - 0 A - S - D - | - - - - 0 0 0 0 | D - - - S - A - | 0 0 D - D - A F | - 0 F - F D - A | - - - - 0 0 0 0 | S - D - S - A - | 0 0 D - D - K K | - 0 A - S - D D | - - - - 0 0 0 0 | S - - - 0 0 0 0 | 0 0 D - D - K K | - - 0 J J - 0 F | D - - - 0 0 0 0 | S - - - J - - - | 0 0 D D D - K - | - 0 A A S - D - | - - - - 0 0 0 0 | D - - - S - A - | 0 0 D - D - A - | F - F F - - D - | A - - - - - 0 0 | S 0 J - K - L - | A - L A 0 J K - | K - - - J 0 F D | - - D - D - D S | - 0 J - K - L - | A - L A - J K - | K - - 0 K - L A | - 0 A - A - A S | - 0 0 J K - L - | A - L A - D - | K - - J - - F - | D - - - D - S - | - - 0 0 K - L - | A - - - A - S A | - - 0 A L A - 0 | S - - - A 0 L A | - - - - 0 0 0 0 |"
     ],
     "bars": 56,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "朴树"
   },
   {
     "id": "gs3ua3wb",
     "title": "平凡之路",
     "subtitle": "朴树",
-    "artist": "朴树",
     "bpm": 180,
     "difficulty": 3,
     "instrument": "recorder",
@@ -4678,7 +4847,8 @@
       "[00] [A-] [D-] [A-] | [00] [A-] [F-] [A-] | [00] [A-] [D-] [A-] | [L-] [A-] [S-] [J-] | [00] [A-] [D-] [A-] | [00] [A-] [F-] [A-] | [00] [A-] [D-] [A-] | [L-] [A-] [S-] [J-] | [00] [D-] [D-] [KK] | [-0] [A-] [S-] [DD] | [--] [--] [00] [00] | [S-] [--] [00] [00] | [00] [D-] [D-] [KK] | [--] [0J] [J-] [0F] | [D-] [--] [00] [00] | [S-] [--] [J-] [--] | [00] [D-] [D-] [K-] | [-0] [A-] [S-] [D-] | [--] [--] [00] [00] | [D-] [--] [S-] [A-] | [00] [D-] [D-] [AF] | [-0] [F-] [FD] [-A] | [--] [--] [00] [00] | [S-] [D-] [S-] [A-] | [00] [D-] [D-] [KK] | [-0] [A-] [S-] [DD] | [--] [--] [00] [00] | [S-] [--] [00] [00] | [00] [D-] [D-] [KK] | [--] [0J] [J-] [0F] | [D-] [--] [00] [00] | [S-] [--] [J-] [--] | [00] [DD] [D-] [K-] | [-0] [AA] [S-] [D-] | [--] [--] [00] [00] | [D-] [--] [S-] [A-] | [00] [D-] [D-] [A-] | [F-] [FF] [--] [D-] | [A-] [--] [--] [00] | [S0] [J-] [K-] [L-] | [A-] [LA] [0J] [K-] | [K-] [--] [J0] [FD] | [--] [D-] [D-] [DS] | [-0] [J-] [K-] [L-] | [A-] [LA] [-J] [K-] | [K-] [--] [K-] [LA] | [-0] [A-] [A-] [AS] | [--] [0J] [K-] [L-] | [A-] [LA] [-D] [--] | [K-] [-J] [--] [F-] | [D-] [--] [D-] [S-] | [--] [00] [K-] [L-] | [A-] [--] [A-] [SA] | [--] [0A] [LA] [-0] | [S-] [--] [A0] [LA] | [--] [--] [00] [00] |"
     ],
     "bars": 56,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "朴树"
   },
   {
     "id": "vnbmojl3",
@@ -4715,7 +4885,8 @@
       "[FD] [FD] A [FK] L | J J [SJ] [JL] |"
     ],
     "bars": 90,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "lyowa"
   },
   {
     "id": "9guz68df",
@@ -4730,7 +4901,8 @@
       "[A0] [A-] [D0] | [A0] [A-] [D0] | [A0] [A0] [AS] | [DA] [J-] [-D] | [S-] [J-] [S-] | [AK] [D-] [-A] | [L-] [--] [AL] | [K-] [L-] [AS] | [J-] [A-] [SD] | [F-] [FD] [SA] | [S-] [--] [AS] | [DA] [J-] [-D] | [S-] [J-] [S-] | [AK] [K-] [LA] | [J-] [--] [-J] | [K-] [L-] [AS] | [J-] [A-] [SD] | [F-] [FD] [SA] | [A-] [A-] [D-] | [A-] [A-] [DF] | [J-] [J-] [J-] | [J-] [JK] [JF] | [D-] [D-] [D-] | [D-] [DF] [DS] | [A-] [A-] [AL] | [K-] [L-] [LA] | [S-] [SD] [SD] | [S-] [--] [DF] | [J-] [J-] [J-] | [J-] [JK] [JF] | [D-] [D-] [D-] | [DF] [DS] [AL] | [K-] [KL] [AS] | [J-] [A-] [SD] | [S-] [--] [SA] | [A-] [--] [--] |"
     ],
     "bars": 36,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "木村弓"
   },
   {
     "id": "pavqj0ra",
@@ -4751,7 +4923,8 @@
       "- - [-000] [000F] | - - [-000] [000J] | - - - [---0] |"
     ],
     "bars": 27,
-    "folder": "misc/other"
+    "folder": "misc/other",
+    "credit": "佚名"
   },
   {
     "id": "q2549mer",
@@ -4801,7 +4974,8 @@
       "[K0F0] [S0F-] [00S0] [F0J0] | [K0F0] [S0F-] [00K0] [A0A0] | [A0K0] [J0F-] [00S0] [F0S0] | [A0A0] [J0K-] - 0 |"
     ],
     "bars": 144,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Alstroemeria Records"
   },
   {
     "id": "msqgut3t",
@@ -4830,7 +5004,8 @@
       "D L K - | D - L - | K - - - | - [DDD] [K0] 0 |"
     ],
     "bars": 60,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "王路明"
   },
   {
     "id": "rpell6eu",
@@ -4848,7 +5023,8 @@
       "[SK] [JL] [S-A-] J | K S - - | [JK] S - - | [0F] [DA] [FF] [DS] |"
     ],
     "bars": 16,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "林一凡"
   },
   {
     "id": "ljh3vinx",
@@ -4867,7 +5043,8 @@
       "A - - - |"
     ],
     "bars": 17,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "久石让"
   },
   {
     "id": "dw070j8x",
@@ -4889,7 +5066,8 @@
       "0 A F K | J [0F] - J |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Toby Fox"
   },
   {
     "id": "farm8j2z",
@@ -4908,7 +5086,8 @@
       "K - | K J | K [LK] | - - | L L | [KJ] - | D - | - - | F - | F S | [F--F] [JF] | - - | L L | [LJ] - | K - | - - |"
     ],
     "bars": 80,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "曹进"
   },
   {
     "id": "7627t8rm",
@@ -4926,7 +5105,8 @@
       "A A [AA] [AA] | [0A] [SA] [0A] [AS] | A A [AA] [AA] | [0A] [AD] 0 D | [DSA] [DSA] [DDD] [JKJ] | [SSSS] [SD] [SSS] [AAA] | [0A] [AA] [AS] [DS] | [0S] [0A] [0S] [A0] |"
     ],
     "bars": 32,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "qoi90bc5",
@@ -4956,7 +5136,8 @@
       "A D S D | A D A S | A D S D | A - - - |"
     ],
     "bars": 64,
-    "folder": "misc/other"
+    "folder": "misc/other",
+    "credit": "豪庭喵"
   },
   {
     "id": "wsladjmf",
@@ -4974,13 +5155,13 @@
       "[KK] [KK] [KJ] [--K-] | [KK] [KK] [KJ] [--J-] | [KJ] [DS] [SA] L | K - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ZUN"
   },
   {
     "id": "h195e476",
     "title": "海底",
     "subtitle": "一支榴莲 · 整曲简化版",
-    "artist": "一支榴莲",
     "bpm": 62,
     "difficulty": 2,
     "instrument": "recorder",
@@ -5016,7 +5197,8 @@
       "K [SD] | L [LA] | [LA] [LJK] | K - |"
     ],
     "bars": 128,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "一支榴莲"
   },
   {
     "id": "ghbbau5j",
@@ -5039,7 +5221,8 @@
       "[AD] [LD] | [AD] [LD] | [AD] [LD] | [AA] [AA] | [AA] [AA] | [AA] [AA] | A - | - - |"
     ],
     "bars": 40,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "奥芬巴赫"
   },
   {
     "id": "7fupyens",
@@ -5057,7 +5240,8 @@
       "[JK] L L K J | [JF] J K L K | [JK] L L K J | L K J F J - |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "中川翔子"
   },
   {
     "id": "ahzjjfj7",
@@ -5073,7 +5257,8 @@
       "[LKDL] [KDLK] [DLKD] | [S-S] [-S-] | [LKDL] [KDLK] [DLKD] | [F-F] [-F-] | [LKDL] [KDLK] [DLKD] | [S-S] [-S-] | [LKDL] [KDLK] [DLKD] | [F-F] [-F-] |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ZUN"
   },
   {
     "id": "9xo9ah2a",
@@ -5110,7 +5295,8 @@
       "J K - - - | - - - - |"
     ],
     "bars": 72,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "许镜清"
   },
   {
     "id": "ctye2oos",
@@ -5125,7 +5311,8 @@
       "[AA] [S-SD] [DD] [DSA-] | [SS] [S-SA] [ASA-] [SS] | [AA] [S-SD] [DD] [DSD-] | [JJ] [JDS-] [DD] [DJ] | K - A [JK] | [LL] [KLK-] K [DJ] | K - [-K] [LL] | [KL] L - [LL] | K - A [JK] | [LL] [KK-J--] K [JL] | K [JL] K [JD] | K [S-SA] A [DJ] | K - A [JK] | [LL] [KK-J--] K [DJ] | K - [-K] [LL] [KL] L - |"
     ],
     "bars": 15,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "佚名"
   },
   {
     "id": "yd7vbqhk",
@@ -5141,7 +5328,8 @@
       "K J K - | K S J - | F D S [DS] - A A - | A A F - | A A D - | A J [KJ] - A - | S - [DS] - | A S - - |"
     ],
     "bars": 29,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "骆集益"
   },
   {
     "id": "hdnk2w5n",
@@ -5156,13 +5344,13 @@
       "0 [0L] [0DD-] [0SS-] | [DD] [0D] J [LK] | 0 [0D] [0DD-] [SD] | [0D] [SD] [JF] [SA] | [0D] [0L] [0D] [SS] | [DD] [0D] [JJ] [KL] | 0 [0D] [-SD-] [-SD-] | [JK] [LK] [JD] [SD] | 0 [0L] 0 [DS] | [DD] [-S] [DD] [-S] | [DD] [JL] 0 [DS] | [DA] [0S] [DD] [-S] | [DD] [JL] 0 [DS] | [DD] [-S] [DD] [-S] | [DD] [JL] 0 [DS] | [DD] [-S] [DJ] [KJ] |"
     ],
     "bars": 16,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Yukopi"
   },
   {
     "id": "zq5h6y4d",
     "title": "恭喜发财",
     "subtitle": "-刘德华",
-    "artist": "刘德华",
     "bpm": 120,
     "difficulty": 2,
     "instrument": "recorder",
@@ -5172,7 +5360,8 @@
       "S D J D | [S-D] [SA] A - | S D J D | [S-D] [SA] S - | [K-L] [DJ] K [0J] | [K-L] [DJ] [KJ] K | [K-L] [DJ] K [0J] | [K-L] [DJ] [KJ] K | K J K [JD] | - - - 0 | K J K [JK] | - - - [0D] | [S-D] [SA] A [-D] | [S-D] [SA] S [--A] | A S D J | K - - - |"
     ],
     "bars": 16,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "刘德华"
   },
   {
     "id": "ywyeczfx",
@@ -5187,7 +5376,8 @@
       "[0A] | [S-FJ] [-A] [S-FJ] | [0A] [S-FJ] [-A] [S-FJ] | [0-JF] [J-JF] [J-KJ] [J-JF] | [JSSA] [S-SA] [A-SA] A | [0A] | [S-FJ] [-A] [S-FJ] | [0K] [K-KJ] [F-KJ] J | [0-FS] [F-FS] [F-FS] [FJA-] | [AS] [FJ] A [JJ] | K [KL] K [0S] | [SF] [JA] - [JJ] | K [KL] K [0S] | [SF] [JL] K | [JJ] K F - [0S] | [SF] [F-A] [SF] [F-JJ] | K F - [0-SA] | [SF] | [J-LJ] K [JJ] | K F - [0-SA] | [SF] [F-A] [SF] F | [0J] [A-SA] [SA] | [SF] - - - - |"
     ],
     "bars": 23,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ChiliChill"
   },
   {
     "id": "p0mhc2w5",
@@ -5203,7 +5393,8 @@
       "A [KJ-A] - [-S] | A [KJ-S] - [DJ] | J [KJ-A] - [-S] | [DAS] [DAS] [DAS] [DAS] |"
     ],
     "bars": 8,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Porter Robinson & Madeon"
   },
   {
     "id": "y2dti5vw",
@@ -5219,7 +5410,8 @@
       "[LK] [JFJ] [KLK] [JFJ] | [KLK] [JFJ] [KLK] [JFJ] | [KLK] [JFJ] [KLK] [JFJ] | [KLD] [LSK] [JKJ] [FDF] | [JLK] [JFJ] [KLK] [JFJ] | [KLK] [JFJ] [KLK] [JFJ] | [KLK] [JFJ] [KLK] [JFJ] | [K00] |"
     ],
     "bars": 16,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "block souls"
   },
   {
     "id": "tmc85h8a",
@@ -5235,7 +5427,8 @@
       "[FJ] [KL] [-K] [-F] | K D J K | [FK] [JK] [-L] [-K] | L K A K |"
     ],
     "bars": 8,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "C418"
   },
   {
     "id": "53lrjhi6",
@@ -5253,7 +5446,8 @@
       "A [DF] [JK] A | J - - - |"
     ],
     "bars": 8,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "李叔同"
   },
   {
     "id": "ppj61wsv",
@@ -5271,7 +5465,8 @@
       "A A A J | A [JF] [DS] A | [AJ] [AS] [DS] [AJ] | [AJ] [AJ] [FD] S |"
     ],
     "bars": 16,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "陈致逸"
   },
   {
     "id": "wgqtmt0m",
@@ -5289,7 +5484,8 @@
       "A [-A] [KJ] - | - A D D | S - - [KJ] | - [00] 0 0 |"
     ],
     "bars": 16,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "Orangestar"
   },
   {
     "id": "jo8tu3hj",
@@ -5304,7 +5500,8 @@
       "K - - L | K - K - | - L J - | [JF] D A | F - [DF] | F [JK] L | J K L | L D K | L K - | J A F | L J - | [JF] D A | F - [DF] | F [JK] L | J K L | [KJ] F K | [JK] F J | K J [LF] | F - - |"
     ],
     "bars": 19,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "block souls"
   },
   {
     "id": "uz2ecmmq",
@@ -5321,7 +5518,8 @@
       "K [LJ] [0L] [LK] | 0 [LJ] [0L] [LK] | 0 [LJ] [0L] [LK] | [0K] [0J] [FD] [SA] | K [LJ] [0L] [LK] | 0 [LJ] [0L] [LK] | 0 [LJ] [0L] [LK] | [0K] [0J] [FD] [SA] |"
     ],
     "bars": 24,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "block souls"
   },
   {
     "id": "7fd73zch",
@@ -5347,7 +5545,8 @@
       "[DJ] [AA] [JF] [DA] |"
     ],
     "bars": 12,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "陈致逸"
   },
   {
     "id": "ao2rm6hw",
@@ -5387,7 +5586,8 @@
       "- - - - | 0 [0A] S [0J] | L [JS] D - |"
     ],
     "bars": 103,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "张韶涵"
   },
   {
     "id": "13x02kes",
@@ -5402,7 +5602,8 @@
       "[0DD] [DS] [AL] | K [KA] [LK] [JL] | [-A] [DD] [DS] [AL] | K [KA] [SA] [SJ] [-D] | [DD] [DJ] [JD] | K [KJ] S [SA] | [SD] [SA] K [DS] | [KK] [KD] [SA] [LK] | - - |"
     ],
     "bars": 9,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "张妙格"
   },
   {
     "id": "ric12ace",
@@ -5417,7 +5618,8 @@
       "[KKK0] [J0DK] 0 0 | [KKK0] [J0DK] 0 0 | [SSS] [S0A] [SSS] [S0A] | K - 0 0 | [KKK0] [J0DK] 0 0 | [KKK0] [J0DK] 0 0 | [SSS] [S0A] [SSS] [S0A] | D - [-0] [DJ] | K K K [JD] | [J0JK] 0 [DJ] | K - [AL] [KJ] | 0 [AL] K J | K - - - |"
     ],
     "bars": 13,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "高橋洋樹"
   },
   {
     "id": "amrgo2a2",
@@ -5432,7 +5634,8 @@
       "[S-S] [SA] [SF] [FJ] | [S-S] [SA] [SA] [AA] | [S-S] [SA] [SF] [FJ] | K [J-KJ] F S | [S-S] [SA] [SF] [FJ] | [S-S] [SA] [SA] [AA] | [S-S] [SA] [SF] [FJ] | K [J-KJ] F S | F D S A | [S-SD] [SA] S - | [AS] [-S] J D | [F-F] [DA] S - | F D S A | [S-SD] [SA] S [AS] | [SS] [-S] F J | D - - [SF] [J-JJ] [JK] K [K] | [KL] [JF] K [SF] | [J-JJ] [JK] K [K] | [KK] [JF] F [SF] | [J-JJ] [JK] K [K] | [KL] [JF] K [SF] | K K J F | [JK] [FA] S [SF] | [J-JJ] [JK] K [K] | [KL] [JF] K [SF] | [J-JJ] [JK] K [K] | [KK] [JF] F [SF] | [J-JJ] [JK] K [K] | [KL] [JF] K [SF] | K K J F | [JF] [KL] L - |"
     ],
     "bars": 31,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "黒うさP"
   },
   {
     "id": "s88fdv91",
@@ -5449,7 +5652,8 @@
       "J [FD] [DK] [-J] [-K] - [0D] [DF] | J [FD] [DS] [AS] | A - 0 [DF] | J [FD] [DK] [-J] [-K] - [0D] [DF] | J [FD] [DS] [AS] | A - - 0 |"
     ],
     "bars": 15,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Laura Shigihara"
   },
   {
     "id": "g9yvk7ka",
@@ -5476,7 +5680,8 @@
       "J F D L | A - - [0A] | S D L A | A - 0 0 |"
     ],
     "bars": 52,
-    "folder": "misc/other"
+    "folder": "misc/other",
+    "credit": "DOUDOU"
   },
   {
     "id": "tcrtfkti",
@@ -5498,7 +5703,8 @@
       "A - - - | 0 - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "贝多芬"
   },
   {
     "id": "f0ufwci8",
@@ -5513,7 +5719,8 @@
       "A [SD] K D | A [SD] [JF] [FD] | [KJ] [DJ] [FS] [FD] | A - [AA] [SS] | A [SD] K D | A [SD] [JF] [FD] | [KJ] [DJ] [FS] [FD] | A - [0D] [SA] | S - 0 [DF] | D A D S | A - D - | K - - 0 | [JF] [JK] L 0 | [JF] [JK] K L | F - J - | K - L - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "Laura Shigihara"
   },
   {
     "id": "5c3tkyuh",
@@ -5531,7 +5738,8 @@
       "[KJ] [J-KD] [DS-A] [0SS-] | [AS] [A-SD] [DS-S] [0AAS] | A [JD] [SA] [0SS-] | [A-SA] [AS-D] [DS-S] [0A--] |"
     ],
     "bars": 16,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "Orangestar"
   },
   {
     "id": "sba9xyyg",
@@ -5549,7 +5757,8 @@
       "A [--A-] J [KJ] | [JA] A - J | [SA] [AA] [--S-] [--D-] | [DJ] [--J-] [AA] [SA] |"
     ],
     "bars": 16,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "Orangestar"
   },
   {
     "id": "ayn7serh",
@@ -5573,7 +5782,8 @@
       "[JK] [DS] D [SD] | [JK] [DS] D [JK] | [LK] [JF] S [DF] | [DS] [SA] S |"
     ],
     "bars": 48,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Alstroemeria Records"
   },
   {
     "id": "t1db5shg",
@@ -5588,7 +5798,8 @@
       "A S D [SD] | [DD] [KJ] [FD-F] - | F K [LD] [-S] | [KK] [FK] [K--L] - - | 0 [AS] [D-SD] | [DDKJ] [FD-F--] [FK] [LD-S] | [KKFK] [K-L] - - - 0 | [S-AA] - [0S] | [SD] [-A] A [0A] | [F-J] [-F] [D-S] [-D] | [F-J] [-F] A [0-AS] | [S-S] [-A] A [0-SD] | [J-F] [-D] S [0F] | [F-D] [-S] D A | A [SS] - | 0 [S-AA] - [0S] | [S-D] [-A] A [0A] | [F-J] [-F] [D-S] [-D] | [F-J] [-F] A [0-AS] | [S-S] [-A] A [0-SD] | [J-F] [-D] S [0F] | [F-D] [-S] [D-F] [-J] | F - 0 0 | [D-D] [-S] [D-D] [-S] | [F-F] [-D] [S-A] [-S] | [D-D] [-S] [F-S] [-A] | A - 0 0 | [S-S] [-A] [S-S] [-A] | [D-D] [-S] [A-S] [-D] | [F-J] [-F] [D-S] [-D] | F - - 0 | A S D [SD] | [DD] [KJ] [FD-F] - | F K [L-F] [-D] | [SS] [AS] [SD-D] - | A S D [SD] | [DD] [KJ] [FD-F] - | F K [L-D] [-S] | [KK] [FK] [K-L] - | A S D [SD] | [DD] [KJ] [FD-F] - | F K [L-D] [-S] | [KK] [FK] [K-L] - |"
     ],
     "bars": 43,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "高桥洋子"
   },
   {
     "id": "aya65iy3",
@@ -5615,7 +5826,8 @@
       "A S D - S A A | A S D - S A A | A S D S A - A A - 0 |"
     ],
     "bars": 25,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "RADWIMPS"
   },
   {
     "id": "t28jh22q",
@@ -5631,7 +5843,8 @@
       "[JK] [DS] D [SD] | [JK] [DS] D [DF] | [DS] [SA] S [AS] | [SD] [FJ] S [DJ] | [JK] [DS] D [SD] | [JK] [DS] D [JK] | [LK] [JF] S [DF] | [DS] [SA] S |"
     ],
     "bars": 16,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "Alstroemeria Records"
   },
   {
     "id": "f2rlys8y",
@@ -5653,7 +5866,8 @@
       "0 [0D] 0 [0A] | A - [0A] [SA] |"
     ],
     "bars": 16,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "ヨルシカ"
   },
   {
     "id": "t6867rfk",
@@ -5668,7 +5882,8 @@
       "A S | J [FJ] [-] F J - A S | J [FJ] [-] K J - A S | J [FF] [-] S J [KJ] [-] F | J [FF] [-] S A - A S | J [FJ] [-] F J - A S | J [FJ] [-] K J - A S | J [FF] [-] S J [KJ] [-] F | S [AA] [-] K J |"
     ],
     "bars": 9,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "王菲"
   },
   {
     "id": "w8szkfav",
@@ -5683,7 +5898,8 @@
       "0 0 A | F [FJ] [FD] | S S S | J [JK] [JF] | D A A | K [KL] [KJ] | F S [AA] | S J D | F - A | J J J | F - F | F D S | A - J | K J F | L A [AA] | S J D | F |"
     ],
     "bars": 17,
-    "folder": "folk/uk"
+    "folder": "folk/uk",
+    "credit": "英国传统颂歌"
   },
   {
     "id": "srbpqfbj",
@@ -5700,7 +5916,8 @@
       "[SD] [FJ] [KF] K | [KD] K [JS] J | [SD] [FJ] [KF] [KS] | [AK] [FK] S - |"
     ],
     "bars": 12,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "格里格"
   },
   {
     "id": "8bc2xig1",
@@ -5723,7 +5940,8 @@
       "0 J K J | F |"
     ],
     "bars": 15,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "カンザキイオリ"
   },
   {
     "id": "7plsx65b",
@@ -5753,7 +5971,8 @@
       "K J L K | S S S S | S S |"
     ],
     "bars": 18,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "ClariS"
   },
   {
     "id": "ruscj6fi",
@@ -5776,13 +5995,13 @@
       "0 0 A D L L | 0 J F 0 J F | 0 D S 0 J L | 0 0 L - - A |"
     ],
     "bars": 36,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "坂本真綾"
   },
   {
     "id": "35a7ackw",
     "title": "年轮（节选+改动）",
     "subtitle": "电视剧《花千骨》插曲 汪苏泷作词作曲",
-    "artist": "张碧晨",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -5795,7 +6014,8 @@
       "- - 0 0 |"
     ],
     "bars": 13,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "张碧晨"
   },
   {
     "id": "2y7j1zj1",
@@ -5816,7 +6036,8 @@
       "J - - [SA] | J [SA] J F | J - |"
     ],
     "bars": 27,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "和田薫"
   },
   {
     "id": "lh39v5qc",
@@ -5834,7 +6055,8 @@
       "A - - [DJ] | K D [SA] [SD] | J D [SA] [SD] | A [DD] A [DD] A |"
     ],
     "bars": 16,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Yael Naïm"
   },
   {
     "id": "f2s497tv",
@@ -5863,7 +6085,8 @@
       "K J 0 D F [DA] A - 0 |"
     ],
     "bars": 17,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "佚名"
   },
   {
     "id": "useet2tg",
@@ -5883,13 +6106,13 @@
       "J - D A | S D J S | - - D A | - |"
     ],
     "bars": 9,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "Sweety"
   },
   {
     "id": "4kvfuj99",
     "title": "new boy（选段）",
     "subtitle": "朴树",
-    "artist": "朴树",
     "bpm": 120,
     "difficulty": 2,
     "instrument": "recorder",
@@ -5911,13 +6134,13 @@
       "J A F [DS] |"
     ],
     "bars": 30,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "朴树"
   },
   {
     "id": "eublq0k3",
     "title": "黎明与萤火",
     "subtitle": "夜明けと蛍 · n-buna（ナブナ）· 初音ミク",
-    "artist": "初音未来",
     "bpm": 80,
     "difficulty": 3,
     "instrument": "recorder",
@@ -5928,13 +6151,13 @@
       "[JA] [SJ] [JA] [AJ] | [KJ] [DJ] [JJ] [DSA-] | [0A] [SJ] [JF] [DF] | [DJ] [DA] A - |"
     ],
     "bars": 8,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "n-buna"
   },
   {
     "id": "rbukcufg",
     "title": "发如雪",
     "subtitle": "周杰伦 · 《十一月的萧邦》",
-    "artist": "周杰伦",
     "bpm": 116,
     "difficulty": 3,
     "instrument": "recorder",
@@ -5953,7 +6176,8 @@
       "- - 0 - |"
     ],
     "bars": 37,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "3a2lqsaj",
@@ -5971,13 +6195,13 @@
       "- 0 [00AA] [-S-A] | - |"
     ],
     "bars": 8,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "HOYO-MiX"
   },
   {
     "id": "0mehjn19",
     "title": "深海少女",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 140,
     "difficulty": 2,
     "instrument": "recorder",
@@ -5987,13 +6211,13 @@
       "0 0 0 [FJ] | [KJ] [KL] J [DD] | F [DS] [DA] [0A] | S F [JF] [JJ] | [-0] [KK] 0 [AS] | [DS] [DJ] L [JJ] | [KJ] [DJ] J [0FJ] | [KF] [0FF] [JD] [AD] | D [DS] - [0J] | [KJ] [KL] J D | [FF] [DS] D [-A] | S [FF] [JFF] [JJ] | [JF] [JL] [K--0] [AS] | [DS] [DF] K [LK] | [JF] [DF] F [0FJ] | [KJ] [FD] [JD] [AD] | D [DS] - [0D] | [LL] [LL] [LK] [JF] | F [D-SD] D [0A] | [FD] [FD] F [FD] | [FL] [JF] J [0A] | [F-FF] [-F] [LKKJ] [-F] | [JF] [DS] D [0A] | S [AS] [-A] [JD] | - - 0 [SF] | [KL] [KF] [S0] [SA] | [SA] [SJ] D [SA] | [A0] [AD] [KJ] [FD] | [FD] [FL] [J0] [SF] | [KL] [KF] [S0] [SA] | [SA] [SJ] D [SA] | [A0] F D [AD] | [JJ] [JK] [LJ] [DJ] | J - - [-F] | F - - - |"
     ],
     "bars": 35,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ゆうゆ"
   },
   {
     "id": "0jrtxh7r",
     "title": "メルト（Melt）",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 170,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6003,13 +6227,13 @@
       "D [-S] A A | S A A - | D [-S] A A | S J D - | D [-S] A A | S A A [AS] | D - - - | F - - - | D [-S] A A | S A A - | D [-S] A A | S J D - | D [-S] A A | S A A [AS] | D - - - | F - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "ryo"
   },
   {
     "id": "rtjayncd",
     "title": "愛言葉",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 140,
     "difficulty": 3,
     "instrument": "recorder",
@@ -6019,13 +6243,13 @@
       "0 0 0 [0J] | J [FF] 0 J | [FF] [0A] [KL] [KF] | J [FF] 0 J | [FF] [0F] [FA] [AA] | J [FF] 0 J | [FF] [0F] [LK] [FJ] | J [-F] F 0 | F [-A] A [0A] | [SD] [DD] [DA] [-A] | [SJ] [JJ] [JD] [DA] | [SA] [SA] [SA] [SA] | [SS] [DD] [SA] [AA] | [SA] [SA] [SA] [SA] | [SS] [DD] [SA] [AA] | S [-A] A J | S [-D] D A | S [-A] A A | S [-A] A A | S [-A] A F | D [-S] A A | K [-S] D D | K [-L] K S | D [-A] D [-F] | F - K D | S [AS] [-S] [DD] | - - J A | S [AS] [-S] [DD] | - [-A] J A | S [AS] [-S] [JD] | - [-F] D A | S - D F | D [-S] - - | S [AS] [-S] [DD] | - - J A | S [AS] [-D] [-D] | - [-A] J A | S [AS] [-S] [JD] | - [-F] D A | S - D F | D - S [-A] |"
     ],
     "bars": 41,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "gebnuzn9",
     "title": "青花瓷",
     "subtitle": "周杰伦",
-    "artist": "周杰伦",
     "bpm": 55,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6035,13 +6259,13 @@
       "0 [0JJD] | [SDA-] [SDJD] | S [0JJD] | [SDA-] [SDJS] | A [0ASD] | [JKJD] [JDDS] | S [0ASA] | [SA-S] [-D-J] | D [0JJD] | [SDA-] [SDJD] | S [0JJD] | [SDA-] [SDJS] | A [0ASD] | [JKJD] [JDDS] | [S--A] [DS-S] | [-A--] - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "5vmzpfal",
     "title": "稻香",
     "subtitle": "周杰伦",
-    "artist": "周杰伦",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6051,7 +6275,8 @@
       "0 0 0 [DJ] | [J-JJ] [-J-J] [-JJ-] [DS] | [A-DD] [-D-D] [-D--] [D-AA] | [A-AA] [--AA] [S-SS] [AD] | D - 0 [DJ] | [J-JJ] [-J-J] [-JJ-] [DS] | [A-DD] [-D-D] [-D--] [D-AA] | [A-AA] [--AA] [S-SS] [-A] | A - 0 0 |"
     ],
     "bars": 9,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "uad0jguq",
@@ -6069,13 +6294,13 @@
       "[AJ] J [SL] L | A [LK] J J | A [LA] [JA] [JA] | D [SA] [AAA] A |"
     ],
     "bars": 16,
-    "folder": "hot/genshin"
+    "folder": "hot/genshin",
+    "credit": "王予曦"
   },
   {
     "id": "l3mdyya7",
     "title": "有何不可",
     "subtitle": "许嵩 · 收录于《自定义》",
-    "artist": "许嵩",
     "bpm": 101,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6087,7 +6312,8 @@
       "[JJ] [DD] [SA] 0 | [DJ] [JD] A 0 | [AA] [SS] [AK] 0 | [DD] [DA] A 0 |"
     ],
     "bars": 12,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "许嵩"
   },
   {
     "id": "etuwk3ma",
@@ -6105,13 +6331,13 @@
       "J [SA] A L | A [KS] - 0 | A L K [LA] | - - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "洛克王国"
   },
   {
     "id": "z0aozlh7",
     "title": "最后一页",
     "subtitle": "江语晨",
-    "artist": "江语晨",
     "bpm": 70,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6121,13 +6347,13 @@
       "[A-LA] | - [L-AS] [-L] [KJ] | - [-J] [SA] [0A] | [FD] [0A] [FD] [0A] | [SD] - [0J] [AJ] | [J-DJ] [-K--] [D--S] S | [J-DJ] [-K--] [S--A] A | [J-DJ] [-K--] [A-SD] [-JD-] | D - [0J] [AJ] | [J-DJ] [-K--] [D--S] S | [J-DJ] [-K--] [S--A] A | [J-FD] [-A--] [J-FD] [-A] | A - [-J] [AJ] | [J-DJ] [-K--] [D--S] S | [J-DJ] [-K--] [S--A] A | [J-DJ] [-K--] [A-SD] [-JD-] | D - [0J] [AJ] | [J-DJ] [-K--] [D--S] S | [J-DJ] [-K--] [S--A] A | [J-FD] [-A--] [J-FD] [-A] | A - - 0 |"
     ],
     "bars": 21,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "江语晨"
   },
   {
     "id": "5xzrq9en",
     "title": "雨爱",
     "subtitle": "杨丞琳",
-    "artist": "杨丞琳",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6137,7 +6363,8 @@
       "[0DSA] | [SD] [0DSA] [SD] [00DD] | [D-DD] [-D-J] [-D] [SD] | [S-AA] - [0A] [SD] | [FD] [FJ] [-D] [0A] | J [AA] A [0K] | J [AA] A [00DD] | D [AA] [0A] [SD] | [JF] [JJ] - [0DSA] | [SD] [0DSA] [SD] [00DD] | [D-DD] [-D-K] [-D] [SD] | S [--AD] [0A] [SD] | [FD] [FJ] [-D] [0D] | A [JA] [A--A] [0K] | J [KA] [A--A] [00DD] | D [AA] [0A] [SD] | J F D [AA] | - |"
     ],
     "bars": 18,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "杨丞琳"
   },
   {
     "id": "xcb3e442",
@@ -6155,7 +6382,8 @@
       "J S A A | L A K S | A L K L | A - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "洛克王国"
   },
   {
     "id": "e582y0h4",
@@ -6172,13 +6400,13 @@
       "0 [DF] J [FJ] | [JD] [SA] A [-A] | S [-D] D - | D - [0D] [FD] |"
     ],
     "bars": 12,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "LiSA"
   },
   {
     "id": "zc4fhfv1",
     "title": "拼凑的断音",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 140,
     "difficulty": 3,
     "instrument": "recorder",
@@ -6188,7 +6416,8 @@
       "[S0] [A0] [S0] [A0] | D [S0] D [S0] | [F0] [D0] [F0] [D0] | [SA] [SD] [D0] 0 | K [S0] K [S0] | [K0] [S0] [K0] [S0] | [L0] [D0] [L0] [D0] | 0 [L0] [KF] [S0] | [JF] [JF] [0L] [KF] | [0F] [JL] - - | 0 | [0K] [JF] | [J0] [F0] [J0] [FJ] | [-K] [SA] S [0A] | S [0K] J [FD] | [-F] [JL] [KK] [JF] | [J0] [F0] [J0] [FJ] | [-K] [SA] S [0A] | [S0] [KJ] [-L] [-K] | [-F] [-K] [J0] K | [J0] [F0] [J0] [FJ] | [-K] [SA] S [0A] | S [0K] J [FD] | [-F] [JL] [KK] [JF] | [J0] [F0] [J0] [FJ] | [-K] [SA] S [0A] | [S0] [KJ] [-L] [-K] | [KF] [-K] J 0 |"
     ],
     "bars": 28,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "とあ"
   },
   {
     "id": "6zsr8whj",
@@ -6210,13 +6439,13 @@
       "F F F J F D S | D - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "KANA-BOON"
   },
   {
     "id": "ojlf1lq9",
     "title": "ヒバナ(火花)",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 200,
     "difficulty": 3,
     "instrument": "recorder",
@@ -6226,13 +6455,13 @@
       "[AS] [DA] [SD] [SJ] | [DS] [DS] [AS] [L] | [AS] [DA] [SD] [SJ] | [DS] [DS] [AL] J | [AS] [DA] [SD] [SJ] | [DS] [DS] [AS] L | [AS] [DA] [SD] [SJ] | [DS] [DS] [AL] J | [JK] [AK] [JK] [DK] | [SA] [SD] [AL] J | D [0D] [DA] [AS] | [-A] [-A] [0J] [AS] | D [0D] [DA] [AJ] | [-D] [-D] 0 K | D [0D] [DA] [AS] | [-A] [-A] 0 [0J] | [SS] [SS] [SS] [SS] | [SA] [SD] [SA] A | D [DD] [DA] [AS] | [-A] [-A] [0J] [AS] | D [DD] [DA] [0J] | [-D] [-D] 0 K | D [DD] [DA] [AS] | [-A] [-A] 0 [0J] | [SS] [SS] [SS] [SS] | [-A] [SD] [SA] A | 0 D [SA] [0S] | [-S] [SA] D S | 0 D [SA] [JL] | [-L] [LK] [LL] A | 0 F F J | K A A A | L [-A] - S | 0 0 0 [0A] | J J J [JF] | [-J] [FS] J F | [0F] [-S] F [JF] | [-J] [FS] S [0A] | J J J [JF] | [-J] [FS] J F | [0F] [-S] F [JF] | [-J] [FS] S K | A K A S | F S F [JA] | J J J [JF] | [-J] [FS] J F | - - - - | F S F [JF] | [-S] [FS] F [JF] | [-J] [FS] S 0 |"
     ],
     "bars": 50,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "DECO*27"
   },
   {
     "id": "kibhlr9p",
     "title": "命に嫌われている",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 100,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6242,7 +6471,8 @@
       "[JD] | [S00J] [0D] [S00J] [0D] | A 0 [0J] [KD] | S [0A] [S00A] [0J] | D 0 0 [DJ] | [K00J] [0D] [0S00] [AJ] | [K00J] [0D] [0S00] [AJ] | [A00D] [0S] [A00D] [0S] | A 0 [KA] [SJ] | [SSS0] [S0SD] [SAA0] 0 | [AAAA] [A0AD] [SAA0] [0A] | [S0SA] [SSSD] [SAA0] [00JJ] | [A0DS] [0AA0] 0 [AA] | [S0SA] [S0SD] [SAA0] [00JJ] | [AAA0] [AAAD] [SAA0] [00AA] | [S0SA] [SD] [SA00] [0J] | [A0DS] [0AA0] 0 0 | [SSS0] [00SA] [S0SD] [SAA0] | [SSS0] [SSSA] [SD] [SAA0] | [SSSS] [S0SA] [SSD0] [SAAA] | [S00D] [D00D] [D00K] J | [SSSA] [SSSA] [SSSD] [SA] | [SSSS] [SSSA] [SSSD] [SA] | [SSSS] [0SSA] [SD] [SA] | [S0SS] [S0SA] [SD] [JJAA] | [SSSS] [SSSA] [SD] [00JA] | [SSSS] [SSSD] [SAA0] [JJAA] | [SSS0] [SSSA] [SSD0] [0A] | [JDDD] [SSSD] [SA] [JJAA] | [SSSS] [SSSA] [SD] [00AA] | [SSSS] [SSD0] [SAA0] [00AA] | [SS0S] [SSSS] [SAA0] [JD] | [SSSA] [SSSD] [SAA0] 0 |"
     ],
     "bars": 33,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "カンザキイオリ"
   },
   {
     "id": "dezagbb2",
@@ -6260,7 +6490,8 @@
       "S - 0 | J [DJ] L L | K L J - | J [SD] F A | A - |"
     ],
     "bars": 16,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "李叔同"
   },
   {
     "id": "f6a22u6n",
@@ -6275,7 +6506,8 @@
       "A K - | K A J - | J A F - | F - | F - | J A K - | K A J - | J A F - | F - | D - | F - |"
     ],
     "bars": 11,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "佚名"
   },
   {
     "id": "l4bdlwpr",
@@ -6295,7 +6527,8 @@
       "D K | [KL] [KJ] [DD] [DS] [DJ] [SA] | S [SA] S [SD] | [SA] [AA] A |"
     ],
     "bars": 21,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "李晓杰"
   },
   {
     "id": "cyvowzup",
@@ -6311,7 +6544,8 @@
       "A D S - | A D S - | A D S A | A - - |"
     ],
     "bars": 8,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "陈光荣"
   },
   {
     "id": "xwuwo3j1",
@@ -6330,7 +6564,8 @@
       "[DS] [AS] A | [DS] [AS] A | [DS] [AS] A |"
     ],
     "bars": 13,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "买辣椒也用券"
   },
   {
     "id": "joj8jvo6",
@@ -6348,7 +6583,8 @@
       "[KK] [KJF] | [JJ] [JFD] | [FF] [FDS] | [AD] A |"
     ],
     "bars": 16,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "俄罗斯民歌"
   },
   {
     "id": "b6osodz5",
@@ -6365,7 +6601,8 @@
       "[DS] [AD] S [D0] | J [KL] J - | S [DJ] [SD] [AA] | S - S A | S [D0] [AS] [AA] | A - |"
     ],
     "bars": 14,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "江苏民歌"
   },
   {
     "id": "082nfa5i",
@@ -6382,7 +6619,8 @@
       "L [JJ] K D | [SA] [SD] A - |"
     ],
     "bars": 10,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "胡小环"
   },
   {
     "id": "g1q77zr8",
@@ -6397,7 +6635,8 @@
       "A A A D | J J J J | K K K L | J - - | F F F K | D D D D | S S S S | J - | J | A A A D | J J J J | K K K L | J - | F F F K | [DD] [DD] D D | S S S D | A - |"
     ],
     "bars": 17,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "传统儿歌"
   },
   {
     "id": "35f2y9as",
@@ -6412,7 +6651,8 @@
       "F [F-DF] - - | 0 [0F] [JF] [DF] | D [D-FD] - - | 0 0 0 0 | F [F-DF] - - | 0 [0A] [JF] [JF] | [J--K] K - - | 0 0 0 0 | F [F-DF] - - | 0 [0F] [JF] [DF] | D [D-FD] - - | 0 0 0 0 | F [F-DF] - - | 0 [0A] [JF] [JF] | [J--K] K - - | 0 0 0 0 | K - J [-S] | - [-S] [AK] [KK] | K - J [KJ] | [-A] - - [-F] | [FD] [S-DF] F [-F] | [-D] [F-JF] [-F] J | K [KK] - - | 0 F [JK] [-K] | [-J] [J-FJ] [-K] [-K] | [-J] [J-FJ] [-K] [-A] | [-K] [AA] [-K] [AS] | [-K] [-J] [-K] [JF] | S [-K] - [-K] | J K A J | J - [-F] [JK] | - F [JK] [-K] | [-J] [J-FJ] [-K] [-K] | [-J] [J-FJ] [-K] [-A] | [-K] [AA] [-K] [AS] | [-K] [-J] [-K] [JF] | S [-K] - [-K] | J K A J | J [-F] - - | 0 K [J--F] [-D] | D - - [-S] | S - - [-A] | S [AS] [-K] [-S] | - - - [-A] | S [AS] [-K] [-A] | [--KK] J F J | S - - F | D [FJ] [-D] [-D] | [-F] [-F] - - | 0 0 0 [0A] | S [AS] [-K] [-S] | - - - [-A] | S [AS] [-K] [-A] | [--KK] J [FJ] S | S - - - | 0 S - S | S - [-A] [SA] | - - - - | 0 F [JK] - | 0 J [KL] [-L] | [-K] [K-JK] [-L] [-L] | [-K] [K-JK] [-L] [-S] | [-L] [SS] [-L] [SD] | [-L] [-K] [-L] [KJ] | [DD] [-L] - [-L] | K L S K | K - [-J] [KL] | - J [KL] [-L] | [-K] [K-JK] [-L] [-L] | [-K] [K-JK] [-L] [-S] | [-L] [SS] [-L] [SD] | [-L] [-K] [-L] [KJ] | [DD] [-L] - [-L] | K L S K | K [-J] - - | 0 L [K--J] [-F] | F [DD] - [-0] |"
     ],
     "bars": 77,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "平野绫"
   },
   {
     "id": "jh9itkdk",
@@ -6427,7 +6667,8 @@
       "[JK] [JK] | [JK] J | [JL] [LK] | [JJ] D | [JJ] [DD] | [JJ] D | [SF] [DS] | [AA] A |"
     ],
     "bars": 8,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "传统儿歌"
   },
   {
     "id": "f9zxtcfp",
@@ -6445,13 +6686,13 @@
       "[DS] A A - - 0 | A [SA] - |"
     ],
     "bars": 8,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "supercell"
   },
   {
     "id": "vk190pwh",
     "title": "泡沫（片段）",
     "subtitle": "邓紫棋",
-    "artist": "邓紫棋",
     "bpm": 115,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6461,13 +6702,13 @@
       "A A D J K - | K K J K J - [S-] | S S A S D - | D D S D S - [A-] | A A S D F - | F F D F D - [S-] | S S A S D - - | A A D J K - | K K J K J - [S-] | S S A S D - | D D S D S - [A-] | A A S D F - | F F D F D - [S-] | S S A S A - - |"
     ],
     "bars": 14,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "邓紫棋"
   },
   {
     "id": "9w1xj5lh",
     "title": "神的随波逐流",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 140,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6477,13 +6718,13 @@
       "0 A S F | [JJ] [FF] [JK] K | [JJ] [FF] [JK] K | [JJ] [FF] [J00K0] [K0K0] | [A0KAK00] [J0F0] K | [JJ] [FF] [J0K] K | [JJ] [FF] [J0K] K | [JJ] [FF] [J00K0] [K0K0] | [JKJ] F | 0 [0J] [KL] | [LL] [LL] [KJ] [DAA] | [SA] [SD] [0A] | [SA] [SA] [DS] [AS] | [DJ] [KD] [0S] [DF] | [JD] [JD] [JK] [LK] | [KKL] [KJ] [0S] [DJ] | [0S] [DJ] [0S] [DF] | [JK] [DJ] [0J] [KL] | [LL] [LL] [KJ] [DAA] | [SA] [SD] [0AAA] | [SA] [SA] [DS] [AS] | [DJ] [KD] [0S] [DF] | [JD] [JD] [JK] [LK] | [KL] [KJ] [0S] [DJ] | [0D] [LJ] [K] | J [0J] F | F [FS] [FJ] [KL] | [K] [J] [F] [K] | [JK] [0A] [KJ] | F [F] [FS] | [FF] [FS] [FJ] [KS] | [FS] [FS] [FJ] [KKL] | [K] [F] [0] [SA] | [FF] [F] J [FJ] | 0 A S F | [JJ] [FF] [JK] K | J [FF] [JK] K | [JJ] [FF] [J0K] [K] | [AKAK] [JF] K | [JJ] [FF] [J0K] K | J F [JK] K | [JJ] [FF] [J00K0] [K0K0] | [JKJ] F [A] [SF] | [JJ] [FF] [JK] K | [JJ] [FF] [JK] K | [JJ] [FF] [J00K0] [K0K0] | [A0KAK00] [J0F0] K | [JJ] [FF] [J0K] K | [JJ] [FF] [J0K] K | [JJ] [FF] [J00K0] [K0K0] | [JKJ] F |"
     ],
     "bars": 51,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "れるりり"
   },
   {
     "id": "p3dgyg44",
     "title": "泡沫",
     "subtitle": "邓紫棋",
-    "artist": "邓紫棋",
     "bpm": 80,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6493,13 +6734,13 @@
       "0 0 [0D] [DD] | [DS] S [0D] [FJ] | [S] [0S] [SS] | [SA] S [0D] [JK] | [D] [0D] [DD] | [DS] S [0D] [FJ] | [S] [0S] [SS] | [SA] D | 0 [0A] [AD] [JK] | [0K] [KJ] [KJ] | [S] [S] [SA] [SD] | [0D] [DS] [DS] | [A] [A] [AS] [DF] | [0F] [FD] [FD] | [S] [S] [SA] [SA] | 0 0 | 0 0 [0D] [DD] | [DS] S [0D] [FJ] | [S] [0S] [SS] | [SA] S [0D] [JK] | [D] [0D] [DD] | [DS] S [0D] [FJ] | [S] [0S] [SS] | [SA] D | 0 [0A] [AD] [JK] | [0K] [KJ] [KJ] | [S] [S] [SA] [SD] | [0D] [DS] [DS] | [A] [A] [AS] [DF] | [0F] [FD] [FD] | [S] [S] [SA] [SD] | 0 0 | 0 [0D] [DD] [JK] | [K] [KJ] [KJ] | [S] [S] [SA] [SD] | [D] [DS] [DS] |"
     ],
     "bars": 36,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "邓紫棋"
   },
   {
     "id": "nn9pkz7r",
     "title": "初音未来的消失",
     "subtitle": "初音ミク",
-    "artist": "初音未来",
     "bpm": 240,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6512,7 +6753,8 @@
       "[D0] [F0] [J0] A | [0] [L0] [K0] [J0] | J [000] D [000] | [FD] [0S] [0F] [J0] |"
     ],
     "bars": 16,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "cosMo@暴走P"
   },
   {
     "id": "8mntnze0",
@@ -6529,13 +6771,13 @@
       "[JF] [DFF-] [-A] [JF] |"
     ],
     "bars": 9,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "蝶々P"
   },
   {
     "id": "omfofpd0",
     "title": "暖暖",
     "subtitle": "梁静茹 · 作词：李焯雄 · 作曲：人工卫星",
-    "artist": "梁静茹",
     "bpm": 104,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6547,13 +6789,13 @@
       "A - - - |"
     ],
     "bars": 10,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "梁静茹"
   },
   {
     "id": "zqzzknbr",
     "title": "花出淤泥",
     "subtitle": "泥中に咲く · HarryP（針原翼）· 初音ミク",
-    "artist": "初音未来",
     "bpm": 85,
     "difficulty": 3,
     "instrument": "recorder",
@@ -6566,7 +6808,8 @@
       "[SDDS] [DDDS] [DDDJ] [KJJ-] | - - 0 [0-DJ] | [KJJ-] [-0JJ] [KJJ-] - | - - 0 0 |"
     ],
     "bars": 16,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "HarryP"
   },
   {
     "id": "tkk3brva",
@@ -6584,7 +6827,8 @@
       "K - - J - - | F D - - [SD] | F - - - - - | - - - 0 - - |"
     ],
     "bars": 16,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Skeeter Davis"
   },
   {
     "id": "ep1xm0yq",
@@ -6602,7 +6846,8 @@
       "J [-D] D A | S [-S] S D | A [-K] K J | A - - - |"
     ],
     "bars": 16,
-    "folder": "folk/uk"
+    "folder": "folk/uk",
+    "credit": "苏格兰民歌"
   },
   {
     "id": "0hxoj5yz",
@@ -6617,7 +6862,8 @@
       "D [LD] [LD] [LD] [LD] A 0 K L | [LD] [LD] [LD] [LD] A 0 D L | [LD] [LD] [LD] [LD] A 0 K L | L [LD] [LD] [LD] A 0 D L | L L [LK] | [LL] [KL] - | L K L A L K L D | [KA] [JK] D [0D] | [KA] [JS] D [0D] | [KA] [JK] [DJ] [SA] [SD] [SD] A [0D] | [KA] [JS] D [0D] [KA] [JK] K [0D] | [KA] [JK] [DJ] [SA] | [SD] [SD] K K [DD] [0D] | [0K] [AS] [DD] [0D] | [0K] [AS] [DJ] D [DJ] D | [DJ] [DJ] [KA] [AS] | [DD] [0D] [0K] [AS] [DD] [0D] | [0K] [AS] [DJ] D [DJ] [DK] | [0J] [KD] K [AS] | D [LL] [0J] [0S] | [0A] [SA] D [DD] | S [DD] | S [DJ] [LL] [JS] D [AS] | D [AL] [0J] [0S] [0A] [SJ] D [KD] S S [SS] [0S] | [0A] [SA] [SA] [SF] | D [0F] D [KK] | [0K] [KK] L [DJ] | K D K [JK] | [0D] [KJ] K [DJ] | K A L [JK] | [0L] [AS] [F0] D | K D K [JK] | [0D] [KJ] K [DJ] | K A L [JK] | [0K] [0J] K A | K [0J] [KA] [SD] | K [0J] [KA] [SD] | K A [SA] [SA] [SD] [KA] [JK] [DJ] | K [0J] [KA] [SD] | K [0J] [JK] A [SD] | [SD] [KA] [JK] [DK] | [0K] [0J] K - | 0 [KD] [KD] [KD] | [KD] [KD] [LD] D | 0 [KD] [KD] [KD] [KD] [KD] [LD] L | [KD] [KD] [KD] [KD] [KD] [LD] D | 0 [KDKS] [KD] | [KD] [KD] [LD0] [KD0] | D [DDD] D [DDS] | [DD] [DD] D [DDS] | D [DDD] [DDD] [D0D] | [DDD] [DDD] D S | [DDD] D [DDD] [DDS] | [D0D] | [D0D] [DDD] [DDD] [DDD] [DDD] [D0S] | [DDD] [DDD] D [DJ] | K D K [JK] | [0D] [KJ] K [DJ] | K A L [JK] | [0L] [AS] F D | K D K [JK] [0D] [KJ] K [DJ] | K A [LJ] [0K] [0K] [KJ] K [0J] | K A [SD] [0K] | [0K] [AK] [SD] [SD] | K A L [LJ] [0D] | [0J] [SD] [AS] [DJ] | K A [SD] [0K] | [0K] [AK] [SD] [SD] | K S [L0] [JK] | [0K] [KJ] K | D [DDDD] 0 [DDDD] 0 [DDD] F S D | [DDDD] 0 [DDDD] 0 [DDD] F K D | [DDDD] 0 [DDDD] 0 [DDD] F S D | [DDDD] 0 [DDDD] 0 [DDD] F K | K K [LKJK] 0 [LKJK] 0 [LKJ] F S D | [DDDD] 0 [DDDD] 0 [DDD] F K D | [DDDD] 0 [DDDD] 0 [DDD] F S D | [DDDD] 0 [DSA] [LAL] K | 0 [DSA] [LAL] K | [AS] D [AL] [0J] [0S] | [0A] [SJ] D [KD] | S [AD] S [DJ] | [AL] [JS] D [AS] | D [LL] [0J] [0S] | [0A] [SJ] D | [KD] S [DD] S [JK] | [0K] [0J] K | [0K] [KK] [KA] [DJ] | K D K [JK] | [0D] [KJ] K | [DJ] K A L [JK] | [0L] [AS] F D | K D K [JK] | [0D] [KJ] K [DJ] | K A L [JK] | [0K] [0J] K K | K [0J] [KA] [SD] | K [0J] [KA] [SD] | K A [SA] [SA] [SD] | [KA] [JD] S | A [0J] [KA] [SD] K [0J] [JKA] [SD] | [SD] [KA] [JK] [DK] [0K] [0J] K - | K [0K] [0A] [SD] | K [0J] [JK] [AS] | D [SD] [LJ] [DK] | [0K] [0J] K - | [JK] [JK] [0K] [0K] | [AS] [SD] [0J] [KA] | [JK] [JK] [0K] [0A] | [JA] [SD] [0S] [AJ] | [JK] [JK] [0K] [0K] | [AS] [SD] [0A] [LJ] | [JK] [JK] [0K] [0K] [AJ] [SA] [AA] | [0SDJ] [0KK] |"
     ],
     "bars": 114,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "YOASOBI"
   },
   {
     "id": "r285yvb8",
@@ -6632,7 +6878,8 @@
       "A [KJ0A] 0 | A [KJ0S] 0 [SA] | A [AKJ0A] 0 D | [DAS] [DAS] [DAS] [DAS] | A [KJ0A] 0 | A [KJ0S] 0 [DJ] | J [KJ0A] 0 [AD] | [DAS] [DAS] [DAS] [DAS] | A |"
     ],
     "bars": 9,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Porter Robinson & Madeon"
   },
   {
     "id": "rzdxixoo",
@@ -6650,7 +6897,8 @@
       "J - [FD] | [FD] A J | A - - | - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "近藤浩治"
   },
   {
     "id": "njw1g8p9",
@@ -6668,7 +6916,8 @@
       "A - [JF] [FD] | A - [KD] [DS] | A - - [LA] | A - - - |"
     ],
     "bars": 16,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "一之瀬剛"
   },
   {
     "id": "xzbjoclb",
@@ -6684,13 +6933,13 @@
       "L [LK] L S | [DJ] [DS] D [SL] | K [DL] [KS] [LK] | J [JD] J - |"
     ],
     "bars": 8,
-    "folder": "hot/meme"
+    "folder": "hot/meme",
+    "credit": "冉昕霖"
   },
   {
     "id": "r2xiv7d9",
     "title": "反方向的钟",
     "subtitle": "周杰伦",
-    "artist": "周杰伦",
     "bpm": 87,
     "difficulty": 1,
     "instrument": "recorder",
@@ -6712,7 +6961,8 @@
       "[KJ] [DS] - [DA] - - - |"
     ],
     "bars": 13,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "1loagqqp",
@@ -6730,7 +6980,8 @@
       "L K J D | K - - - |"
     ],
     "bars": 16,
-    "folder": "folk/china"
+    "folder": "folk/china",
+    "credit": "台湾民歌"
   },
   {
     "id": "zjqgq0cb",
@@ -6745,13 +6996,13 @@
       "J [JK] | S - A [AK] S - | J J | [KA] [KJ] | A [AK] | S - | J S | A [LK] | J J | S [DS] | A [AK] | [SD] [SA] | [SA] [LK] | J - | J - |"
     ],
     "bars": 15,
-    "folder": "misc/patriotic"
+    "folder": "misc/patriotic",
+    "credit": "李有源"
   },
   {
     "id": "3lonf4k6",
     "title": "兔子先生",
     "subtitle": "洛天依演唱 · 小桦啊小桦词曲",
-    "artist": "洛天依",
     "bpm": 93,
     "difficulty": 1,
     "instrument": "recorder",
@@ -6762,7 +7013,8 @@
       "[KL] A S D | [KL] A S D | [AS] D J K | A - - - |"
     ],
     "bars": 8,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "小桦啊小桦"
   },
   {
     "id": "c5crwcyn",
@@ -6789,7 +7041,8 @@
       "[00] [0A] [DS] [-A] A - |"
     ],
     "bars": 13,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "张雨生"
   },
   {
     "id": "o0c1zlrg",
@@ -6805,7 +7058,8 @@
       "[KA] [AA] [SS] [AS] | [DJ] [JD] K - | [AA] [AD] [SA] [AA] | A - - - |"
     ],
     "bars": 8,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "佚名"
   },
   {
     "id": "5cjia9s0",
@@ -6821,7 +7075,8 @@
       "K S - F | K S - F | K [KA] L J [FJ] | K S [AD] S | S - - - |"
     ],
     "bars": 10,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "近藤浩治"
   },
   {
     "id": "o1ed71je",
@@ -6843,7 +7098,8 @@
       "D F J S D - - - |"
     ],
     "bars": 15,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "木村弓"
   },
   {
     "id": "irukis0d",
@@ -6862,7 +7118,8 @@
       "K [SD] F [JK] | J [-S] J 0 | F [JF] [DS] A | S - - - |"
     ],
     "bars": 20,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "绪形リア"
   },
   {
     "id": "vpqhmf13",
@@ -6877,7 +7134,8 @@
       "K K K K | [JK] [AS] [DFDS] D | K K K K | [JK] [AS] D [ASDS] | K K K | D 0 A [KJ] [DS] | K K K K | 0 [JKS] [ASF] [DFJ] K | [KK] [KK] - | S D S D | J [DS] [-A] 0 | S D S D | K [DS] [SA] [0A] | S D S A | K [JJ] A 0 | A D [DS] | S [KS] | J [FJ] [JS] D | S D S D | J [DS] [SA] 0 | S D S D | K [DS] [SA] [0A] | S D | S A | K [JA] [0D] | [0J] [K] L A S [SD] 0 | [JK] - | K - - - K - - [0] [J] | K K K [JD] [JJ] [K0] | [DD] [JD] | K K [KK] [JD] | [JJ] [KD] [0D] [SA] | S D S A | K [0K] [KK] [AK] | S D S A | K J [DD] [JD] | K K K | [JD] [JK] [D0] [DD] [JD] | K [KK] [KK] [JD] | [J] [KL] 0 | S D S A | [K] 0 [K] [KAK] | S [DS] [0] [A] [AA] [AA] [JK] [L] K [0] | K K K K | [KK] [KK] F D | K K K K | [KK] [KK] S D | K K K K | [KK] [KK] | [FJ] D | K K K K | [DD] [DD] J J | K [JKS] [ASF] [DFJ] K | 0 K - | S D S D | J [DS] [0A] 0 | S D S D | K [DS] [0A] [0A] | S D S A | [KJ] [DD] [0A] | S [DS] S [SS] J [FJ] [0S] 0 | S D S D | J [DS] [SA] 0 | S D S D | K [DS] [SA] [0D] | S D S A | K [JK] [KD] [0J] | [KL] A S S | D [JK-] | 0 0 0 K | A [SD] [0S] S 0 [DDSS] A [AK] | K [DS] [0S] 0 [A] K - 0 [0J] | K [LA] [0S] [A] L L L [0L] | K [DS] [SA] [0K] | L L L [LK] | [LL] [KK] L [0L] [LK] | L L | L [KL] [LJ] [JS] 0 [SA] | [SA] [0A] [SA] [SA] 0 D S L L | L L K K K [AS] [D0] [SA] | [SS] [AS] [D0] [D0] | [SS] [AS] [DK] [KD] | [SS] [AA] [S] 0 [S] 0 | [SS] [AS] [D0] [SA] | [S] [0] [AS] [D0] [D] [0] | [SS] [AS] [J] K [KK] [KK] | 0 0 0 [0] [KK] [KK] F D | K K K K | [KK] [KK] S D | K K K K K [FJ] D | K K K K | D [DD] [DD] J J K - - - | 0 0 0 | S D S D | J [DS] [-A] 0 | S D S D | K [DS] [SA] [0A] | S D S A | K [JJ] A 0 | A D [DS] | S [KS] | J [FJ] [JS] D | S D S D | J [DS] [SA] 0 | S D S D | K [DS] [SA] [0A] | S D | S A | K [JA] [0D] | [0J] [K] L A S [SD] 0 | [JK] - | S D S D | J [DS] [0A] 0 | S D S D | K [DS] [0A] [0A] | S D S A | [KJ] [DD] [0A] | S [DS] S [SS] J [FJ] [0S] 0 | S D S D | J [DS] [SA] 0 | S D S D | K [DS] [SA] [0D] | S D S A | K [JK] [KD] [0J] | [KL] A S S | D [JK-] | K K K K | [KK] [KK] F D | K K K K | [KK] [KK] S D | K K K K | [KK] [KK] | [FJ] D | K K K K | [DD] [DD] [J] [J] [K] | K K K K | [KK] [KK] F D | K K K K | [KK] [KK] S D | K K K K | [KK] [KK] | [FJ] D | K K K K | [DD] [DD] [J] [J] [K] - - - 0 0 0 | [KLD] [SDJ] [FJK] | L - [KK] [KK] |"
     ],
     "bars": 146,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "King Gnu"
   },
   {
     "id": "8wzvkxr1",
@@ -6892,7 +7150,8 @@
       "A - A - | A - S D | S - S - | S - D F | J - J - | J - L J | D - D - | D - J D |"
     ],
     "bars": 8,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "Justin Hurwitz"
   },
   {
     "id": "9fz8x960",
@@ -6909,7 +7168,8 @@
       "- [KJ] [KJ] [DS--] | D - - 0 |"
     ],
     "bars": 10,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "Gin Wigmore"
   },
   {
     "id": "zgg6i9co",
@@ -6926,13 +7186,13 @@
       "[DS] [-SDS] [-0] 0 |"
     ],
     "bars": 9,
-    "folder": "hot/hoyo-other"
+    "folder": "hot/hoyo-other",
+    "credit": "于梓贝"
   },
   {
     "id": "fc0ddtgm",
     "title": "花海",
     "subtitle": "",
-    "artist": "周杰伦",
     "bpm": 140,
     "difficulty": 2,
     "instrument": "recorder",
@@ -6942,7 +7202,8 @@
       "A S D J J | D S A S D | A S D L L | L L K J K K J | A S D J J - | D S A S A | A S D J J F F D L D D S - | A S D J J | D S A S D | A S D L L - | L K J K K J | A S D J J | D S A S A | A S D J A - | A L K L A - |"
     ],
     "bars": 15,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "an72l19w",
@@ -6959,7 +7220,8 @@
       "A - - [-0] |"
     ],
     "bars": 9,
-    "folder": "otaku/games"
+    "folder": "otaku/games",
+    "credit": "ConcernedApe"
   },
   {
     "id": "dm08n9ob",
@@ -6995,7 +7257,8 @@
       "0 0 0 0 0 0 0 0 |"
     ],
     "bars": 40,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "ZONE"
   },
   {
     "id": "aubmozyi",
@@ -7010,7 +7273,8 @@
       "[0K] [0J] [0D] [0S] | [0A] [SD] D 0 | [0K] [0J] [0D] [0S] | [A0] [AS] [JD] 0 | [0K] [0J] [0D] [0S] | [0K] [LS] [0A] [LS] | [0K] [0J] [0D] [0S] | [A0] [AS] [JD] 0 |"
     ],
     "bars": 8,
-    "folder": "otaku/vocaloid"
+    "folder": "otaku/vocaloid",
+    "credit": "東京真中"
   },
   {
     "id": "dango-daikazoku-guitar",
@@ -7036,13 +7300,13 @@
       "F - J [JJ] | K - D [DD] | S - A - | F - - - |"
     ],
     "bars": 32,
-    "folder": "otaku/anime"
+    "folder": "otaku/anime",
+    "credit": "麻枝准"
   },
   {
     "id": "ping-fan-zhi-lu-guitar",
     "title": "平凡之路",
     "subtitle": "朴树 · 吉他弹唱伴奏",
-    "artist": "朴树",
     "bpm": 108,
     "difficulty": 1,
     "instrument": "guitar",
@@ -7059,7 +7323,8 @@
       "K [-K] [KK] K | F [-F] [FF] F | A [-A] [AA] A | J - K - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "朴树"
   },
   {
     "id": "qi-feng-le-guitar",
@@ -7081,13 +7346,13 @@
       "S [-S] [SS] S | L [-L] [LL] L | A - F J | A - - - |"
     ],
     "bars": 16,
-    "folder": "hot/viral"
+    "folder": "hot/viral",
+    "credit": "买辣椒也用券"
   },
   {
     "id": "qing-tian-guitar",
     "title": "晴天（副歌）",
     "subtitle": "周杰伦 · 吉他扫弦伴奏",
-    "artist": "周杰伦",
     "bpm": 136,
     "difficulty": 2,
     "instrument": "guitar",
@@ -7104,13 +7369,13 @@
       "F - [FF] - | A - [AA] - | S - L [LL] | A - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "tong-nian-guitar",
     "title": "童年",
     "subtitle": "罗大佑 · 吉他弹唱伴奏",
-    "artist": "罗大佑",
     "bpm": 116,
     "difficulty": 2,
     "instrument": "guitar",
@@ -7127,7 +7392,8 @@
       "F [-F] [FF] F | A [-A] [AA] A | S [SS] L [LL] | A - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "罗大佑"
   },
   {
     "id": "xiao-shou-la-da-shou-guitar",
@@ -7149,7 +7415,8 @@
       "F [-F] [FF] F | A [-A] [AA] A | S [SS] L [LL] | A - - - |"
     ],
     "bars": 16,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "梁静茹"
   },
   {
     "id": "sroblh5b",
@@ -7164,7 +7431,8 @@
       "J D J D J D A - | S F D S J - | J D J D J D A - | S F D S A - | S S F F D S J - | S F D S J - | J D J D J D A - | S F D S A - |"
     ],
     "bars": 8,
-    "folder": "folk/kids"
+    "folder": "folk/kids",
+    "credit": "波兰民歌"
   },
   {
     "id": "myrtd8pj",
@@ -7183,7 +7451,8 @@
       "[SD] S - [SD] | F [-F] D S | D - - [DJ] | K - [-A] [LK] | J - - [KJ] | F [FF] [KA] K | A - - - |"
     ],
     "bars": 33,
-    "folder": "tunes/screen"
+    "folder": "tunes/screen",
+    "credit": "川口真"
   },
   {
     "id": "3hob6t6n",
@@ -7199,7 +7468,8 @@
       "[D-A-L-] D - |"
     ],
     "bars": 17,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "玛奎纳"
   },
   {
     "id": "ukdg8155",
@@ -7214,13 +7484,13 @@
       "0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | F F F [FJ] | [0J] [0J] J J | A A A [AK] | [0K] [0K] K K | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |"
     ],
     "bars": 140,
-    "folder": "tunes/global"
+    "folder": "tunes/global",
+    "credit": "Coldplay"
   },
   {
     "id": "i5hitmuf",
     "title": "告白气球（吉他伴奏）",
     "subtitle": "周杰伦演唱 方文山作词 周杰伦作曲",
-    "artist": "周杰伦",
     "bpm": 94,
     "difficulty": 2,
     "instrument": "guitar",
@@ -7235,7 +7505,8 @@
       "A - - - |"
     ],
     "bars": 24,
-    "folder": "tunes/cpop"
+    "folder": "tunes/cpop",
+    "credit": "周杰伦"
   },
   {
     "id": "uyh11cls",
@@ -7254,7 +7525,8 @@
       "- F - A |"
     ],
     "bars": 17,
-    "folder": "tunes/jpop"
+    "folder": "tunes/jpop",
+    "credit": "鹿乃"
   },
   {
     "id": "3cnjcu9q",
@@ -7272,6 +7544,7 @@
       "D 0 F J J F D S | A A S D D [0S] [A-] - | 0 |"
     ],
     "bars": 17,
-    "folder": "tunes/instrumental"
+    "folder": "tunes/instrumental",
+    "credit": "贝多芬"
   }
 ]

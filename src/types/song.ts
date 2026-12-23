@@ -4,8 +4,8 @@ export interface Song {
   id: string
   title: string
   subtitle: string
-  /** 歌手 / 演唱者，用于筛选与搜索；纯音乐或不明时缺省 */
-  artist?: string
+  /** 创作者：声乐歌曲为歌手/演唱者，纯音乐与 Vocaloid 为作曲/制作人 */
+  credit?: string
   bpm: number
   difficulty: number
   instrument: Instrument

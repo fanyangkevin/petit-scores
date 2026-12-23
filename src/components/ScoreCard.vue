@@ -16,6 +16,16 @@
           <p v-if="song.subtitle" class="card-sub">{{ song.subtitle }}</p>
         </div>
       </div>
+      <button
+        class="notation-btn"
+        :class="{ active: notation === 'digit' }"
+        type="button"
+        :aria-pressed="notation === 'digit'"
+        :title="notation === 'digit' ? '切换回字母键位 A–L' : '切换为数字键位 1–7'"
+        @click="toggleNotation"
+      >
+        {{ notation === 'digit' ? '切换ABC' : '切换123' }}
+      </button>
       <button class="practice-btn" type="button" @click="emit('practice', song)">节奏练习</button>
       <button class="play" :class="{ playing: isPlaying }" type="button" @click="togglePlay">
         {{ isPlaying ? '■ 停止' : '▶ 播放' }}
@@ -43,7 +53,7 @@
       <div v-if="song.notes" class="notes">注：{{ song.notes }}</div>
 
       <div class="sheet-wrap" @click="onSheetClick">
-        <SheetGrid :rows="song.rows" :instrument="song.instrument" />
+        <SheetGrid :rows="song.rows" :instrument="song.instrument" :notation="notation" />
       </div>
     </div>
 
@@ -53,7 +63,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, ref } from 'vue'
 import type { Song } from '../types/song'
-import { parseSheetData } from '../lib/sheet'
+import { parseSheetData, type Notation } from '../lib/sheet'
 import {
   CHORD_FREQ,
   DIFF_LABEL,
@@ -70,9 +80,14 @@ const emit = defineEmits<{ (e: 'practice', song: Song): void }>()
 const cardEl = ref<HTMLElement | null>(null)
 const isPlaying = ref(false)
 const expanded = ref(false)
+const notation = ref<Notation>('letter')
 let rafId = 0
 
 const hasGuitar = computed(() => props.song.instrument === 'guitar')
+
+function toggleNotation(): void {
+  notation.value = notation.value === 'digit' ? 'letter' : 'digit'
+}
 
 function toggleExpanded(): void {
   if (expanded.value) {
@@ -282,6 +297,33 @@ onBeforeUnmount(() => {
   font-size: 12.5px;
   color: var(--muted);
   margin: 2px 0 0;
+}
+.notation-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: 2px solid var(--gold);
+  background: #fffdf7;
+  color: #9a6a14;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #fdf1cf;
+  transition: background 0.15s, transform 0.15s, color 0.15s;
+}
+.notation-btn:hover {
+  background: #fff6dc;
+  transform: translateY(-1px);
+}
+.notation-btn:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+.notation-btn.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #fff;
+  box-shadow: 0 3px 0 #b87c20;
 }
 .practice-btn {
   padding: 8px 15px;

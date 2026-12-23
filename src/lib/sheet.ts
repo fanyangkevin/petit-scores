@@ -109,6 +109,8 @@ export interface BarRender {
   wrap: boolean
 }
 
+export type Notation = 'letter' | 'digit'
+
 const renderCache = new WeakMap<string[], Map<string, BarRender[]>>()
 
 function isNoteKey(ch: string): ch is NoteKey {
@@ -119,7 +121,7 @@ function noteIndex(ch: string): number {
   return (NOTE_KEYS as readonly string[]).indexOf(ch as NoteKey)
 }
 
-function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean): BeatRender {
+function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode: boolean): BeatRender {
   const syms = beat.syms
   const beatClasses: string[] = []
   if (syms.length > 1) {
@@ -158,12 +160,21 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean): BeatRend
       }
       unitClasses.push('note-unit')
       key = sym
-      primary = guitar ? GUITAR_CHORDS[sym] : sym
-      secondary = guitar ? sym : DIGITS[noteIndex(sym)]
       const idx = noteIndex(sym)
-      title = guitar
-        ? `键 ${sym} → ${GUITAR_CHORDS[sym]}（点击试听）`
-        : `按 ${sym}（${DIGITS[idx]} · ${SOLFEGE[idx]}）`
+      const digit = DIGITS[idx]
+      if (guitar) {
+        primary = GUITAR_CHORDS[sym]
+        secondary = digitMode ? digit : sym
+        title = digitMode
+          ? `数字 ${digit} → 和弦 ${GUITAR_CHORDS[sym]}（点击试听）`
+          : `键 ${sym} → 和弦 ${GUITAR_CHORDS[sym]}（点击试听）`
+      } else {
+        primary = digitMode ? digit : sym
+        secondary = digitMode ? sym : digit
+        title = digitMode
+          ? `按 ${digit}（${sym} · ${SOLFEGE[idx]}）`
+          : `按 ${sym}（${digit} · ${SOLFEGE[idx]}）`
+      }
     } else {
       primary = sym
     }
@@ -183,21 +194,23 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean): BeatRend
   return { no: beatNo, beatClass: beatClasses.join(' '), units }
 }
 
-/** 预计算小节渲染模型（按曲目 rows 缓存，重复展开时无需重新解析） */
-export function buildRenderBars(rows: string[], instrument: string): BarRender[] {
-  let byInstrument = renderCache.get(rows)
-  if (!byInstrument) {
-    byInstrument = new Map()
-    renderCache.set(rows, byInstrument)
+/** 预计算小节渲染模型（按曲目 rows 缓存，重复展开或切换键位时无需重新解析） */
+export function buildRenderBars(rows: string[], instrument: string, notation: Notation = 'letter'): BarRender[] {
+  let byKey = renderCache.get(rows)
+  if (!byKey) {
+    byKey = new Map()
+    renderCache.set(rows, byKey)
   }
-  const cached = byInstrument.get(instrument)
+  const cacheKey = `${instrument}:${notation}`
+  const cached = byKey.get(cacheKey)
   if (cached) return cached
 
   const guitar = instrument === 'guitar'
+  const digitMode = notation === 'digit'
   const bars: BarRender[] = buildBarLayout(rows).map((bar) => ({
     wrap: bar.wrap,
-    beats: bar.beats.map((beat, index) => renderBeat(beat, index + 1, guitar)),
+    beats: bar.beats.map((beat, index) => renderBeat(beat, index + 1, guitar, digitMode)),
   }))
-  byInstrument.set(instrument, bars)
+  byKey.set(cacheKey, bars)
   return bars
 }

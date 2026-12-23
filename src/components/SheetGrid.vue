@@ -35,14 +35,15 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { Instrument } from '../types/song'
-import { buildRenderBars } from '../lib/sheet'
+import { buildRenderBars, type Notation } from '../lib/sheet'
 
 const props = defineProps<{
   rows: string[]
   instrument: Instrument
+  notation?: Notation
 }>()
 
-const bars = computed(() => buildRenderBars(props.rows, props.instrument))
+const bars = computed(() => buildRenderBars(props.rows, props.instrument, props.notation))
 </script>
 
 <style scoped>

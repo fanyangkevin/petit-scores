@@ -18,14 +18,19 @@
 
     <main>
       <div class="toolbar">
-        <input v-model="search" type="search" placeholder="搜索曲名、歌手、出处、标签…" autocomplete="off" />
+        <input v-model="search" type="search" placeholder="搜索曲名、创作者、出处、标签…" autocomplete="off" />
         <button class="fbtn" :class="{ active: diff === 0 }" type="button" @click="diff = 0">全部难度</button>
         <button class="fbtn" :class="{ active: diff === 1 }" type="button" @click="diff = 1">入门</button>
         <button class="fbtn" :class="{ active: diff === 2 }" type="button" @click="diff = 2">进阶</button>
         <button class="fbtn" :class="{ active: diff === 3 }" type="button" @click="diff = 3">挑战</button>
-        <select v-if="artistOptions.length" v-model="artist" class="artist-select" aria-label="按歌手筛选">
-          <option value="">全部歌手</option>
-          <option v-for="name in artistOptions" :key="name" :value="name">{{ name }}</option>
+        <span class="sort-group" role="group" aria-label="排序方式">
+          <span class="sort-label">排序</span>
+          <button class="fbtn" :class="{ active: sort === 'diff-asc' }" type="button" title="难度从低到高" @click="sort = 'diff-asc'">难度 ↑</button>
+          <button class="fbtn" :class="{ active: sort === 'diff-desc' }" type="button" title="难度从高到低" @click="sort = 'diff-desc'">难度 ↓</button>
+        </span>
+        <select v-if="creatorOptions.length" v-model="creator" class="creator-select" aria-label="按歌手、作曲、制作人筛选">
+          <option value="">全部创作者</option>
+          <option v-for="name in creatorOptions" :key="name" :value="name">{{ name }}</option>
         </select>
         <button class="fbtn" :class="{ active: metroOn }" type="button" title="播放时每拍发出滴答声" @click="toggleMetronome">
           节拍器：{{ metroOn ? '开' : '关' }}
@@ -103,13 +108,15 @@ const subline = computed(() => {
 
 const search = ref('')
 const diff = ref(0)
-const artist = ref('')
+const creator = ref('')
+type SortMode = 'diff-asc' | 'diff-desc'
+const sort = ref<SortMode>('diff-asc')
 
-const artistOptions = computed(() => {
+const creatorOptions = computed(() => {
   const counts = new Map<string, number>()
   for (const song of songs.value) {
-    if (!song.artist) continue
-    counts.set(song.artist, (counts.get(song.artist) ?? 0) + 1)
+    if (!song.credit) continue
+    counts.set(song.credit, (counts.get(song.credit) ?? 0) + 1)
   }
   return Array.from(counts.entries())
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hans-CN'))
@@ -131,13 +138,17 @@ function closeTrainer(): void {
 
 const filtered = computed(() => {
   const q = search.value.trim().toLowerCase()
-  return songs.value.filter((song) => {
+  const list = songs.value.filter((song) => {
     if (diff.value !== 0 && song.difficulty !== diff.value) return false
-    if (artist.value && song.artist !== artist.value) return false
+    if (creator.value && song.credit !== creator.value) return false
     if (!q) return true
-    const hay = `${song.title} ${song.subtitle} ${song.artist ?? ''} ${song.tags.join(' ')} ${song.notes}`.toLowerCase()
+    const hay = `${song.title} ${song.subtitle} ${song.credit ?? ''} ${song.tags.join(' ')} ${song.notes}`.toLowerCase()
     return q.split(/\s+/).every((word) => hay.includes(word))
   })
+  const sorted = [...list]
+  if (sort.value === 'diff-desc') sorted.sort((a, b) => b.difficulty - a.difficulty)
+  else sorted.sort((a, b) => a.difficulty - b.difficulty)
+  return sorted
 })
 
 watch(
@@ -145,7 +156,8 @@ watch(
   () => {
     search.value = ''
     diff.value = 0
-    artist.value = ''
+    creator.value = ''
+    sort.value = 'diff-asc'
   },
 )
 </script>
@@ -293,12 +305,23 @@ main {
   color: #b6a892;
 }
 .toolbar input:focus,
-.artist-select:focus {
+.creator-select:focus {
   border-color: var(--accent);
   box-shadow: 0 3px 0 var(--accent-soft);
   outline: none;
 }
-.artist-select {
+.sort-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sort-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 2px;
+}
+.creator-select {
   padding: 7px 14px;
   border: 2px solid var(--line);
   border-radius: 999px;
