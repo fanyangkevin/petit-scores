@@ -12,7 +12,10 @@
       >
         <span class="chevron" :class="{ open: expanded }" aria-hidden="true">▸</span>
         <div class="title-text">
-          <h2 class="card-title">{{ song.title }}</h2>
+          <h2 class="card-title">
+            <span class="title-name">{{ song.title }}</span>
+            <span v-if="song.credit" class="title-credit">{{ song.credit }}</span>
+          </h2>
           <p v-if="song.subtitle" class="card-sub">{{ song.subtitle }}</p>
         </div>
       </div>
@@ -292,6 +295,24 @@ onBeforeUnmount(() => {
   line-height: 1.3;
   color: #4b4037;
   transition: color 0.15s;
+}
+.title-name {
+  vertical-align: middle;
+}
+.title-credit {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 9px 2px;
+  border-radius: 999px;
+  background: #f7efe2;
+  color: #857562;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.55;
+  vertical-align: middle;
+  white-space: nowrap;
 }
 .card-sub {
   font-size: 12.5px;
