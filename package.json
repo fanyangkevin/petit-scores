@@ -1,0 +1,28 @@
+{
+  "name": "petit-scores",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist",
+    "release:preview": "npm run build && vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "deploy:cf": "npm run build:cf && npx --yes wrangler@4 pages deploy dist-cf --project-name petit-scores --branch main",
+    "build:cf": "vue-tsc --noEmit && vite build --base=/ --outDir dist-cf"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/zcool-kuaile": "^5.3.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "gh-pages": "^6.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vue-tsc": "^3.4.4"
+  }
+}

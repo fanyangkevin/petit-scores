@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-cute: 'Baloo 2', 'ZCOOL KuaiLe', 'Yuanti SC', 'PingFang SC', sans-serif;
+  --font-body: ui-rounded, 'SF Pro Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --cream: #fff8ea;
+  --cream-card: #fffdf7;
+  --ink: #4b4037;
+  --muted: #9b8e7c;
+  --line: #f1e3cd;
+  --butter: #ffd66b;
+  --coral: #ff9378;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+button,
+a,
+[role='button'],
+[data-key] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.pitch-p1 { color: #3e9473; }
+.pitch-p2 { color: #3f8fb5; }
+.pitch-p3 { color: #7d6bc4; }
+.pitch-p4 { color: #cf6b45; }
+.pitch-p5 { color: #c08c24; }
+.pitch-p6 { color: #3a9b98; }
+.pitch-p7 { color: #b6547f; }
