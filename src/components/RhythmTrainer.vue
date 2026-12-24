@@ -88,7 +88,7 @@
 
       <div class="meta-row">
         <span class="meta-pill">{{ song.bpm }} BPM</span>
-        <span class="meta-pill">{{ isGuitar ? '吉他 · 和弦键位' : '竖笛 · A S D F J K L' }}</span>
+        <span class="meta-pill">{{ isGuitar ? `吉他 · ${guitarOrderLabel}` : '竖笛 · A S D F J K L' }}</span>
         <span class="meta-pill">{{ notes.length }} 个音{{ loopOn ? ' / 段' : '' }}</span>
         <span class="meta-pill">{{ speed }}x{{ mode !== 'standard' ? ' · ' + modeLabel : '' }}</span>
         <span class="meta-hint">看准底部判定线，音符落到线上时按下对应按键</span>
@@ -117,7 +117,10 @@
               :class="[`note-p${note.lane + 1}`]"
               :style="note.style"
             >
-              <span :class="{ 'hidden-label': mode === 'blind' }">{{ note.label }}</span>
+              <span :class="{ 'hidden-label': mode === 'blind' }">
+                {{ note.label }}
+                <em v-if="note.sub" class="drop-sub">{{ note.sub }}</em>
+              </span>
             </div>
             <div v-if="phase === 'countin'" class="count-in">
               <div class="count-num">{{ countdown }}</div>
@@ -170,7 +173,7 @@
             <SheetGrid
               :rows="song.rows"
               :instrument="song.instrument"
-              :notation="notation"
+              :notation="sheetNotation"
               :practice-start="practiceStart"
               :mask="mode === 'blind'"
             />
@@ -261,8 +264,9 @@ import {
 } from '../lib/practice'
 import { metroOn } from '../composables/useMetronome'
 import { practiceOpen } from '../composables/usePractice'
-import { notation } from '../composables/usePrefs'
+import { guitarNotation, notation } from '../composables/usePrefs'
 import { profile, recordPractice, toggleLearned } from '../composables/useProfile'
+import type { Notation } from '../lib/sheet'
 import SheetGrid from './SheetGrid.vue'
 
 const props = defineProps<{
@@ -278,15 +282,19 @@ const selectedId = ref(props.initialSong.id)
 const song = computed(() => props.songs.find((item) => item.id === selectedId.value) ?? props.initialSong)
 const isGuitar = computed(() => song.value.instrument === 'guitar')
 
+const chordFirst = computed(() => guitarNotation.value === 'chord')
+const sheetNotation = computed<Notation>(() => {
+  if (isGuitar.value) return chordFirst.value ? 'digit' : 'letter'
+  return notation.value
+})
+const guitarOrderLabel = computed(() => (chordFirst.value ? '和弦 → 按键' : '按键 → 和弦'))
 const lanes = computed(() =>
   NOTE_KEYS.map((key, index) => {
-    const digitMode = notation.value === 'digit'
+    const digitMode = sheetNotation.value === 'digit'
     if (isGuitar.value) {
-      return {
-        key,
-        main: GUITAR_CHORDS[key],
-        sub: digitMode ? DIGITS[index] : key,
-      }
+      return chordFirst.value
+        ? { key, main: GUITAR_CHORDS[key], sub: key }
+        : { key, main: key, sub: GUITAR_CHORDS[key] }
     }
     return {
       key,
@@ -516,18 +524,26 @@ const resultAccuracy = computed(() => {
   return acc === null || acc === undefined ? accuracyText.value : `${acc}%`
 })
 
-function noteLabel(note: JudgeNote): string {
-  if (mode.value === 'blind') return '?'
-  return isGuitar.value ? GUITAR_CHORDS[note.note as NoteKey] : note.note
+function noteLabels(note: JudgeNote): { label: string; sub: string } {
+  if (mode.value === 'blind') return { label: '?', sub: '' }
+  if (isGuitar.value) {
+    const chord = GUITAR_CHORDS[note.note as NoteKey]
+    return chordFirst.value
+      ? { label: chord, sub: note.note }
+      : { label: note.note, sub: chord }
+  }
+  return { label: note.note, sub: '' }
 }
 
 function makeNoteView(note: JudgeNote, now: number) {
   const diff = note.targetMs - now
   const y = hitLineY.value - 20 - (diff / LEAD_MS) * (hitLineY.value - 30)
+  const labels = noteLabels(note)
   return {
     id: note.id,
     lane: note.lane,
-    label: noteLabel(note),
+    label: labels.label,
+    sub: labels.sub,
     style: {
       left: `${(note.lane / 7) * 100}%`,
       width: `${100 / 7}%`,
@@ -1323,8 +1339,11 @@ onBeforeUnmount(() => {
   height: 42px;
   border-radius: 11px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 1px;
+  line-height: 1;
   font-size: 22px;
   font-weight: 800;
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
@@ -1336,6 +1355,15 @@ onBeforeUnmount(() => {
 .drop-note span.hidden-label {
   color: #7b8a80;
   background: #c9d4cc;
+}
+.drop-sub {
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: 9.5px;
+  font-weight: 800;
+  line-height: 1;
+  color: #5b478c;
+  opacity: 0.9;
 }
 .drop-note.note-p2 span { background: #e8f2fb; color: #1f4e6e; }
 .drop-note.note-p3 span { background: #eeeafc; color: #423185; }

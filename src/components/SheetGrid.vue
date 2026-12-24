@@ -30,7 +30,7 @@
                 </template>
                 <template v-else>
                   <span class="note-main" :class="unit.noteClass">{{ unit.primary }}</span>
-                  <span class="note-deg">{{ unit.secondary }}</span>
+                  <span class="note-deg" :class="unit.secondaryClass">{{ unit.secondary }}</span>
                 </template>
               </div>
             </div>
@@ -215,6 +215,19 @@ const bars = computed(() => buildRenderBars(props.rows, props.instrument, props.
 }
 .note-main.gchord {
   color: #4a3780;
+  font-size: 20px;
+}
+.beat.bracket .note-main.gchord {
+  font-size: 15px;
+}
+.note-deg.gchord {
+  color: #5b478c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  line-height: 1.1;
+  margin-top: 0;
+  white-space: nowrap;
 }
 .note-main.masked-note {
   color: #b3a58f;

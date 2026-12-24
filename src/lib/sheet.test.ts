@@ -76,3 +76,26 @@ describe('getBarRanges', () => {
     ])
   })
 })
+
+describe('吉他谱键位与和弦标注', () => {
+  const rows = ['J - K L']
+
+  it('字母键位下大字为实际按键、小字为对应和弦', () => {
+    const bars = buildRenderBars(rows, 'guitar', 'letter')
+    const units = bars[0].beats.map((b) => b.units[0])
+    expect(units.map((u) => u.primary)).toEqual(['J', '', 'K', 'L'])
+    expect(units[0].secondary).toBe('G')
+    expect(units[0].secondaryClass).toBe('gchord')
+    expect(units[2].secondary).toBe('Am')
+    expect(units[3].secondary).toBe('G7')
+  })
+
+  it('和弦优先模式下大字为和弦名称、小字为对应按键，不显示数字简谱', () => {
+    const bars = buildRenderBars(rows, 'guitar', 'digit')
+    const units = bars[0].beats.map((b) => b.units[0])
+    expect(units.map((u) => u.primary)).toEqual(['G', '', 'Am', 'G7'])
+    expect(units.map((u) => u.secondary)).toEqual(['J', '', 'K', 'L'])
+    expect(units[0].noteClass).toBe('gchord')
+    expect(units[0].secondaryClass).toBe('')
+  })
+})

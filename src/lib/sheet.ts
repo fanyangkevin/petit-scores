@@ -106,6 +106,7 @@ export interface UnitRender {
   noteClass: string
   primary: string
   secondary: string
+  secondaryClass: string
   title: string
   key: string
   hold: boolean
@@ -159,6 +160,7 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode
     let noteClass = ''
     let primary = ''
     let secondary = ''
+    let secondaryClass = ''
     let title = ''
     let key = ''
     const hold = sym === '-'
@@ -170,22 +172,25 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode
       unitClasses.push('rest-unit')
       title = '休止：不发声'
     } else if (isNoteKey(sym)) {
-      if (guitar) {
-        unitClasses.push('g-beat')
-        noteClass = 'gchord'
-      } else {
-        noteClass = `p${noteIndex(sym) + 1}`
-      }
-      unitClasses.push('note-unit')
-      key = sym
       const idx = noteIndex(sym)
       const digit = DIGITS[idx]
+      noteClass = `p${idx + 1}`
+      if (guitar) unitClasses.push('g-beat')
+      unitClasses.push('note-unit')
+      key = sym
       if (guitar) {
-        primary = GUITAR_CHORDS[sym]
-        secondary = digitMode ? digit : sym
-        title = digitMode
-          ? `数字 ${digit} → 和弦 ${GUITAR_CHORDS[sym]}（点击试听）`
-          : `键 ${sym} → 和弦 ${GUITAR_CHORDS[sym]}（点击试听）`
+        // 吉他谱在「按键优先」与「和弦名称优先」两种视图间切换，不显示数字简谱
+        const chord = GUITAR_CHORDS[sym]
+        if (digitMode) {
+          primary = chord
+          noteClass = 'gchord'
+          secondary = sym
+        } else {
+          primary = sym
+          secondary = chord
+          secondaryClass = 'gchord'
+        }
+        title = `按 ${sym} → 和弦 ${chord}（点击试听）`
       } else {
         primary = digitMode ? digit : sym
         secondary = digitMode ? sym : digit
@@ -202,6 +207,7 @@ function renderBeat(beat: BeatLayout, beatNo: number, guitar: boolean, digitMode
       noteClass,
       primary,
       secondary,
+      secondaryClass,
       title,
       key,
       hold,

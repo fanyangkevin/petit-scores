@@ -33,6 +33,34 @@ export function toggleNotation(): void {
   notation.value = notation.value === 'digit' ? 'letter' : 'digit'
 }
 
+export type GuitarNotation = 'key' | 'chord'
+const GUITAR_NOTATION_KEY = 'petit-scores:guitar-notation'
+
+function readGuitarNotation(): GuitarNotation {
+  try {
+    if (!hasStorage()) return 'key'
+    return localStorage.getItem(GUITAR_NOTATION_KEY) === 'chord' ? 'chord' : 'key'
+  } catch {
+    return 'key'
+  }
+}
+
+/** 吉他谱显示偏好：key = 大字按键 / 小字和弦；chord = 大字和弦名称 / 小字按键 */
+export const guitarNotation = ref<GuitarNotation>(readGuitarNotation())
+
+watch(guitarNotation, (value) => {
+  try {
+    if (!hasStorage()) return
+    localStorage.setItem(GUITAR_NOTATION_KEY, value)
+  } catch {
+    /* 隐私模式等场景忽略存储失败 */
+  }
+})
+
+export function toggleGuitarNotation(): void {
+  guitarNotation.value = guitarNotation.value === 'chord' ? 'key' : 'chord'
+}
+
 export const PLAYBACK_SPEED_MIN = 0.5
 export const PLAYBACK_SPEED_MAX = 2
 export const PLAYBACK_SPEED_STEP = 0.25

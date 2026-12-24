@@ -23,13 +23,13 @@
       </div>
       <button
         class="notation-btn"
-        :class="{ active: notation === 'digit' }"
+        :class="{ active: alternateActive }"
         type="button"
-        :aria-pressed="notation === 'digit'"
-        :title="notation === 'digit' ? '切换回字母键位 A S D F J K L' : '切换为数字键位 1–7'"
-        @click="toggleNotation"
+        :aria-pressed="alternateActive"
+        :title="notationToggleTitle"
+        @click="onToggleNotation"
       >
-        {{ notation === 'digit' ? '切换ABC' : '切换123' }}
+        {{ notationToggleLabel }}
       </button>
       <button class="practice-btn" type="button" @click="emit('practice', song)">节奏练习</button>
       <button class="play" :class="{ playing: isPlaying }" type="button" @click="togglePlay">
@@ -74,9 +74,7 @@
     </div>
 
     <div v-if="expanded" class="card-body">
-      <div v-if="hasGuitar" class="gtr-hint">
-        吉他伴奏谱（非竖笛旋律）：键位对应和弦 A=C · S=Dm · D=Em · F=F · J=G · K=Am · L=G7，下方直接显示和弦名。
-      </div>
+      <div v-if="hasGuitar" class="gtr-hint">{{ guitarHint }}</div>
       <div v-if="song.notes" class="notes">注：{{ song.notes }}</div>
 
       <div class="speed-bar">
@@ -111,7 +109,7 @@
         @keydown.enter.prevent="onSheetClick"
         @keydown.space.prevent="onSheetClick"
       >
-        <SheetGrid :rows="song.rows" :instrument="song.instrument" :notation="notation" />
+        <SheetGrid :rows="song.rows" :instrument="song.instrument" :notation="sheetNotation" />
       </div>
     </div>
 
@@ -145,12 +143,15 @@ import {
   PLAYBACK_SPEED_MAX,
   PLAYBACK_SPEED_MIN,
   PLAYBACK_SPEED_STEP,
+  guitarNotation,
   notation,
   playbackSpeed,
+  toggleGuitarNotation,
   toggleNotation,
 } from '../composables/usePrefs'
 import { profile, toggleFavorite, toggleLearned } from '../composables/useProfile'
 import { titlePinyin } from '../lib/search'
+import type { Notation } from '../lib/sheet'
 import HighlightText from './HighlightText.vue'
 import SheetGrid from './SheetGrid.vue'
 
@@ -181,6 +182,38 @@ const speedPercent = computed(
   () =>
     ((speedValue.value - PLAYBACK_SPEED_MIN) / (PLAYBACK_SPEED_MAX - PLAYBACK_SPEED_MIN)) * 100,
 )
+const chordFirst = computed(() => guitarNotation.value === 'chord')
+const sheetNotation = computed<Notation>(() => {
+  if (hasGuitar.value) return chordFirst.value ? 'digit' : 'letter'
+  return notation.value
+})
+const alternateActive = computed(() => (hasGuitar.value ? chordFirst.value : notation.value === 'digit'))
+const notationToggleLabel = computed(() => {
+  if (hasGuitar.value) return chordFirst.value ? '切换按键' : '切换和弦'
+  return notation.value === 'digit' ? '切换ABC' : '切换123'
+})
+const notationToggleTitle = computed(() => {
+  if (hasGuitar.value) {
+    return chordFirst.value
+      ? '切换回按键显示 A S D F J K L'
+      : '切换为和弦名称显示 C Dm Em F G Am G7'
+  }
+  return notation.value === 'digit'
+    ? '切换回字母键位 A S D F J K L'
+    : '切换为数字键位 1–7'
+})
+const guitarHint = computed(() => {
+  const order = chordFirst.value
+    ? '谱面大字为和弦名称，小字为对应按键'
+    : '谱面大字为按键，小字为对应和弦'
+  return `吉他伴奏谱（非竖笛旋律）：按键对应和弦 A=C · S=Dm · D=Em · F=F · J=G · K=Am · L=G7；${order}。`
+})
+
+function onToggleNotation(): void {
+  if (hasGuitar.value) toggleGuitarNotation()
+  else toggleNotation()
+}
+
 const speedTip = computed(() => {
   const value = speedValue.value
   if (value < 0.75) return '慢慢吹'

@@ -16,9 +16,9 @@
       </div>
       <div class="help">
         <template v-if="isGuitar">
-          <div>吉他伴奏谱：按键位弹和弦 <b>A=C · S=Dm · D=Em · F=F · J=G · K=Am · L=G7</b></div>
+          <div>吉他伴奏谱：大字为按键、小字为对应和弦 <b>A=C · S=Dm · D=Em · F=F · J=G · K=Am · L=G7</b></div>
           <div>每个小格 = <b>1 拍</b>（左上角为小节内拍号）· <code>–</code> 延音不重新拨弦 · <code>·</code> 休止 · 方括号内等分这一拍（格宽相等）</div>
-          <div>播放时当前拍逐格亮起，可开/关节拍器；点击和弦可试听，电脑键盘 A S D F J K L 也可试弹</div>
+          <div>播放时当前拍逐格亮起，可开/关节拍器；点击谱面按键可试听，电脑键盘 A S D F J K L 也可试弹</div>
         </template>
         <template v-else>
           <div>每个小格 = <b>1 拍</b>，格内左上角数字是该小节的第几拍；方框 = 1 小节</div>
@@ -54,9 +54,9 @@ let downTimer: number | undefined
 const items = computed(() =>
   NOTE_KEYS.map((key, index) => ({
     key,
-    primary: isGuitar.value ? GUITAR_CHORDS[key] : key,
-    secondary: isGuitar.value ? `键 ${key}` : `${DIGITS[index]} · ${SOLFEGE[index]}`,
-    labelClass: isGuitar.value ? 'gchord-label' : `p${index + 1}`,
+    primary: key,
+    secondary: isGuitar.value ? GUITAR_CHORDS[key] : `${DIGITS[index]} · ${SOLFEGE[index]}`,
+    labelClass: `p${index + 1}`,
   })),
 )
 
