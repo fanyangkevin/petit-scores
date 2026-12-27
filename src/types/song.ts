@@ -16,6 +16,8 @@ export interface Song {
   bars: number
   /** 英文分类路径，形如「artists/vae」「genres/genshin」 */
   folder: string
+  /** 谱面调性（如吉他谱的 C） */
+  key?: string
 }
 
 export interface NoteEvent {

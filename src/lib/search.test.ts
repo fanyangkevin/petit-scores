@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { highlightText, matchesSong, titlePinyin, tokenize } from './search'
+import { highlightText, matchesSong, searchSongs, titlePinyin, tokenize } from './search'
 import type { Song } from '../types/song'
 
 const huahai: Song = {
-  id: 'hua-hai',
+  id: 'fc0ddtgm',
   title: '花海',
   subtitle: '《花海》· 周杰伦',
   credit: '周杰伦',
@@ -36,6 +36,28 @@ describe('search tokenize / matchesSong', () => {
   })
 })
 
+describe('searchSongs 全站搜索排序', () => {
+  const live: Song = { ...huahai, id: 'hua-hai-live', title: '花海 (Live)', credit: '周杰伦' }
+  const ocean: Song = { ...huahai, id: 'fen-se-hai-yang', title: '粉色海洋', credit: '周杰伦' }
+  const guitar: Song = { ...huahai, id: 'hua-hai-guitar', title: '花海（吉他）', instrument: 'guitar' }
+
+  it('空查询返回空数组', () => {
+    expect(searchSongs([huahai], '   ')).toEqual([])
+  })
+
+  it('按曲名相关度排序，完整一致排在前面', () => {
+    const ids = searchSongs([ocean, live, huahai], '花海').map((s) => s.id)
+    expect(ids[0]).toBe('fc0ddtgm')
+    expect(ids).toContain('hua-hai-live')
+    expect(searchSongs([ocean, live, huahai, guitar], '花海')).toHaveLength(4)
+  })
+
+  it('可跨乐器搜索并匹配创作者', () => {
+    const res = searchSongs([huahai, guitar, ocean], '周杰伦')
+    expect(res.map((s) => s.id).sort()).toEqual(['fc0ddtgm', 'fen-se-hai-yang', 'hua-hai-guitar'])
+  })
+})
+
 describe('highlightText', () => {
   it('中文关键词按原文高亮', () => {
     expect(highlightText('花海', ['花'])).toEqual([
@@ -45,7 +67,7 @@ describe('highlightText', () => {
   })
 
   it('拼音与首字母命中时高亮对应汉字', () => {
-    const chars = titlePinyin('hua-hai')
+    const chars = titlePinyin('fc0ddtgm')
     expect(highlightText('花海', ['hh'], chars)).toEqual([{ text: '花海', hit: true }])
     expect(highlightText('花海', ['hy'], chars)).toEqual([{ text: '花海', hit: true }])
     expect(highlightText('花海', ['hua'], chars)).toEqual([

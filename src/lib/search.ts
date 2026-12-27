@@ -157,3 +157,49 @@ export function highlightText(
   }
   return segments
 }
+
+
+function queryScore(song: Song, tokens: string[]): number {
+  const title = song.title.toLowerCase()
+  const credit = (song.credit ?? '').toLowerCase()
+  const subtitle = song.subtitle.toLowerCase()
+  const joined = tokens.join(' ')
+  const entry = entries[song.id]
+  let score = 0
+
+  // 曲名优先：完全一致 > 前缀命中 > 包含全部词
+  if (title === joined) score += 1000
+  else if (title.startsWith(joined)) score += 650
+  else if (tokens.every((token) => title.includes(token))) score += 420
+  else if (tokens.some((token) => title.includes(token))) score += 180
+
+  // 拼音全拼 / 首字母命中
+  if (entry) {
+    const letters = compact(joined)
+    if (letters) {
+      const aliasHit = tokens.some((token) =>
+        pinyinVariants(token).some((variant) => compact(variant) === entry.init || compact(variant) === entry.py),
+      )
+      if (aliasHit) score += 520
+      else if (entry.init.startsWith(letters) || entry.py.startsWith(letters)) score += 300
+    }
+  }
+
+  if (credit && tokens.some((token) => credit.includes(token))) score += 130
+  if (subtitle && tokens.every((token) => subtitle.includes(token))) score += 90
+  if (tokens.some((token) => song.tags.some((tag) => tag.toLowerCase().includes(token)))) score += 60
+  // 同分时短曲名稍微靠前
+  score -= Math.min(title.length, 40) * 0.5
+  return score
+}
+
+/** 全站搜索：在所有曲谱中按相关度排序返回匹配项 */
+export function searchSongs(songs: Song[], query: string): Song[] {
+  const tokens = tokenize(query)
+  if (!tokens.length) return []
+  const matched = songs.filter((song) => matchesSong(song, tokens))
+  return matched
+    .map((song) => ({ song, score: queryScore(song, tokens) }))
+    .sort((a, b) => b.score - a.score || a.song.title.localeCompare(b.song.title, 'zh-Hans-CN'))
+    .map((item) => item.song)
+}

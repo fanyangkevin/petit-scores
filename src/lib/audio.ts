@@ -11,10 +11,17 @@ interface SampleBuffer {
   root: number
 }
 
-// 低音区（C4 / D4）使用 E4 采样降调得到，保证与中高音区是同一支笛子的音色
+// 竖笛七音（C4–B4）各自独立采样，运行时 playbackRate 恒为 1，不再现场降调。
+// E4 / A4 为原生 CC0 真实笛子采样；C4 / D4 / F4 由 E4、G4 / B4 由 A4 经
+// Rubber Band 保留共振峰移调（-F -3 引擎）得到，避免低音区降调后发闷、失去笛子音色。
 const FLUTE_SAMPLES: { file: string; root: number }[] = [
+  { file: 'flute-c4.mp3', root: 261.63 },
+  { file: 'flute-d4.mp3', root: 293.66 },
   { file: 'flute-e4.mp3', root: 329.63 },
+  { file: 'flute-f4.mp3', root: 349.23 },
+  { file: 'flute-g4.mp3', root: 392.0 },
   { file: 'flute-a4.mp3', root: 440.0 },
+  { file: 'flute-b4.mp3', root: 493.88 },
 ]
 let fluteSamples: SampleBuffer[] = []
 let samplePromise: Promise<void> | null = null

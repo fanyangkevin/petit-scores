@@ -13,6 +13,7 @@ const router = createRouter({
       props: { all: true },
     },
     { path: '/:inst(recorder|guitar)/:top/:sub', name: 'category', component: () => import('../views/CategoryView.vue') },
+    { path: '/search', name: 'search', component: () => import('../views/SearchView.vue') },
     { path: '/me', name: 'me', component: () => import('../views/MyView.vue') },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

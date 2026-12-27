@@ -39,6 +39,7 @@
 
     <div class="meta">
       <span class="pill bpm">{{ song.bpm }} BPM</span>
+      <span v-if="song.key" class="pill key">Key: {{ song.key }}</span>
       <span class="pill" :class="`d${song.difficulty}`">{{ DIFF_LABEL[song.difficulty] || '进阶' }}</span>
       <span v-for="tag in song.tags" :key="tag" class="pill">
         <HighlightText :text="tag" :tokens="searchTokens" />
@@ -74,7 +75,6 @@
     </div>
 
     <div v-if="expanded" class="card-body">
-      <div v-if="hasGuitar" class="gtr-hint">{{ guitarHint }}</div>
       <div v-if="song.notes" class="notes">注：{{ song.notes }}</div>
 
       <div class="speed-bar">
@@ -155,13 +155,14 @@ import type { Notation } from '../lib/sheet'
 import HighlightText from './HighlightText.vue'
 import SheetGrid from './SheetGrid.vue'
 
-const props = withDefaults(defineProps<{ song: Song; searchTokens?: string[] }>(), {
+const props = withDefaults(defineProps<{ song: Song; searchTokens?: string[]; startExpanded?: boolean }>(), {
   searchTokens: () => [],
+  startExpanded: false,
 })
 const emit = defineEmits<{ (e: 'practice', song: Song): void }>()
 const cardEl = ref<HTMLElement | null>(null)
 const isPlaying = ref(false)
-const expanded = ref(false)
+const expanded = ref(props.startExpanded)
 let rafId = 0
 let playToken = 0
 let playStartAt = 0
@@ -202,13 +203,6 @@ const notationToggleTitle = computed(() => {
     ? '切换回字母键位 A S D F J K L'
     : '切换为数字键位 1–7'
 })
-const guitarHint = computed(() => {
-  const order = chordFirst.value
-    ? '谱面大字为和弦名称，小字为对应按键'
-    : '谱面大字为按键，小字为对应和弦'
-  return `吉他伴奏谱（非竖笛旋律）：按键对应和弦 A=C · S=Dm · D=Em · F=F · J=G · K=Am · L=G7；${order}。`
-})
-
 function onToggleNotation(): void {
   if (hasGuitar.value) toggleGuitarNotation()
   else toggleNotation()
@@ -619,6 +613,10 @@ onBeforeUnmount(() => {
   background: #fff2c9;
   color: #a47616;
 }
+.pill.key {
+  background: #e8efff;
+  color: #3a579c;
+}
 .my-pill {
   font-size: 11px;
   font-weight: 700;
@@ -835,15 +833,6 @@ onBeforeUnmount(() => {
   color: var(--muted);
   margin: 2px 0;
   line-height: 1.5;
-}
-.gtr-hint {
-  font-size: 11.5px;
-  color: var(--accent-dark);
-  background: var(--accent-soft);
-  border-radius: 12px;
-  padding: 7px 11px;
-  margin: 4px 0 5px;
-  line-height: 1.6;
 }
 @media (max-width: 720px) {
   .card {

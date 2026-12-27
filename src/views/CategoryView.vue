@@ -17,13 +17,23 @@
     </div>
 
     <main>
+      <template v-if="focusSong">
+        <div class="focus-banner">
+          <div class="focus-info">
+            <span class="focus-tag">已定位曲谱</span>
+            <b class="focus-name">{{ focusSong.title }}</b>
+            <span v-if="focusSong.credit" class="focus-credit">{{ focusSong.credit }}</span>
+          </div>
+          <button class="fbtn" type="button" @click="showAllInFolder">查看本分类全部曲谱 →</button>
+        </div>
+      </template>
+      <template v-else>
       <div class="toolbar">
         <div class="search-wrap">
           <input
-            ref="searchInput"
             v-model="search"
             type="search"
-            placeholder="搜索曲名、拼音/首字母、创作者、标签…（按 / 聚焦）"
+            placeholder="搜索本分类曲名、拼音/首字母、创作者、标签…"
             autocomplete="off"
             aria-label="搜索曲谱"
           />
@@ -73,11 +83,15 @@
         </button>
       </div>
 
+      </template>
+
       <ScoreCard
         v-for="song in filtered"
         :key="song.id + song.title"
+        :id="song.id === focusSongId ? 'focus-song' : undefined"
         :song="song"
         :search-tokens="tokens"
+        :start-expanded="song.id === focusSongId"
         @practice="openTrainer"
       />
 
@@ -153,6 +167,7 @@ const subline = computed(() => {
 })
 
 const search = ref('')
+const focusSongId = ref('')
 const diff = ref(0)
 const creator = ref('')
 const tag = ref('')
@@ -167,7 +182,6 @@ const SORT_OPTIONS = [
 ] as const
 type SortMode = (typeof SORT_OPTIONS)[number]['value']
 const sort = ref<SortMode>('diff-asc')
-const searchInput = ref<HTMLInputElement | null>(null)
 const copyState = ref<'' | 'ok' | 'fail'>('')
 let copyTimer = 0
 
@@ -222,6 +236,7 @@ function readQuery(): void {
   creator.value = queryValue(q.creator)
   tag.value = queryValue(q.tag)
   sort.value = parseSort(q.sort)
+  focusSongId.value = queryValue(q.song)
   if (creator.value && !creatorOptions.value.includes(creator.value)) creator.value = ''
 }
 
@@ -237,6 +252,7 @@ function buildQuery(): Record<string, string> {
   if (creator.value) query.creator = creator.value
   if (tag.value) query.tag = tag.value
   if (sort.value !== 'diff-asc') query.sort = sort.value
+  if (focusSongId.value) query.song = focusSongId.value
   return query
 }
 
@@ -253,7 +269,8 @@ async function syncQuery(): Promise<void> {
     (cur.diff ?? '') === (query.diff ?? '') &&
     (cur.creator ?? '') === (query.creator ?? '') &&
     (cur.tag ?? '') === (query.tag ?? '') &&
-    (cur.sort ?? '') === (query.sort ?? '')
+    (cur.sort ?? '') === (query.sort ?? '') &&
+    (cur.song ?? '') === (query.song ?? '')
   if (same) return
   await router.replace({ path: route.path, query })
 }
@@ -289,7 +306,8 @@ const hasActiveFilters = computed(
     diff.value !== 0 ||
     !!creator.value ||
     !!tag.value ||
-    sort.value !== 'diff-asc',
+    sort.value !== 'diff-asc' ||
+    !!focusSongId.value,
 )
 
 function copyLink(): void {
@@ -329,14 +347,49 @@ function clearFilters(): void {
   creator.value = ''
   tag.value = ''
   sort.value = 'diff-asc'
+  focusSongId.value = ''
   if (queryTimer) {
     window.clearTimeout(queryTimer)
     queryTimer = 0
   }
-  const hasQuery = route.query.q || route.query.diff || route.query.creator || route.query.tag || route.query.sort
+  const hasQuery =
+    route.query.q ||
+    route.query.diff ||
+    route.query.creator ||
+    route.query.tag ||
+    route.query.sort ||
+    route.query.song
   if (hasQuery) {
     void router.replace({ path: route.path, query: {} })
   }
+}
+
+const focusSong = computed(() => {
+  const id = focusSongId.value
+  if (!id) return null
+  return songs.value.find((song) => song.id === id) ?? null
+})
+
+let focusScrollTimer = 0
+
+function scrollToFocusSong(): void {
+  if (!focusSong.value) return
+  // 等路由滚动复位完成后再定位，避免被 scrollBehavior 的 top: 0 覆盖
+  if (focusScrollTimer) window.clearTimeout(focusScrollTimer)
+  focusScrollTimer = window.setTimeout(() => {
+    focusScrollTimer = 0
+    const card = document.getElementById('focus-song')
+    if (!card) return
+    const header = document.querySelector<HTMLElement>('.site-header')
+    const offset = (header?.getBoundingClientRect().height ?? 0) + 14
+    const top = card.getBoundingClientRect().top + window.scrollY - offset
+    window.scrollTo({ top: Math.max(0, top) })
+  }, 60)
+}
+
+function showAllInFolder(): void {
+  focusSongId.value = ''
+  void syncQuery()
 }
 
 const trainerOpen = ref(false)
@@ -363,6 +416,7 @@ const countText = computed(() =>
 )
 
 const filtered = computed(() => {
+  if (focusSong.value) return [focusSong.value]
   const words = tokens.value
   const list = songs.value.filter((song) => {
     if (diff.value !== 0 && song.difficulty !== diff.value) return false
@@ -381,22 +435,6 @@ const filtered = computed(() => {
   return sorted
 })
 
-function onGlobalKeydown(event: KeyboardEvent): void {
-  if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return
-  const target = event.target as HTMLElement | null
-  if (
-    target &&
-    (target.tagName === 'INPUT' ||
-      target.tagName === 'TEXTAREA' ||
-      target.tagName === 'SELECT' ||
-      target.isContentEditable)
-  ) {
-    return
-  }
-  event.preventDefault()
-  searchInput.value?.focus()
-}
-
 const practiceRequest = queryValue(route.query.practice)
 
 // 只在路径参数变化时（切换分类 / 全部曲谱）重新读取 query；query 自身变化不重置
@@ -407,8 +445,18 @@ watch(
   },
 )
 
+// 同一分类内从全局搜索定位到另一首曲谱时，路径不变但 song 参数变化
+watch(
+  () => route.query.song,
+  (value) => {
+    const next = typeof value === 'string' ? value : Array.isArray(value) ? String(value[0] ?? '') : ''
+    if (next === focusSongId.value) return
+    focusSongId.value = next
+    scrollToFocusSong()
+  },
+)
+
 onMounted(() => {
-  window.addEventListener('keydown', onGlobalKeydown)
   if (practiceRequest) {
     const target = songsByInstrument(inst.value).find((song) => song.id === practiceRequest)
     if (target) openTrainer(target)
@@ -416,11 +464,12 @@ onMounted(() => {
     delete query.practice
     void router.replace({ path: route.path, query })
   }
+  if (focusSong.value) scrollToFocusSong()
 })
 onBeforeUnmount(() => {
-  window.removeEventListener('keydown', onGlobalKeydown)
   if (queryTimer) window.clearTimeout(queryTimer)
   if (copyTimer) window.clearTimeout(copyTimer)
+  if (focusScrollTimer) window.clearTimeout(focusScrollTimer)
 })
 </script>
 
@@ -544,6 +593,47 @@ main {
   max-width: 1120px;
   margin: 0 auto;
   padding: 22px calc(20px + var(--safe-right)) calc(70px + var(--safe-bottom)) calc(20px + var(--safe-left));
+}
+.focus-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  background: var(--paper);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 3px 0 rgba(196, 164, 118, 0.16);
+}
+.focus-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.focus-tag {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.focus-name {
+  font-family: var(--font-cute);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.focus-credit {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
 }
 .toolbar {
   display: flex;

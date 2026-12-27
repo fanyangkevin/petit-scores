@@ -1,4 +1,5 @@
 <template>
+  <SiteHeader />
   <RouterView />
 </template>
 
@@ -6,6 +7,7 @@
 import { watchEffect } from 'vue'
 import { RouterView, useRoute } from 'vue-router'
 import { practiceOpen } from './composables/usePractice'
+import SiteHeader from './components/SiteHeader.vue'
 
 const route = useRoute()
 

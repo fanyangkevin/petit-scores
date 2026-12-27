@@ -168,5 +168,4 @@ export const INSTRUMENT_META: Record<Instrument, InstrumentMeta> = {
   },
 }
 
-export const AUTHOR_NAME = 'fykevin'
-export const AUTHOR_GITHUB = 'https://github.com/fanyangkevin'
+export const REPO_URL = 'https://github.com/fanyangkevin/petit-scores'

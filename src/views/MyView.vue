@@ -43,6 +43,7 @@
               <div class="row-meta">
                 <span class="mini-pill">{{ song.instrument === 'guitar' ? '吉他' : '竖笛' }}</span>
                 <span class="mini-pill bpm">{{ song.bpm }} BPM</span>
+                <span v-if="song.key" class="mini-pill key">Key: {{ song.key }}</span>
                 <span class="mini-pill">{{ DIFF_LABEL[song.difficulty] || '进阶' }} · {{ song.bars }} 小节</span>
               </div>
             </div>
@@ -68,6 +69,7 @@
               <div class="row-meta">
                 <span class="mini-pill">{{ song.instrument === 'guitar' ? '吉他' : '竖笛' }}</span>
                 <span class="mini-pill bpm">{{ song.bpm }} BPM</span>
+                <span v-if="song.key" class="mini-pill key">Key: {{ song.key }}</span>
                 <span class="mini-pill">{{ DIFF_LABEL[song.difficulty] || '进阶' }} · {{ song.bars }} 小节</span>
               </div>
             </div>
@@ -653,5 +655,9 @@ main {
   .hero-stat b {
     font-size: 20px;
   }
+}
+.mini-pill.key {
+  background: #e8efff;
+  color: #3a579c;
 }
 </style>
